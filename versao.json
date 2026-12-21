@@ -1,11 +1,11 @@
 {
- "versao": "0.1.2",
+ "versao": "0.1.3",
  "data": "2026-12-21",
  "novidades": {
-  "pt": "Mais segurança: o programa recusa pastas do Windows e de programas, nunca sobrescreve arquivos (o novo vira nome (2)), confere o espaço em disco antes de cortar, cancelar apaga o arquivo pela metade e a atualização confere a impressão digital do pacote. Arquivos que não aceitam cópia direta não são mais recodificados: aparecem como aviso no relatório. Também: ffmpeg em prioridade baixa e pequenos acertos.",
-  "en": "Safer: the program refuses Windows and program folders, never overwrites files (the new one becomes name (2)), checks disk space before cutting, cancelling deletes the half-written file, and updates check the package fingerprint. Files that cannot be copied directly are no longer re-encoded: they show up as a warning in the report. Also: ffmpeg runs at low priority and small fixes.",
-  "de": "Sicherer: Das Programm lehnt Windows- und Programmordner ab, überschreibt nie Dateien (die neue heißt Name (2)), prüft vor dem Schneiden den Speicherplatz, Abbrechen löscht die halb geschriebene Datei und Updates prüfen den Fingerabdruck des Pakets. Dateien, die sich nicht direkt kopieren lassen, werden nicht mehr neu kodiert: Sie erscheinen als Warnung im Bericht. Außerdem: ffmpeg läuft mit niedriger Priorität, dazu kleine Korrekturen."
+  "pt": "Corrigido: a lixeira dos cortes, na tela com todos os vídeos, agora tira o corte na hora. Corrigido: ao marcar o fim de novo num vídeo com dois trechos, só o trecho certo é remarcado, e não tudo o que vem antes.",
+  "en": "Fixed: the trash button on the cuts, in the screen with all videos, now removes the cut right away. Fixed: marking the end again in a video with two parts now re-marks only the right part, not everything before it.",
+  "de": "Behoben: Der Papierkorb bei den Schnitten in der Ansicht mit allen Videos entfernt den Schnitt jetzt sofort. Behoben: Wird in einem Video mit zwei Abschnitten das Ende erneut gesetzt, wird nur der richtige Abschnitt neu markiert und nicht alles davor."
  },
- "instalador_sha256": "b8ded6fbe681c8f50c7d9e59453af5c5ea3110fbc69a83859fedf1605f4fbb00",
- "zip_sha256": "eca978170983e49ae6c7359d333725e6e82cfee00b55cda0f3314670d1aa625a"
+ "instalador_sha256": "1dea5593e5e2348da6d4d80d5a21d376f2cabed0aceb22a1787cc21723abc9d9",
+ "zip_sha256": "f326958eaf7a3039c0bde0f27ef167ea670ecc3a0527bef3ede4bed4a3785d41"
 }

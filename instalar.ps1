@@ -161,7 +161,7 @@ try {
     Diz 'O que pode ser baixado (só o que faltar; tudo gratuito, das páginas oficiais):' 'What may be downloaded (only what is missing; all free, from the official sources):' 'Was heruntergeladen werden kann (nur was fehlt; alles kostenlos, von den offiziellen Seiten):'
     Diz '  • Python 3.13 ............ a linguagem em que o programa é escrito (29,9 MB)' '  • Python 3.13 ............ the language the program is written in (29.9 MB)' '  • Python 3.13 ............ die Sprache, in der das Programm geschrieben ist (29,9 MB)'
     Diz '  • ffmpeg (com ffprobe) ... corta, junta e mede o áudio dos vídeos (264,3 MB)' '  • ffmpeg (with ffprobe) .. cuts, joins and measures the audio of the videos (264.3 MB)' '  • ffmpeg (mit ffprobe) ... schneidet, verbindet und misst den Ton der Videos (264,3 MB)'
-    Diz '  • O programa ............. Triagem e Cortes (103,2 KB (105.674 bytes))' '  • The program ............ Triage and Cuts (103.2 KB (105,674 bytes))' '  • Das Programm ........... Sichtung und Schnitte (103,2 KB (105.674 Bytes))'
+    Diz '  • O programa ............. Triagem e Cortes (103,1 KB (105.537 bytes))' '  • The program ............ Triage and Cuts (103.1 KB (105,537 bytes))' '  • Das Programm ........... Sichtung und Schnitte (103,1 KB (105.537 Bytes))'
     Write-Host ''
     Diz 'Antes de continuar, saiba que:' 'Before you continue, please note:' 'Bevor Sie fortfahren:'
     Diz '  • Leva poucos minutos, conforme a internet. Espaço livre recomendado em disco: 1 GB.' '  • It takes a few minutes, depending on the internet. Recommended free disk space: 1 GB.' '  • Es dauert einige Minuten, je nach Internet. Speicherplatz: 1 GB frei.'
