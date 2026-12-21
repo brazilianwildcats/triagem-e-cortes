@@ -1,0 +1,289 @@
+# =====================================================================================================
+#  TRIAGEM E CORTES — instalador e atualizador        Triage and Cuts — installer and updater       Sichtung und Schnitte — Installer
+#
+#  Para instalar OU atualizar, cole no PowerShell:         To install OR update, paste into PowerShell:
+#     irm https://raw.githubusercontent.com/brazilianwildcats/triagem-e-cortes/main/instalar.ps1 | iex
+#
+#  Instala em C:\Triagem e Cortes (sem administrador). Na atualização, troca só os arquivos do programa.
+#  Precisa de: Python 3.13 e ffmpeg (o ffprobe vem junto). O instalador baixa o que faltar, das páginas oficiais.
+# =====================================================================================================
+$ErrorActionPreference = 'Stop'
+$ProgressPreference = 'SilentlyContinue'
+[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+try { [Console]::OutputEncoding = [Text.Encoding]::UTF8 } catch {}
+
+$REPO = 'brazilianwildcats/triagem-e-cortes'
+$URL_VERSAO = "https://raw.githubusercontent.com/$REPO/main/versao.json"
+$URL_ZIP = "https://github.com/$REPO/releases/latest/download/triagem-e-cortes.zip"
+$COMANDO = "irm https://raw.githubusercontent.com/$REPO/main/instalar.ps1 | iex"
+
+# para testar sem a internet / noutra pasta (uso do autor):
+#   $env:TEC_PASTA = pasta de instalação   $env:TEC_ZIP = zip local   $env:TEC_IDIOMA = pt | en | de
+#   $env:TEC_SEM_PROGRAMAS = 1 (não instala Python/ffmpeg)   $env:TEC_SEM_PERGUNTAS = 1   $env:TEC_SEM_ATALHOS = 1
+$SEM_PERGUNTAS = [bool]$env:TEC_SEM_PERGUNTAS
+$REG = 'HKCU:\Software\Triagem e Cortes'     # onde ficou instalado (a atualização acha por aqui)
+$NOME = 'Triagem e Cortes'
+
+# ----------------------------------------------------------------------------------------------- textos
+$script:IDIOMA = 'pt'   # pt | en | de
+function T([string]$pt, [string]$en, [string]$de = '') {
+    if ($script:IDIOMA -eq 'en') { return $en }
+    if ($script:IDIOMA -eq 'de') { if ($de) { return $de } else { return $en } }
+    return $pt
+}
+function Linha { Write-Host ('=' * 72) -ForegroundColor DarkYellow }
+function Titulo([string]$pt, [string]$en, [string]$de = '') { Write-Host ''; Write-Host ('>> ' + (T $pt $en $de)) -ForegroundColor Yellow }
+function Diz([string]$pt, [string]$en, [string]$de = '') { Write-Host ('   ' + (T $pt $en $de)) }
+function Ok([string]$pt, [string]$en, [string]$de = '') { Write-Host ('   OK  ' + (T $pt $en $de)) -ForegroundColor Green }
+function Aviso([string]$pt, [string]$en, [string]$de = '') { Write-Host ('   !   ' + (T $pt $en $de)) -ForegroundColor DarkYellow }
+function Para([string]$pt, [string]$en, [string]$de = '') {
+    Write-Host ''; Write-Host ('   X   ' + (T $pt $en $de)) -ForegroundColor Red
+    Write-Host ''; Write-Host ('   ' + (T 'A instalação parou. Nada do que você já tinha foi apagado. Para tentar de novo, cole o mesmo comando:' 'Installation stopped. Nothing you already had was deleted. To try again, paste the same command:' 'Die Installation wurde angehalten. Es wurde nichts gelöscht. Zum erneuten Versuch denselben Befehl einfügen:')) -ForegroundColor DarkYellow
+    Write-Host ('   ' + $COMANDO) -ForegroundColor Cyan
+    throw 'parou'
+}
+function Pergunta([string]$pt, [string]$en, [string]$de = '', [bool]$padraoSim = $true) {
+    if ($SEM_PERGUNTAS) { return $padraoSim }
+    $op = if ($padraoSim) { T '[S/n]' '[Y/n]' '[J/n]' } else { T '[s/N]' '[y/N]' '[j/N]' }
+    $r = Read-Host ('   ' + (T $pt $en $de) + ' ' + $op)
+    if ([string]::IsNullOrWhiteSpace($r)) { return $padraoSim }
+    return $r.Trim().ToLower().StartsWith((T 's' 'y' 'j'))
+}
+function AtualizaPath {
+    $m = [Environment]::GetEnvironmentVariable('Path', 'Machine'); $u = [Environment]::GetEnvironmentVariable('Path', 'User')
+    $env:Path = "$m;$u;$env:LOCALAPPDATA\Microsoft\WinGet\Links"
+}
+function Roda([string]$exe, [string[]]$argumentos) {
+    $linha = ($argumentos | ForEach-Object { if ($_ -match '[\s"]') { '"' + ($_ -replace '"', '\"') + '"' } else { $_ } }) -join ' '
+    $pr = Start-Process -FilePath $exe -ArgumentList $linha -NoNewWindow -Wait -PassThru
+    $pr.ExitCode
+}
+function Tem([string]$cmd) { [bool](Get-Command $cmd -ErrorAction SilentlyContinue) }
+function OutraInstalacao {
+    try { $m = [System.Threading.Mutex]::OpenExisting('Global\_MSIExecute'); $m.Dispose(); $true }
+    catch [System.Threading.WaitHandleCannotBeOpenedException] { $false }
+    catch { $true }
+}
+function EsperaOutraInstalacao {
+    if (-not (OutraInstalacao)) { return }
+    Aviso 'O Windows está terminando outra instalação. Esperando ela acabar…' 'Windows is finishing another installation. Waiting for it to end…' 'Windows beendet eine andere Installation. Warte darauf…'
+    $fim = (Get-Date).AddMinutes(15)
+    while ((OutraInstalacao) -and (Get-Date) -lt $fim) { Write-Host '.' -NoNewline; Start-Sleep -Seconds 10 }
+    Write-Host ''
+}
+function InstalaComWinget([string]$id, [string]$nome, [string]$extra = '', [scriptblock]$pronto = { $true }) {
+    if (-not (Get-Command 'winget.exe' -CommandType Application -ErrorAction SilentlyContinue)) {
+        Para "O Windows deste computador não tem o 'winget' (Instalador de Aplicativos), que baixa o $nome. Instale o 'Instalador de Aplicativos' pela Microsoft Store e cole o comando de novo." "This Windows has no 'winget' (App Installer), which downloads $nome. Install 'App Installer' from the Microsoft Store and paste the command again." "Dieses Windows hat kein 'winget' (App-Installer), das $nome herunterlädt. Installieren Sie den 'App-Installer' aus dem Microsoft Store und fügen Sie den Befehl erneut ein."
+    }
+    $a = @('install', '--id', $id, '-e', '--source', 'winget', '--accept-package-agreements', '--accept-source-agreements', '--silent')
+    if ($extra) { $a += $extra.Split(' ') }
+    for ($tentativa = 1; $tentativa -le 3; $tentativa++) {
+        EsperaOutraInstalacao
+        [void](Roda 'winget.exe' $a)
+        AtualizaPath
+        if (& $pronto) { return }
+        if ($tentativa -lt 3) {
+            Aviso "O $nome ainda não ficou pronto. Tentando de novo em 30 segundos ($($tentativa + 1) de 3)…" "$nome is not ready yet. Trying again in 30 seconds ($($tentativa + 1) of 3)…" "$nome ist noch nicht bereit. Neuer Versuch in 30 Sekunden ($($tentativa + 1) von 3)…"
+            Start-Sleep -Seconds 30
+        }
+    }
+}
+function PastaInstalada {
+    if ($env:TEC_PASTA) { if (Test-Path (Join-Path $env:TEC_PASTA 'versao.json')) { return $env:TEC_PASTA } else { return $null } }
+    try { $p = (Get-ItemProperty -Path $REG -Name 'Pasta' -ErrorAction Stop).Pasta } catch { $p = $null }
+    if ($p -and (Test-Path (Join-Path $p 'versao.json'))) { return $p }
+    return $null
+}
+function EscolhePasta {
+    if ($env:TEC_PASTA) { New-Item -ItemType Directory -Force $env:TEC_PASTA | Out-Null; return $env:TEC_PASTA }
+    $pasta = 'C:\Triagem e Cortes'
+    try {   # confere se dá para gravar ali (sem administrador); senão usa a pasta do usuário
+        New-Item -ItemType Directory -Force $pasta | Out-Null
+        $t = Join-Path $pasta '.teste'; Set-Content -LiteralPath $t -Value 'ok'; Remove-Item -LiteralPath $t -Force
+    } catch { $pasta = Join-Path $env:LOCALAPPDATA 'Triagem e Cortes'; New-Item -ItemType Directory -Force $pasta | Out-Null }
+    return $pasta
+}
+function VersaoPy { try { (& py -3.13 --version 2>$null) -join '' } catch { '' } }
+# há uma exportação em andamento? (atualizar no meio trocaria os arquivos que ela está usando)
+function ExportandoAgora {
+    try { $j = Invoke-RestMethod 'http://127.0.0.1:8766/api/andamento' -UseBasicParsing -TimeoutSec 2; return ($j.status -eq 'rodando') } catch { return $false }
+}
+
+# ----------------------------------------------------------------------------------------------- 0. idioma
+Clear-Host
+Linha
+Write-Host '   TRIAGEM E CORTES  ·  TRIAGE AND CUTS  ·  SICHTUNG UND SCHNITTE' -ForegroundColor Yellow
+Linha
+if ($env:TEC_IDIOMA -in @('pt', 'en', 'de')) { $script:IDIOMA = $env:TEC_IDIOMA }
+else {
+    Write-Host ''
+    Write-Host '   1 = Português'
+    Write-Host '   2 = English'
+    Write-Host '   3 = Deutsch'
+    $r = Read-Host '   Idioma / Language / Sprache [1]'
+    $script:IDIOMA = switch ($r.Trim()) { '2' { 'en' } '3' { 'de' } default { 'pt' } }
+}
+
+try {
+    # ------------------------------------------------------------------------------------------- 1. o que vai acontecer
+    $PASTA = PastaInstalada
+    if ($PASTA -and (ExportandoAgora)) {
+        Aviso 'Há uma exportação em andamento. O programa não foi alterado. Quando ela terminar, rode o atualizador de novo.' 'An export is in progress. The program was not changed. When it finishes, run the updater again.' 'Ein Export läuft gerade. Das Programm wurde nicht geändert. Starten Sie das Update erneut, wenn er fertig ist.'
+        return
+    }
+    $atual = if ($PASTA) { (Get-Content (Join-Path $PASTA 'versao.json') -Raw -Encoding UTF8 | ConvertFrom-Json).versao } else { $null }
+    if ($env:TEC_ZIP) { $nova = $null }
+    else {
+        try { $nova = Invoke-RestMethod $URL_VERSAO -UseBasicParsing }
+        catch { Para 'Não consegui falar com o GitHub. Confira a internet e tente de novo.' "I couldn't reach GitHub. Check the internet connection and try again." 'GitHub ist nicht erreichbar. Prüfen Sie die Internetverbindung und versuchen Sie es erneut.' }
+    }
+    Write-Host ''
+    if ($atual) {
+        Diz "Triagem e Cortes já instalado nesta pasta (versão $atual):" "Triage and Cuts is already installed in this folder (version $atual):" "Sichtung und Schnitte ist in diesem Ordner schon installiert (Version $atual):"
+        Diz "   $PASTA" "   $PASTA" "   $PASTA"
+        if ($nova) {
+            Diz "Versão no GitHub: $($nova.versao)  ($($nova.data))" "Version on GitHub: $($nova.versao)  ($($nova.data))" "Version auf GitHub: $($nova.versao)  ($($nova.data))"
+            Write-Host ''
+            Write-Host ('   ' + (T 'O que mudou:' "What's new:" 'Was ist neu:')) -ForegroundColor Yellow
+            Write-Host ('   ' + (T $nova.novidades.pt $nova.novidades.en $nova.novidades.de))
+            if ($nova.versao -eq $atual -and -not (Pergunta 'Você já tem esta versão. Instalar de novo mesmo assim (conserta arquivos faltando)?' 'You already have this version. Install it again anyway (repairs missing files)?' 'Sie haben diese Version schon. Trotzdem neu installieren (repariert fehlende Dateien)?' $false)) {
+                Write-Host ''; Ok 'Nada a fazer: o programa já está na versão mais nova.' 'Nothing to do: the program is already up to date.' 'Nichts zu tun: Das Programm ist schon auf dem neuesten Stand.'
+                return
+            }
+        }
+    } else {
+        Diz 'Este instalador vai preparar o Triagem e Cortes neste computador. Ele explica cada passo.' 'This installer will set up Triage and Cuts on this computer. It explains every step.' 'Dieses Installationsprogramm richtet Sichtung und Schnitte auf diesem Computer ein. Es erklärt jeden Schritt.'
+        if ($nova) { Diz "Versão: $($nova.versao)  ($($nova.data))" "Version: $($nova.versao)  ($($nova.data))" "Version: $($nova.versao)  ($($nova.data))" }
+        $PASTA = EscolhePasta
+        Diz "Pasta do programa: $PASTA" "Program folder: $PASTA" "Programmordner: $PASTA"
+    }
+    Write-Host ''
+    Diz 'O que pode ser baixado (só o que faltar; tudo gratuito, das páginas oficiais):' 'What may be downloaded (only what is missing; all free, from the official sources):' 'Was heruntergeladen werden kann (nur was fehlt; alles kostenlos, von den offiziellen Seiten):'
+    Diz '  • Python 3.13 ............ a linguagem em que o programa é escrito (~30 MB)' '  • Python 3.13 ............ the language the program is written in (~30 MB)' '  • Python 3.13 ............ die Sprache, in der das Programm geschrieben ist (~30 MB)'
+    Diz '  • ffmpeg (com ffprobe) ... corta, junta e mede o áudio dos vídeos (~100 MB)' '  • ffmpeg (with ffprobe) .. cuts, joins and measures the audio of the videos (~100 MB)' '  • ffmpeg (mit ffprobe) ... schneidet, verbindet und misst den Ton der Videos (~100 MB)'
+    Diz '  • O programa ............. Triagem e Cortes (poucos MB)' '  • The program ............ Triage and Cuts (a few MB)' '  • Das Programm ........... Sichtung und Schnitte (wenige MB)'
+    Write-Host ''
+    Diz 'Antes de continuar, saiba que:' 'Before you continue, please note:' 'Bevor Sie fortfahren:'
+    Diz '  • Leva poucos minutos, conforme a internet. Espaço em disco: uns 500 MB livres.' '  • It takes a few minutes, depending on the internet. Disk space: about 500 MB free.' '  • Es dauert einige Minuten, je nach Internet. Speicherplatz: etwa 500 MB frei.'
+    Diz '  • Ao continuar, você aceita os termos de uso do Python e do ffmpeg (o instalador aceita por você).' '  • By continuing you accept the licence terms of Python and ffmpeg (the installer accepts them for you).' '  • Mit dem Fortfahren akzeptieren Sie die Lizenzbedingungen von Python und ffmpeg (das Installationsprogramm akzeptiert sie für Sie).'
+    Diz '  • No Windows: atalhos na área de trabalho e no menu Iniciar, e uma anotação no registro com a pasta instalada.' '  • In Windows: shortcuts on the desktop and in the Start menu, and a registry entry with the installed folder.' '  • Unter Windows: Verknüpfungen auf dem Desktop und im Startmenü sowie ein Registry-Eintrag mit dem Installationsordner.'
+    Diz '  • Seus vídeos ficam no seu computador, o programa não os envia. A internet só é usada para instalar e para ver se saiu versão nova.' '  • Your videos stay on your computer; the program does not send them anywhere. The internet is only used to install and to check for a new version.' '  • Ihre Videos bleiben auf Ihrem Computer, das Programm sendet sie nicht. Das Internet wird nur zur Installation und zur Suche nach einer neuen Version genutzt.'
+    Diz '  • Os originais nunca são alterados: tudo vai para uma pasta nova (Registros), dentro da pasta dos vídeos.' '  • The originals are never changed: everything goes into a new folder (Records) inside the videos folder.' '  • Die Originale werden nie verändert: Alles landet in einem neuen Ordner (Aufnahmen) im Videoordner.'
+    Diz '  • Para desinstalar: apague a pasta do programa e os atalhos. Python e ffmpeg saem em Configurações > Aplicativos.' '  • To uninstall: delete the program folder and the shortcuts. Python and ffmpeg are removed in Settings > Apps.' '  • Zum Deinstallieren: Programmordner und Verknüpfungen löschen. Python und ffmpeg entfernen Sie unter Einstellungen > Apps.'
+    Write-Host ''
+    if (-not (Pergunta 'Continuar?' 'Continue?' 'Fortfahren?')) { Diz 'Cancelado. Nada foi instalado.' 'Cancelled. Nothing was installed.' 'Abgebrochen. Es wurde nichts installiert.'; return }
+
+    # ------------------------------------------------------------------------------------------- 2. programas de apoio
+    AtualizaPath
+    if (-not $env:TEC_SEM_PROGRAMAS) {
+        Titulo '1/3  Python 3.13 — a linguagem do programa' '1/3  Python 3.13 — the program language' '1/3  Python 3.13 — die Sprache des Programms'
+        if (VersaoPy) { Ok "já instalado ($(VersaoPy))" "already installed ($(VersaoPy))" "schon installiert ($(VersaoPy))" }
+        else {
+            Diz 'Baixando e instalando o Python 3.13 (python.org)…' 'Downloading and installing Python 3.13 (python.org)…' 'Python 3.13 wird heruntergeladen und installiert (python.org)…'
+            InstalaComWinget 'Python.Python.3.13' 'Python 3.13' '--scope user' { [bool](VersaoPy) }
+            if (-not (VersaoPy)) { Para 'O Python 3.13 não ficou disponível. Feche esta janela, abra outra e cole o comando de novo.' 'Python 3.13 is not available yet. Close this window, open a new one and paste the command again.' 'Python 3.13 ist noch nicht verfügbar. Schließen Sie dieses Fenster, öffnen Sie ein neues und fügen Sie den Befehl erneut ein.' }
+            Ok "instalado ($(VersaoPy))" "installed ($(VersaoPy))" "installiert ($(VersaoPy))"
+        }
+
+        Titulo '2/3  ffmpeg — corta, junta e mede o áudio' '2/3  ffmpeg — cuts, joins and measures the audio' '2/3  ffmpeg — schneidet, verbindet und misst den Ton'
+        if ((Tem 'ffmpeg') -and (Tem 'ffprobe')) { Ok 'já instalado' 'already installed' 'schon installiert' }
+        else {
+            Diz 'Baixando e instalando o ffmpeg (gyan.dev)…' 'Downloading and installing ffmpeg (gyan.dev)…' 'ffmpeg wird heruntergeladen und installiert (gyan.dev)…'
+            InstalaComWinget 'Gyan.FFmpeg' 'ffmpeg' '' { (Tem 'ffmpeg') -and (Tem 'ffprobe') }
+            if (-not (Tem 'ffmpeg')) { Para 'O ffmpeg não ficou disponível. Feche esta janela, abra outra e cole o comando de novo.' 'ffmpeg is not available yet. Close this window, open a new one and paste the command again.' 'ffmpeg ist noch nicht verfügbar. Schließen Sie dieses Fenster, öffnen Sie ein neues und fügen Sie den Befehl erneut ein.' }
+            Ok 'instalado' 'installed' 'installiert'
+        }
+    }
+
+    # ------------------------------------------------------------------------------------------- 3. o programa
+    Titulo '3/3  Triagem e Cortes — o programa' '3/3  Triage and Cuts — the program' '3/3  Sichtung und Schnitte — das Programm'
+    $tmp = Join-Path $env:TEMP ('triagem-e-cortes-' + [guid]::NewGuid().ToString('N').Substring(0, 8))
+    New-Item -ItemType Directory -Force $tmp | Out-Null
+    $zip = Join-Path $tmp 'triagem-e-cortes.zip'
+    if ($env:TEC_ZIP) { Copy-Item $env:TEC_ZIP $zip }
+    else {
+        Diz 'Baixando do GitHub…' 'Downloading from GitHub…' 'Download von GitHub…'
+        try { Invoke-WebRequest $URL_ZIP -OutFile $zip -UseBasicParsing }
+        catch { Para 'Não consegui baixar o programa. Confira a internet e tente de novo.' "I couldn't download the program. Check the internet connection and try again." 'Das Programm konnte nicht heruntergeladen werden. Prüfen Sie die Internetverbindung und versuchen Sie es erneut.' }
+    }
+    $novoDir = Join-Path $tmp 'novo'
+    Diz 'Abrindo o pacote…' 'Unpacking…' 'Entpacken…'
+    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    [IO.Compression.ZipFile]::ExtractToDirectory($zip, $novoDir)
+    $manNovo = Get-Content (Join-Path $novoDir 'manifesto.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+    $arqNovos = @($manNovo.arquivos.PSObject.Properties.Name)
+    # confere a impressão digital de cada arquivo (download incompleto ou estragado = para antes de mexer em algo)
+    $sha = [Security.Cryptography.SHA256]::Create()
+    foreach ($f in $arqNovos) {
+        if ($f -eq 'manifesto.json') { continue }
+        $p = Join-Path $novoDir $f
+        if (-not (Test-Path -LiteralPath $p)) { Para "Pacote incompleto (falta $f). Tente de novo." "Incomplete package ($f is missing). Try again." "Unvollständiges Paket ($f fehlt). Versuchen Sie es erneut." }
+        $h = -join ($sha.ComputeHash([IO.File]::ReadAllBytes($p)) | ForEach-Object { $_.ToString('x2') })
+        if ($h -ne $manNovo.arquivos.$f) { Para "Pacote estragado ($f). Tente de novo." "Damaged package ($f). Try again." "Beschädigtes Paket ($f). Versuchen Sie es erneut." }
+    }
+    Ok "pacote conferido ($($arqNovos.Count) arquivos, versão $($manNovo.versao))" "package checked ($($arqNovos.Count) files, version $($manNovo.versao))" "Paket geprüft ($($arqNovos.Count) Dateien, Version $($manNovo.versao))"
+
+    New-Item -ItemType Directory -Force $PASTA | Out-Null
+    $manVelhoP = Join-Path $PASTA 'manifesto.json'
+    $arqVelhos = @()
+    if (Test-Path $manVelhoP) { $arqVelhos = @((Get-Content $manVelhoP -Raw -Encoding UTF8 | ConvertFrom-Json).arquivos.PSObject.Properties.Name) }
+    # (o Python já leu os arquivos ao ligar: trocar enquanto o programa está aberto é seguro; a versão nova vale na próxima abertura)
+    Diz 'Copiando os arquivos do programa…' 'Copying the program files…' 'Programmdateien werden kopiert…'
+    foreach ($f in $arqNovos) {
+        $dst = Join-Path $PASTA $f
+        New-Item -ItemType Directory -Force (Split-Path $dst) | Out-Null
+        Copy-Item -LiteralPath (Join-Path $novoDir $f) -Destination $dst -Force
+    }
+    Copy-Item -LiteralPath (Join-Path $novoDir 'manifesto.json') -Destination $manVelhoP -Force
+    # arquivos que a versão nova não tem mais (só os que vieram com o programa)
+    $setNovos = New-Object 'System.Collections.Generic.HashSet[string]' (, [string[]]$arqNovos)
+    foreach ($f in $arqVelhos) {
+        if (-not $setNovos.Contains($f)) {
+            $p = Join-Path $PASTA $f
+            if (Test-Path -LiteralPath $p) { Remove-Item -LiteralPath $p -Force }
+        }
+    }
+    if (-not $env:TEC_PASTA) { New-Item -Path $REG -Force | Out-Null; Set-ItemProperty -Path $REG -Name 'Pasta' -Value $PASTA }
+    Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue
+    Ok "programa na pasta $PASTA" "program in $PASTA" "Programm im Ordner $PASTA"
+
+    # ------------------------------------------------------------------------------------------- 4. atalhos
+    $abrir = Join-Path $PASTA 'Abrir Triagem e Cortes.bat'
+    $icone = Join-Path $PASTA 'static\icone.ico'
+    $atualizar = Join-Path $PASTA 'Atualizar Triagem e Cortes.bat'
+    Set-Content -LiteralPath $atualizar -Encoding ASCII -Value @(
+        '@echo off', 'title Atualizar Triagem e Cortes',
+        "powershell -NoProfile -ExecutionPolicy Bypass -Command `"$COMANDO`"", 'pause')
+    if (-not $env:TEC_SEM_ATALHOS) {
+        $sh = New-Object -ComObject WScript.Shell
+        $menu = Join-Path ([Environment]::GetFolderPath('Programs')) $NOME
+        New-Item -ItemType Directory -Force $menu | Out-Null
+        $pyw = (Get-Command 'pyw.exe' -ErrorAction SilentlyContinue | Select-Object -First 1).Source
+        foreach ($l in @(@([Environment]::GetFolderPath('Desktop'), $NOME, $true),
+                         @($menu, $NOME, $true),
+                         @($menu, (T 'Atualizar Triagem e Cortes' 'Update Triage and Cuts' 'Sichtung und Schnitte aktualisieren'), $false))) {
+            $k = $sh.CreateShortcut((Join-Path $l[0] ($l[1] + '.lnk')))
+            if ($l[2] -and $pyw) {   # sem janela preta: o servidor roda escondido e se encerra sozinho depois que a página é fechada
+                $k.TargetPath = $pyw; $k.Arguments = '-3.13 "abrir.pyw"'
+            } elseif ($l[2]) { $k.TargetPath = $abrir } else { $k.TargetPath = $atualizar }
+            $k.WorkingDirectory = $PASTA; $k.IconLocation = $icone; $k.Save()
+        }
+        Ok 'atalho "Triagem e Cortes" na área de trabalho e no menu Iniciar' '"Triage and Cuts" shortcut on the desktop and in the Start menu' 'Verknüpfung "Sichtung und Schnitte" auf dem Desktop und im Startmenü'
+    }
+
+    # ------------------------------------------------------------------------------------------- pronto
+    Write-Host ''
+    Linha
+    Write-Host ('   ' + (T "PRONTO! Triagem e Cortes $($manNovo.versao) instalado." "DONE! Triage and Cuts $($manNovo.versao) installed." "FERTIG! Sichtung und Schnitte $($manNovo.versao) ist installiert.")) -ForegroundColor Green
+    Linha
+    Diz 'Para abrir: dois cliques em "Triagem e Cortes" na área de trabalho.' 'To open: double-click "Triagem e Cortes" on the desktop.' 'Zum Öffnen: Doppelklick auf "Triagem e Cortes" auf dem Desktop.'
+    Diz 'Para atualizar quando sair versão nova: cole o mesmo comando, ou use "Atualizar Triagem e Cortes" no menu Iniciar.' "To update when a new version comes out: paste the same command, or use 'Update Triage and Cuts' in the Start menu." 'Zum Aktualisieren, wenn eine neue Version erscheint: denselben Befehl einfügen oder im Startmenü "Sichtung und Schnitte aktualisieren" benutzen.'
+    if (-not $SEM_PERGUNTAS -and (Pergunta 'Abrir o programa agora?' 'Open the program now?' 'Programm jetzt öffnen?')) { Start-Process $abrir -WorkingDirectory $PASTA }
+}
+catch {
+    if ($_.Exception.Message -ne 'parou') {
+        Write-Host ''
+        Write-Host ('   X   ' + (T 'Erro inesperado: ' 'Unexpected error: ' 'Unerwarteter Fehler: ') + $_.Exception.Message) -ForegroundColor Red
+        Write-Host ('   ' + (T 'Nada do que você já tinha foi apagado. Mande uma foto desta tela para quem te passou o programa.' 'Nothing you already had was deleted. Send a picture of this screen to whoever gave you the program.' 'Es wurde nichts gelöscht. Senden Sie ein Foto dieses Bildschirms an die Person, die Ihnen das Programm gegeben hat.')) -ForegroundColor DarkYellow
+    }
+}
