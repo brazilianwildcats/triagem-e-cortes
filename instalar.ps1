@@ -161,10 +161,10 @@ try {
     Diz 'O que pode ser baixado (só o que faltar; tudo gratuito, das páginas oficiais):' 'What may be downloaded (only what is missing; all free, from the official sources):' 'Was heruntergeladen werden kann (nur was fehlt; alles kostenlos, von den offiziellen Seiten):'
     Diz '  • Python 3.13 ............ a linguagem em que o programa é escrito (29,9 MB)' '  • Python 3.13 ............ the language the program is written in (29.9 MB)' '  • Python 3.13 ............ die Sprache, in der das Programm geschrieben ist (29,9 MB)'
     Diz '  • ffmpeg (com ffprobe) ... corta, junta e mede o áudio dos vídeos (264,3 MB)' '  • ffmpeg (with ffprobe) .. cuts, joins and measures the audio of the videos (264.3 MB)' '  • ffmpeg (mit ffprobe) ... schneidet, verbindet und misst den Ton der Videos (264,3 MB)'
-    Diz '  • O programa ............. Triagem e Cortes (98,0 KB (100.396 bytes))' '  • The program ............ Triage and Cuts (98.0 KB (100,396 bytes))' '  • Das Programm ........... Sichtung und Schnitte (98,0 KB (100.396 Bytes))'
+    Diz '  • O programa ............. Triagem e Cortes (103,2 KB (105.674 bytes))' '  • The program ............ Triage and Cuts (103.2 KB (105,674 bytes))' '  • Das Programm ........... Sichtung und Schnitte (103,2 KB (105.674 Bytes))'
     Write-Host ''
     Diz 'Antes de continuar, saiba que:' 'Before you continue, please note:' 'Bevor Sie fortfahren:'
-    Diz '  • Leva poucos minutos, conforme a internet. Espaço livre recomendado em disco: 1 GB.' '  • It takes a few minutes, depending on the internet. Recommended free disk space: 1 GB.' '  • Es dauert einige Minuten, je nach Internet. Speicherplatz: etwa 500 MB frei.'
+    Diz '  • Leva poucos minutos, conforme a internet. Espaço livre recomendado em disco: 1 GB.' '  • It takes a few minutes, depending on the internet. Recommended free disk space: 1 GB.' '  • Es dauert einige Minuten, je nach Internet. Speicherplatz: 1 GB frei.'
     Diz '  • Ao continuar, você aceita os termos de uso do Python e do ffmpeg (o instalador aceita por você).' '  • By continuing you accept the licence terms of Python and ffmpeg (the installer accepts them for you).' '  • Mit dem Fortfahren akzeptieren Sie die Lizenzbedingungen von Python und ffmpeg (das Installationsprogramm akzeptiert sie für Sie).'
     Diz '  • No Windows: atalhos na área de trabalho e no menu Iniciar, e uma anotação no registro com a pasta instalada.' '  • In Windows: shortcuts on the desktop and in the Start menu, and a registry entry with the installed folder.' '  • Unter Windows: Verknüpfungen auf dem Desktop und im Startmenü sowie ein Registry-Eintrag mit dem Installationsordner.'
     Diz '  • Seus vídeos ficam no seu computador, o programa não os envia. A internet só é usada para instalar e para ver se saiu versão nova.' '  • Your videos stay on your computer; the program does not send them anywhere. The internet is only used to install and to check for a new version.' '  • Ihre Videos bleiben auf Ihrem Computer, das Programm sendet sie nicht. Das Internet wird nur zur Installation und zur Suche nach einer neuen Version genutzt.'
@@ -206,12 +206,26 @@ try {
         try { Invoke-WebRequest $URL_ZIP -OutFile $zip -UseBasicParsing }
         catch { Para 'Não consegui baixar o programa. Confira a internet e tente de novo.' "I couldn't download the program. Check the internet connection and try again." 'Das Programm konnte nicht heruntergeladen werden. Prüfen Sie die Internetverbindung und versuchen Sie es erneut.' }
     }
+    if (-not $env:TEC_ZIP) {   # o zip baixado precisa ter a impressão digital (SHA-256) que o versao.json anuncia
+        $esperado = ([string]$nova.zip_sha256).Trim().ToLower()
+        $real = (Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash.ToLower()
+        if ($esperado -notmatch '^[0-9a-f]{64}$' -or $esperado -ne $real) { Para 'O pacote baixado não confere com a impressão digital publicada. Nada foi instalado. Tente de novo mais tarde.' 'The downloaded package does not match the published fingerprint. Nothing was installed. Try again later.' 'Das heruntergeladene Paket stimmt nicht mit dem veröffentlichten Fingerabdruck überein. Es wurde nichts installiert. Versuchen Sie es später erneut.' }
+    }
     $novoDir = Join-Path $tmp 'novo'
     Diz 'Abrindo o pacote…' 'Unpacking…' 'Entpacken…'
     Add-Type -AssemblyName System.IO.Compression.FileSystem
     [IO.Compression.ZipFile]::ExtractToDirectory($zip, $novoDir)
     $manNovo = Get-Content (Join-Path $novoDir 'manifesto.json') -Raw -Encoding UTF8 | ConvertFrom-Json
     $arqNovos = @($manNovo.arquivos.PSObject.Properties.Name)
+    # os nomes do manifesto precisam ficar DENTRO da pasta do programa (nada de "..", caminho absoluto ou unidade)
+    function CaminhoSeguro($base, $rel) {
+        if (-not $rel -or [IO.Path]::IsPathRooted($rel) -or $rel -match '(^|[\\/])\.\.([\\/]|$)' -or $rel -match '[:*?"<>|]') { return $false }
+        $b = [IO.Path]::GetFullPath($base).TrimEnd('\') + '\'
+        return [IO.Path]::GetFullPath((Join-Path $base $rel)).StartsWith($b, [StringComparison]::OrdinalIgnoreCase)
+    }
+    foreach ($f in $arqNovos) {
+        if (-not (CaminhoSeguro $novoDir $f) -or -not (CaminhoSeguro $PASTA $f)) { Para "Pacote com nome de arquivo inválido ($f). Nada foi instalado." "Package with an invalid file name ($f). Nothing was installed." "Paket mit ungültigem Dateinamen ($f). Es wurde nichts installiert." }
+    }
     # confere a impressão digital de cada arquivo (download incompleto ou estragado = para antes de mexer em algo)
     $sha = [Security.Cryptography.SHA256]::Create()
     foreach ($f in $arqNovos) {
@@ -238,7 +252,7 @@ try {
     # arquivos que a versão nova não tem mais (só os que vieram com o programa)
     $setNovos = New-Object 'System.Collections.Generic.HashSet[string]' (, [string[]]$arqNovos)
     foreach ($f in $arqVelhos) {
-        if (-not $setNovos.Contains($f)) {
+        if (-not $setNovos.Contains($f) -and (CaminhoSeguro $PASTA $f)) {
             $p = Join-Path $PASTA $f
             if (Test-Path -LiteralPath $p) { Remove-Item -LiteralPath $p -Force }
         }

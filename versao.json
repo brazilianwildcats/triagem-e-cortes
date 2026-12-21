@@ -1,9 +1,11 @@
 {
- "versao": "0.1.1",
+ "versao": "0.1.2",
  "data": "2026-12-21",
  "novidades": {
-  "pt": "Novo: ao abrir, o programa vê se saiu versão nova e mostra os botões Atualizar agora e Agora não. Corrigido: registro com Entra na sequência única desmarcado não vai mais para a sequência.",
-  "en": "New: on opening, the program checks for a new version and shows the Update now and Not now buttons. Fixed: a record with Include in the single sequence unchecked no longer goes into the sequence.",
-  "de": "Neu: Beim Öffnen prüft das Programm, ob es eine neue Version gibt, und zeigt die Schaltflächen Jetzt aktualisieren und Jetzt nicht. Behoben: Eine Aufnahme mit abgewählter einzelner Sequenz landet nicht mehr in der Sequenz."
- }
+  "pt": "Mais segurança: o programa recusa pastas do Windows e de programas, nunca sobrescreve arquivos (o novo vira nome (2)), confere o espaço em disco antes de cortar, cancelar apaga o arquivo pela metade e a atualização confere a impressão digital do pacote. Arquivos que não aceitam cópia direta não são mais recodificados: aparecem como aviso no relatório. Também: ffmpeg em prioridade baixa e pequenos acertos.",
+  "en": "Safer: the program refuses Windows and program folders, never overwrites files (the new one becomes name (2)), checks disk space before cutting, cancelling deletes the half-written file, and updates check the package fingerprint. Files that cannot be copied directly are no longer re-encoded: they show up as a warning in the report. Also: ffmpeg runs at low priority and small fixes.",
+  "de": "Sicherer: Das Programm lehnt Windows- und Programmordner ab, überschreibt nie Dateien (die neue heißt Name (2)), prüft vor dem Schneiden den Speicherplatz, Abbrechen löscht die halb geschriebene Datei und Updates prüfen den Fingerabdruck des Pakets. Dateien, die sich nicht direkt kopieren lassen, werden nicht mehr neu kodiert: Sie erscheinen als Warnung im Bericht. Außerdem: ffmpeg läuft mit niedriger Priorität, dazu kleine Korrekturen."
+ },
+ "instalador_sha256": "b8ded6fbe681c8f50c7d9e59453af5c5ea3110fbc69a83859fedf1605f4fbb00",
+ "zip_sha256": "eca978170983e49ae6c7359d333725e6e82cfee00b55cda0f3314670d1aa625a"
 }
