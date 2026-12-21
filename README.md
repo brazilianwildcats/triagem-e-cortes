@@ -34,11 +34,11 @@ Só o que faltar, tudo das páginas oficiais e sem precisar de administrador:
 
 | Programa | Para que serve | Tamanho |
 |---|---|---|
-| **Python 3.13** | a linguagem em que o programa é escrito | ~30 MB |
-| **ffmpeg** (com ffprobe) | corta, junta e mede o áudio dos vídeos | ~100 MB |
-| **Triagem e Cortes** | o programa, em `C:\Triagem e Cortes` | ~100 KB |
+| **Python 3.13** | a linguagem em que o programa é escrito | 29,9 MB (instalador do Python 3.13.17) |
+| **ffmpeg** (com ffprobe) | corta, junta e mede o áudio dos vídeos | 264,3 MB (ffmpeg 9.1, versão completa) |
+| **Triagem e Cortes** | o programa, em `C:\Triagem e Cortes` | 98,0 KB (100.396 bytes) |
 
-Também são criados atalhos na área de trabalho e no menu Iniciar, e uma anotação no registro do Windows com a pasta instalada. Espaço em disco: uns 500 MB livres.
+Também são criados atalhos na área de trabalho e no menu Iniciar, e uma anotação no registro do Windows com a pasta instalada. Espaço livre recomendado em disco: 1 GB. Tamanhos conferidos em 21/12/2026; o Python e o ffmpeg mudam quando saem versões novas.
 
 ### Como instalar
 
@@ -90,11 +90,11 @@ Only what is missing, all from the official sources and without administrator ri
 
 | Program | What it is for | Size |
 |---|---|---|
-| **Python 3.13** | the language the program is written in | ~30 MB |
-| **ffmpeg** (with ffprobe) | cuts, joins and measures the audio of the videos | ~100 MB |
-| **Triagem e Cortes** | the program, in `C:\Triagem e Cortes` | ~100 KB |
+| **Python 3.13** | the language the program is written in | 29.9 MB (Python 3.13.17 installer) |
+| **ffmpeg** (with ffprobe) | cuts, joins and measures the audio of the videos | 264.3 MB (ffmpeg 9.1, full build) |
+| **Triagem e Cortes** | the program, in `C:\Triagem e Cortes` | 98.0 KB (100,396 bytes) |
 
-Shortcuts are created on the desktop and in the Start menu, and a registry entry records the installed folder. Disk space: about 500 MB free.
+Shortcuts are created on the desktop and in the Start menu, and a registry entry records the installed folder. Recommended free disk space: 1 GB. Sizes checked on 2026-12-21; Python and ffmpeg change when new versions come out.
 
 ### How to install
 
@@ -146,11 +146,11 @@ Nur, was fehlt, alles von den offiziellen Seiten und ohne Administratorrechte:
 
 | Programm | Wofür | Größe |
 |---|---|---|
-| **Python 3.13** | die Sprache, in der das Programm geschrieben ist | ~30 MB |
-| **ffmpeg** (mit ffprobe) | schneidet, verbindet und misst den Ton der Videos | ~100 MB |
-| **Triagem e Cortes** | das Programm, in `C:\Triagem e Cortes` | ~100 KB |
+| **Python 3.13** | die Sprache, in der das Programm geschrieben ist | 29,9 MB (Installer von Python 3.13.17) |
+| **ffmpeg** (mit ffprobe) | schneidet, verbindet und misst den Ton der Videos | 264,3 MB (ffmpeg 9.1, Vollversion) |
+| **Triagem e Cortes** | das Programm, in `C:\Triagem e Cortes` | 98,0 KB (100.396 Bytes) |
 
-Es werden Verknüpfungen auf dem Desktop und im Startmenü angelegt, und ein Registry-Eintrag merkt sich den Installationsordner. Speicherplatz: etwa 500 MB frei.
+Es werden Verknüpfungen auf dem Desktop und im Startmenü angelegt, und ein Registry-Eintrag merkt sich den Installationsordner. Empfohlener freier Speicherplatz: 1 GB. Größen geprüft am 21.12.2026; Python und ffmpeg ändern sich, wenn neue Versionen erscheinen.
 
 ### So installieren Sie
 
