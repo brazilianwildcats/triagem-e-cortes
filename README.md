@@ -36,7 +36,7 @@ Só o que faltar, tudo das páginas oficiais e sem precisar de administrador:
 |---|---|---|
 | **Python 3.13** | a linguagem em que o programa é escrito | ~30 MB |
 | **ffmpeg** (com ffprobe) | corta, junta e mede o áudio dos vídeos | ~100 MB |
-| **Triagem e Cortes** | o programa, em `C:\Triagem e Cortes` | poucos MB |
+| **Triagem e Cortes** | o programa, em `C:\Triagem e Cortes` | ~100 KB |
 
 Também são criados atalhos na área de trabalho e no menu Iniciar, e uma anotação no registro do Windows com a pasta instalada. Espaço em disco: uns 500 MB livres.
 
@@ -92,7 +92,7 @@ Only what is missing, all from the official sources and without administrator ri
 |---|---|---|
 | **Python 3.13** | the language the program is written in | ~30 MB |
 | **ffmpeg** (with ffprobe) | cuts, joins and measures the audio of the videos | ~100 MB |
-| **Triagem e Cortes** | the program, in `C:\Triagem e Cortes` | a few MB |
+| **Triagem e Cortes** | the program, in `C:\Triagem e Cortes` | ~100 KB |
 
 Shortcuts are created on the desktop and in the Start menu, and a registry entry records the installed folder. Disk space: about 500 MB free.
 
@@ -148,7 +148,7 @@ Nur, was fehlt, alles von den offiziellen Seiten und ohne Administratorrechte:
 |---|---|---|
 | **Python 3.13** | die Sprache, in der das Programm geschrieben ist | ~30 MB |
 | **ffmpeg** (mit ffprobe) | schneidet, verbindet und misst den Ton der Videos | ~100 MB |
-| **Triagem e Cortes** | das Programm, in `C:\Triagem e Cortes` | wenige MB |
+| **Triagem e Cortes** | das Programm, in `C:\Triagem e Cortes` | ~100 KB |
 
 Es werden Verknüpfungen auf dem Desktop und im Startmenü angelegt, und ein Registry-Eintrag merkt sich den Installationsordner. Speicherplatz: etwa 500 MB frei.
 

@@ -1,9 +1,9 @@
 {
- "versao": "0.1.0",
+ "versao": "0.1.1",
  "data": "2026-12-21",
  "novidades": {
-  "pt": "Primeira versão do Triagem e Cortes como programa separado: organiza e corta os vídeos de uma retirada de câmera de trilha (aproveitar ou descartar, marcar o trecho do animal, cortes sem recodificar, reforço de áudio, sequência única), em português, inglês e alemão.",
-  "en": "First version of Triage and Cuts as a separate program: sorts and cuts the videos of a trail camera pickup (keep or discard, mark the animal's part, cuts without re-encoding, audio boost, single sequence), in Portuguese, English and German.",
-  "de": "Erste Version von Sichtung und Schnitte als eigenständiges Programm: sortiert und schneidet die Videos einer Wildkamera-Abholung (behalten oder verwerfen, Tierabschnitt markieren, Schnitte ohne Neukodierung, Tonverstärkung, einzelne Sequenz), auf Portugiesisch, Englisch und Deutsch."
+  "pt": "Novo: ao abrir, o programa vê se saiu versão nova e mostra os botões Atualizar agora e Agora não. Corrigido: registro com Entra na sequência única desmarcado não vai mais para a sequência.",
+  "en": "New: on opening, the program checks for a new version and shows the Update now and Not now buttons. Fixed: a record with Include in the single sequence unchecked no longer goes into the sequence.",
+  "de": "Neu: Beim Öffnen prüft das Programm, ob es eine neue Version gibt, und zeigt die Schaltflächen Jetzt aktualisieren und Jetzt nicht. Behoben: Eine Aufnahme mit abgewählter einzelner Sequenz landet nicht mehr in der Sequenz."
  }
 }
