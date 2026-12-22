@@ -176,7 +176,7 @@ try {
     Diz 'O que será instalado (só o que faltar; tudo gratuito, das páginas oficiais):' 'What will be installed (only what is missing; all free, from the official sources):' 'Was installiert wird (nur was fehlt; alles kostenlos, von den offiziellen Seiten):'
     Diz "  • Python 3.13 ............ a linguagem em que o programa é escrito (29,9 MB) $(Estado $temPy)" "  • Python 3.13 ............ the language the program is written in (29.9 MB) $(Estado $temPy)" "  • Python 3.13 ............ die Sprache, in der das Programm geschrieben ist (29,9 MB) $(Estado $temPy)"
     Diz "  • ffmpeg (com ffprobe) ... corta e junta os vídeos e mede o áudio (264,3 MB) $(Estado $temFf)" "  • ffmpeg (with ffprobe) .. cuts and joins the videos and measures the audio (264.3 MB) $(Estado $temFf)" "  • ffmpeg (mit ffprobe) ... schneidet und verbindet die Videos und misst den Ton (264,3 MB) $(Estado $temFf)"
-    Diz '  • O programa ............. Trailcut (109,9 KB (112.527 bytes))' '  • The program ............ Trailcut (109.9 KB (112,527 bytes))' '  • Das Programm ........... Trailcut (109,9 KB (112.527 Bytes))'
+    Diz '  • O programa ............. Trailcut (110,5 KB (113.122 bytes))' '  • The program ............ Trailcut (110.5 KB (113,122 bytes))' '  • Das Programm ........... Trailcut (110,5 KB (113.122 Bytes))'
     Write-Host ''
     Diz 'Antes de continuar, saiba que:' 'Before you continue, please note:' 'Bevor Sie fortfahren:'
     Diz '  • Leva poucos minutos, conforme a internet. Espaço livre recomendado em disco: 1 GB.' '  • It takes a few minutes, depending on the internet. Recommended free disk space: 1 GB.' '  • Es dauert einige Minuten, je nach Internet. Speicherplatz: 1 GB frei.'
@@ -299,7 +299,7 @@ try {
                          @($menu, $NOME, $true),
                          @($menu, (T 'Atualizar Trailcut' 'Update Trailcut' 'Trailcut aktualisieren'), $false))) {
             $k = $sh.CreateShortcut((Join-Path $l[0] ($l[1] + '.lnk')))
-            if ($l[2] -and $pyw) {   # sem janela preta: o servidor roda escondido e se encerra sozinho depois que a página é fechada
+            if ($l[2] -and $pyw) {   # abre o programa com o terminal à vista (fechar o terminal fecha o programa)
                 $k.TargetPath = $pyw; $k.Arguments = '-3.13 "abrir.pyw"'
             } elseif ($l[2]) { $k.TargetPath = $abrir } else { $k.TargetPath = $atualizar }
             $k.WorkingDirectory = $PASTA; $k.IconLocation = $icone; $k.Save()
@@ -313,6 +313,7 @@ try {
     Write-Host ('   ' + (T "PRONTO! Trailcut $($manNovo.versao) instalado." "DONE! Trailcut $($manNovo.versao) installed." "FERTIG! Trailcut $($manNovo.versao) ist installiert.")) -ForegroundColor Green
     Linha
     Diz 'Para abrir: dois cliques em "Trailcut" na área de trabalho.' 'To open: double-click "Trailcut" on the desktop.' 'Zum Öffnen: Doppelklick auf "Trailcut" auf dem Desktop.'
+    Diz 'Junto abre uma janela de terminal: deixe-a aberta enquanto usa. Fechar essa janela fecha o programa.' 'A terminal window opens with it: keep it open while you use the program. Closing that window closes the program.' 'Dabei öffnet sich ein Terminalfenster: Lassen Sie es offen, solange Sie das Programm benutzen. Wird es geschlossen, endet das Programm.'
     Diz 'Para atualizar: quando sair versão nova, o próprio programa avisa e mostra o botão "Atualizar".' 'To update: when a new version comes out, the program itself tells you and shows the "Update" button.' 'Zum Aktualisieren: Erscheint eine neue Version, meldet es das Programm selbst und zeigt die Schaltfläche "Aktualisieren".'
     if (-not $SEM_PERGUNTAS -and (Pergunta 'Abrir o programa agora?' 'Open the program now?' 'Programm jetzt öffnen?')) { Start-Process $abrir -WorkingDirectory $PASTA }
 }

@@ -1,11 +1,11 @@
 {
- "versao": "0.2.4",
+ "versao": "0.2.5",
  "data": "2026-12-22",
  "novidades": {
-  "pt": "Atualização de segurança, recomendada para todos: uma pasta de vídeos recebida de outra pessoa podia trazer um arquivo de triagem malicioso; agora ele é filtrado. A página e a pasta do programa também ficaram mais protegidas. O aviso de versão nova aparece ao abrir e a cada 6 horas, com o botão Atualizar no topo. O instalador mostra o que já está instalado e o que será baixado. Quando uma exportação é recusada, o motivo aparece na hora.",
-  "en": "Security update, recommended for everyone: a video folder received from someone else could carry a malicious triage file; it is now filtered. The page and the program folder are also better protected. The new version notice appears when the program opens and every 6 hours, with an Update button at the top. The installer shows what is already installed and what will be downloaded. When an export is refused, the reason is shown right away.",
-  "de": "Sicherheitsupdate, für alle empfohlen: Ein von anderen erhaltener Videoordner konnte eine schädliche Triage-Datei enthalten; sie wird jetzt gefiltert. Auch die Seite und der Programmordner sind besser geschützt. Der Hinweis auf eine neue Version erscheint beim Öffnen und alle 6 Stunden, mit der Schaltfläche Aktualisieren oben. Das Installationsprogramm zeigt, was schon installiert ist und was heruntergeladen wird. Wird ein Export abgelehnt, erscheint der Grund sofort."
+  "pt": "O programa agora abre com a janela do terminal à vista: fechar essa janela fecha o Trailcut. Se ela for fechada, a página avisa na hora, para você não continuar marcando sem salvar. O programa não se encerra mais sozinho.",
+  "en": "The program now opens with the terminal window visible: closing that window closes Trailcut. If it is closed, the page tells you right away, so you do not keep marking without saving. The program no longer closes by itself.",
+  "de": "Das Programm öffnet sich jetzt mit sichtbarem Terminalfenster: Wird dieses Fenster geschlossen, endet Trailcut. In diesem Fall meldet es die Seite sofort, damit du nicht weiter markierst, ohne dass gespeichert wird. Das Programm beendet sich nicht mehr von selbst."
  },
- "instalador_sha256": "890f96b88810dee04882f6c7fc5681fc06f191f7e8528a0418c2b48d4965ae45",
- "zip_sha256": "c340e0a013c27c66de42cc6e3ec05577b646b0603dd47f45b7b2c59fa7aafdce"
+ "instalador_sha256": "61dfbed1da4b2ae3db69a78c8f54221a2bc8f4754c0952e6dc9db097fc4600e2",
+ "zip_sha256": "0fe9b0c5fa743ffb6216e561cd671f794be9cff8c0279eaad133d5d1196e4afb"
 }
