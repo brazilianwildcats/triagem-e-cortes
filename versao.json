@@ -1,11 +1,11 @@
 {
- "versao": "0.2.8",
+ "versao": "0.2.9",
  "data": "2026-12-22",
  "novidades": {
-  "pt": "Ao cortar e reforçar o áudio, os vídeos sem decisão agora também saem com o áudio reforçado na pasta de cortes. A imagem continua idêntica à original.",
-  "en": "When you cut and boost the audio, undecided videos now also come out with boosted audio in the cuts folder. The picture stays identical to the original.",
-  "de": "Beim Schneiden mit verstärktem Ton werden jetzt auch Videos ohne Entscheidung mit verstärktem Ton in den Ordner mit den Schnitten gelegt. Das Bild bleibt identisch mit dem Original."
+  "pt": "Cores novas: fundo claro, topo verde floresta, botões verdes e detalhes dourados. Nada muda no uso do programa.",
+  "en": "New colors: light background, forest green header, green buttons and golden details. Nothing changes in how the program works.",
+  "de": "Neue Farben: heller Hintergrund, waldgrüne Kopfzeile, grüne Schaltflächen und goldene Details. An der Bedienung ändert sich nichts."
  },
- "instalador_sha256": "e529bc58a12594a6910112b0d59e9f2b33af9957866c885f876d605b9c87859e",
- "zip_sha256": "62864e0b76ad1d3b764f56dd921fb722a81f015cc3209ba11f56b404c250778e"
+ "instalador_sha256": "10da8d3057dccf7c7521b496497434b6e8dcf367a50a92e2c4ea52dc5ddec97b",
+ "zip_sha256": "ff76eff3739c493c982fadcd981ce3521c9e0000e0e1d96bb592f73d3be5ed64"
 }
