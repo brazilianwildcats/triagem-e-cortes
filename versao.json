@@ -1,11 +1,11 @@
 {
- "versao": "0.2.3",
+ "versao": "0.2.4",
  "data": "2026-12-22",
  "novidades": {
-  "pt": "Novo: ao voltar para a lista, o vídeo onde você parou aparece destacado com \"Você parou aqui\". Quadros em três tamanhos: Pequeno, Médio e Grande. Aproveitados com borda verde e descartados com ✕. As teclas ← → Enter A D S valem na lista, no quadro destacado. Botões Anterior e Próximo ao assistir. Ao exportar, a página desce até o andamento. Textos mais simples e sem repetição.",
-  "en": "New: when you go back to the list, the video where you stopped is highlighted with \"You stopped here\". Cards in three sizes: Small, Medium and Large. Kept videos have a green border and discarded ones a ✕. The keys ← → Enter A D S work in the list, on the highlighted card. Previous and Next buttons while watching. When exporting, the page scrolls to the progress. Simpler texts without repetition.",
-  "de": "Neu: Zurück in der Liste ist das zuletzt bearbeitete Video mit \"Hier zuletzt bearbeitet\" hervorgehoben. Karten in drei Größen: Klein, Mittel und Groß. Behaltene Videos haben einen grünen Rahmen, verworfene ein ✕. Die Tasten ← → Enter A D S funktionieren in der Liste auf der hervorgehobenen Karte. Schaltflächen Zurück und Weiter beim Ansehen. Beim Exportieren springt die Seite zum Fortschritt. Einfachere Texte ohne Wiederholungen."
+  "pt": "Atualização de segurança, recomendada para todos: uma pasta de vídeos recebida de outra pessoa podia trazer um arquivo de triagem malicioso; agora ele é filtrado. A página e a pasta do programa também ficaram mais protegidas. O aviso de versão nova aparece ao abrir e a cada 6 horas, com o botão Atualizar no topo. O instalador mostra o que já está instalado e o que será baixado. Quando uma exportação é recusada, o motivo aparece na hora.",
+  "en": "Security update, recommended for everyone: a video folder received from someone else could carry a malicious triage file; it is now filtered. The page and the program folder are also better protected. The new version notice appears when the program opens and every 6 hours, with an Update button at the top. The installer shows what is already installed and what will be downloaded. When an export is refused, the reason is shown right away.",
+  "de": "Sicherheitsupdate, für alle empfohlen: Ein von anderen erhaltener Videoordner konnte eine schädliche Triage-Datei enthalten; sie wird jetzt gefiltert. Auch die Seite und der Programmordner sind besser geschützt. Der Hinweis auf eine neue Version erscheint beim Öffnen und alle 6 Stunden, mit der Schaltfläche Aktualisieren oben. Das Installationsprogramm zeigt, was schon installiert ist und was heruntergeladen wird. Wird ein Export abgelehnt, erscheint der Grund sofort."
  },
- "instalador_sha256": "2b7010bf80b5ce01f0eaf4309ee70c64257e8ba01d152df2653eabe8eec8e3e6",
- "zip_sha256": "79225f75f834d78827a4514dc5f071709e404a8fe877b393bc901132fc6e47a7"
+ "instalador_sha256": "890f96b88810dee04882f6c7fc5681fc06f191f7e8528a0418c2b48d4965ae45",
+ "zip_sha256": "c340e0a013c27c66de42cc6e3ec05577b646b0603dd47f45b7b2c59fa7aafdce"
 }

@@ -5,6 +5,7 @@
 #     irm https://raw.githubusercontent.com/brazilianwildcats/triagem-e-cortes/main/instalar.ps1 | iex
 #
 #  Instala em C:\Trailcut (sem administrador). Na atualização, troca só os arquivos do programa.
+#  A pasta do programa fica só para o seu usuário do Windows (os outros usuários do PC podem ler, não mudar).
 #  Precisa de: Python 3.13 e ffmpeg (o ffprobe vem junto). O instalador baixa o que faltar, das páginas oficiais.
 # =====================================================================================================
 $ErrorActionPreference = 'Stop'
@@ -103,6 +104,14 @@ function EscolhePasta {
     } catch { $pasta = Join-Path $env:LOCALAPPDATA 'Trailcut'; New-Item -ItemType Directory -Force $pasta | Out-Null }
     return $pasta
 }
+# pasta criada direto no C:\ nasce aberta para os outros usuários do PC mudarem os arquivos: fica só para quem instalou
+function ProtegePasta([string]$pasta) {
+    try {
+        $eu = [Security.Principal.WindowsIdentity]::GetCurrent().User.Value
+        [void](& icacls.exe $pasta /grant "*${eu}:(OI)(CI)F" /Q 2>&1)
+        if ($LASTEXITCODE -eq 0) { [void](& icacls.exe $pasta /inheritance:d /Q 2>&1); [void](& icacls.exe $pasta /remove:g '*S-1-5-11' /Q 2>&1) }
+    } catch {}
+}
 function VersaoPy { try { (& py -3.13 --version 2>$null) -join '' } catch { '' } }
 # há uma exportação em andamento? (atualizar no meio trocaria os arquivos que ela está usando)
 function ExportandoAgora {
@@ -112,7 +121,7 @@ function ExportandoAgora {
 # ----------------------------------------------------------------------------------------------- 0. idioma
 Clear-Host
 Linha
-Write-Host '   TRAILCUT  ·  TRIAGE AND CUTS  ·  SICHTUNG UND SCHNITTE' -ForegroundColor Yellow
+Write-Host '   TRAILCUT' -ForegroundColor Yellow
 Linha
 if ($env:TEC_IDIOMA -in @('pt', 'en', 'de')) { $script:IDIOMA = $env:TEC_IDIOMA }
 else {
@@ -156,18 +165,25 @@ try {
         if ($nova) { Diz "Versão: $($nova.versao)  ($($nova.data))" "Version: $($nova.versao)  ($($nova.data))" "Version: $($nova.versao)  ($($nova.data))" }
         $PASTA = EscolhePasta
         Diz "Pasta do programa: $PASTA" "Program folder: $PASTA" "Programmordner: $PASTA"
+        Write-Host ''
+        Diz 'O que é: você abre a pasta de vídeos da câmera de trilha, escolhe o que aproveitar, marca onde o animal' 'What it is: you open the folder of trail camera videos, choose what to keep, mark where the animal' 'Was es ist: Sie öffnen den Ordner mit den Wildkamera-Videos, wählen aus, was bleibt, markieren, wo das Tier'
+        Diz 'aparece, e o Trailcut gera os cortes. Os vídeos originais não são alterados.' 'appears, and Trailcut makes the cuts. The original videos are not changed.' 'zu sehen ist, und Trailcut erstellt die Schnitte. Die Originalvideos werden nicht verändert.'
     }
     Write-Host ''
-    Diz 'O que pode ser baixado (só o que faltar; tudo gratuito, das páginas oficiais):' 'What may be downloaded (only what is missing; all free, from the official sources):' 'Was heruntergeladen werden kann (nur was fehlt; alles kostenlos, von den offiziellen Seiten):'
-    Diz '  • Python 3.13 ............ a linguagem em que o programa é escrito (29,9 MB)' '  • Python 3.13 ............ the language the program is written in (29.9 MB)' '  • Python 3.13 ............ die Sprache, in der das Programm geschrieben ist (29,9 MB)'
-    Diz '  • ffmpeg (com ffprobe) ... corta, junta e mede o áudio dos vídeos (264,3 MB)' '  • ffmpeg (with ffprobe) .. cuts, joins and measures the audio of the videos (264.3 MB)' '  • ffmpeg (mit ffprobe) ... schneidet, verbindet und misst den Ton der Videos (264,3 MB)'
-    Diz '  • O programa ............. Trailcut (107,2 KB (109.754 bytes))' '  • The program ............ Trailcut (107.2 KB (109,754 bytes))' '  • Das Programm ........... Trailcut (107,2 KB (109.754 Bytes))'
+    AtualizaPath
+    $temPy = [bool](VersaoPy); $temFf = (Tem 'ffmpeg') -and (Tem 'ffprobe')
+    function Estado([bool]$tem) { if ($tem) { T '[já instalado, não baixa]' '[already installed, no download]' '[schon installiert, kein Download]' } else { T '[será baixado]' '[will be downloaded]' '[wird heruntergeladen]' } }
+    Diz 'O que será instalado (só o que faltar; tudo gratuito, das páginas oficiais):' 'What will be installed (only what is missing; all free, from the official sources):' 'Was installiert wird (nur was fehlt; alles kostenlos, von den offiziellen Seiten):'
+    Diz "  • Python 3.13 ............ a linguagem em que o programa é escrito (29,9 MB) $(Estado $temPy)" "  • Python 3.13 ............ the language the program is written in (29.9 MB) $(Estado $temPy)" "  • Python 3.13 ............ die Sprache, in der das Programm geschrieben ist (29,9 MB) $(Estado $temPy)"
+    Diz "  • ffmpeg (com ffprobe) ... corta e junta os vídeos e mede o áudio (264,3 MB) $(Estado $temFf)" "  • ffmpeg (with ffprobe) .. cuts and joins the videos and measures the audio (264.3 MB) $(Estado $temFf)" "  • ffmpeg (mit ffprobe) ... schneidet und verbindet die Videos und misst den Ton (264,3 MB) $(Estado $temFf)"
+    Diz '  • O programa ............. Trailcut (109,9 KB (112.527 bytes))' '  • The program ............ Trailcut (109.9 KB (112,527 bytes))' '  • Das Programm ........... Trailcut (109,9 KB (112.527 Bytes))'
     Write-Host ''
     Diz 'Antes de continuar, saiba que:' 'Before you continue, please note:' 'Bevor Sie fortfahren:'
     Diz '  • Leva poucos minutos, conforme a internet. Espaço livre recomendado em disco: 1 GB.' '  • It takes a few minutes, depending on the internet. Recommended free disk space: 1 GB.' '  • Es dauert einige Minuten, je nach Internet. Speicherplatz: 1 GB frei.'
     Diz '  • Ao continuar, você aceita os termos de uso do Python e do ffmpeg (o instalador aceita por você).' '  • By continuing you accept the licence terms of Python and ffmpeg (the installer accepts them for you).' '  • Mit dem Fortfahren akzeptieren Sie die Lizenzbedingungen von Python und ffmpeg (das Installationsprogramm akzeptiert sie für Sie).'
-    Diz '  • No Windows: atalhos na área de trabalho e no menu Iniciar, e uma anotação no registro com a pasta instalada.' '  • In Windows: shortcuts on the desktop and in the Start menu, and a registry entry with the installed folder.' '  • Unter Windows: Verknüpfungen auf dem Desktop und im Startmenü sowie ein Registry-Eintrag mit dem Installationsordner.'
-    Diz '  • Seus vídeos ficam no seu computador, o programa não os envia. A internet só é usada para instalar e para ver se saiu versão nova.' '  • Your videos stay on your computer; the program does not send them anywhere. The internet is only used to install and to check for a new version.' '  • Ihre Videos bleiben auf Ihrem Computer, das Programm sendet sie nicht. Das Internet wird nur zur Installation und zur Suche nach einer neuen Version genutzt.'
+    Diz '  • Atalhos: "Trailcut" na área de trabalho e no menu Iniciar, e "Atualizar Trailcut" no menu Iniciar.' '  • Shortcuts: "Trailcut" on the desktop and in the Start menu, and "Update Trailcut" in the Start menu.' '  • Verknüpfungen: "Trailcut" auf dem Desktop und im Startmenü sowie "Trailcut aktualisieren" im Startmenü.'
+    Diz '  • Uma anotação no registro do Windows com a pasta instalada (HKCU\Software\Triagem e Cortes, o nome antigo do programa).' '  • An entry in the Windows registry with the installed folder (HKCU\Software\Triagem e Cortes, the program''s old name).' '  • Ein Eintrag in der Windows-Registry mit dem Installationsordner (HKCU\Software\Triagem e Cortes, der alte Programmname).'
+    Diz '  • Seus vídeos ficam no seu computador, o programa não os envia. A internet só é usada para instalar, atualizar e ver se saiu versão nova.' '  • Your videos stay on your computer; the program does not send them anywhere. The internet is only used to install, update and check for a new version.' '  • Ihre Videos bleiben auf Ihrem Computer, das Programm sendet sie nicht. Das Internet wird nur zum Installieren, Aktualisieren und zur Suche nach einer neuen Version genutzt.'
     Diz '  • Os originais nunca são alterados: tudo vai para uma pasta nova (Registros), dentro da pasta dos vídeos.' '  • The originals are never changed: everything goes into a new folder (Records) inside the videos folder.' '  • Die Originale werden nie verändert: Alles landet in einem neuen Ordner (Aufnahmen) im Videoordner.'
     Diz '  • Para desinstalar: apague a pasta do programa e os atalhos. Python e ffmpeg saem em Configurações > Aplicativos.' '  • To uninstall: delete the program folder and the shortcuts. Python and ffmpeg are removed in Settings > Apps.' '  • Zum Deinstallieren: Programmordner und Verknüpfungen löschen. Python und ffmpeg entfernen Sie unter Einstellungen > Apps.'
     Write-Host ''
@@ -257,6 +273,7 @@ try {
             if (Test-Path -LiteralPath $p) { Remove-Item -LiteralPath $p -Force }
         }
     }
+    ProtegePasta $PASTA
     if (-not $env:TEC_PASTA) { New-Item -Path $REG -Force | Out-Null; Set-ItemProperty -Path $REG -Name 'Pasta' -Value $PASTA }
     Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue
     Ok "programa na pasta $PASTA" "program in $PASTA" "Programm im Ordner $PASTA"
@@ -296,7 +313,7 @@ try {
     Write-Host ('   ' + (T "PRONTO! Trailcut $($manNovo.versao) instalado." "DONE! Trailcut $($manNovo.versao) installed." "FERTIG! Trailcut $($manNovo.versao) ist installiert.")) -ForegroundColor Green
     Linha
     Diz 'Para abrir: dois cliques em "Trailcut" na área de trabalho.' 'To open: double-click "Trailcut" on the desktop.' 'Zum Öffnen: Doppelklick auf "Trailcut" auf dem Desktop.'
-    Diz 'Para atualizar quando sair versão nova: cole o mesmo comando, ou use "Atualizar Trailcut" no menu Iniciar.' "To update when a new version comes out: paste the same command, or use 'Update Trailcut' in the Start menu." 'Zum Aktualisieren, wenn eine neue Version erscheint: denselben Befehl einfügen oder im Startmenü "Trailcut aktualisieren" benutzen.'
+    Diz 'Para atualizar: quando sair versão nova, o próprio programa avisa e mostra o botão "Atualizar".' 'To update: when a new version comes out, the program itself tells you and shows the "Update" button.' 'Zum Aktualisieren: Erscheint eine neue Version, meldet es das Programm selbst und zeigt die Schaltfläche "Aktualisieren".'
     if (-not $SEM_PERGUNTAS -and (Pergunta 'Abrir o programa agora?' 'Open the program now?' 'Programm jetzt öffnen?')) { Start-Process $abrir -WorkingDirectory $PASTA }
 }
 catch {
