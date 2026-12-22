@@ -176,7 +176,7 @@ try {
     Diz 'O que será instalado (só o que faltar; tudo gratuito, das páginas oficiais):' 'What will be installed (only what is missing; all free, from the official sources):' 'Was installiert wird (nur was fehlt; alles kostenlos, von den offiziellen Seiten):'
     Diz "  • Python 3.13 ............ a linguagem em que o programa é escrito (29,9 MB) $(Estado $temPy)" "  • Python 3.13 ............ the language the program is written in (29.9 MB) $(Estado $temPy)" "  • Python 3.13 ............ die Sprache, in der das Programm geschrieben ist (29,9 MB) $(Estado $temPy)"
     Diz "  • ffmpeg (com ffprobe) ... corta e junta os vídeos e mede o áudio (264,3 MB) $(Estado $temFf)" "  • ffmpeg (with ffprobe) .. cuts and joins the videos and measures the audio (264.3 MB) $(Estado $temFf)" "  • ffmpeg (mit ffprobe) ... schneidet und verbindet die Videos und misst den Ton (264,3 MB) $(Estado $temFf)"
-    Diz '  • O programa ............. Trailcut (112,2 KB (114.861 bytes))' '  • The program ............ Trailcut (112.2 KB (114,861 bytes))' '  • Das Programm ........... Trailcut (112,2 KB (114.861 Bytes))'
+    Diz '  • O programa ............. Trailcut (112,5 KB (115.179 bytes))' '  • The program ............ Trailcut (112.5 KB (115,179 bytes))' '  • Das Programm ........... Trailcut (112,5 KB (115.179 Bytes))'
     Write-Host ''
     Diz 'Antes de continuar, saiba que:' 'Before you continue, please note:' 'Bevor Sie fortfahren:'
     Diz '  • Leva poucos minutos, conforme a internet. Espaço livre recomendado em disco: 1 GB.' '  • It takes a few minutes, depending on the internet. Recommended free disk space: 1 GB.' '  • Es dauert einige Minuten, je nach Internet. Speicherplatz: 1 GB frei.'

@@ -1,11 +1,11 @@
 {
- "versao": "0.2.7",
+ "versao": "0.2.8",
  "data": "2026-12-22",
  "novidades": {
-  "pt": "Os vídeos sem decisão agora são copiados, sem nenhuma alteração, para a pasta de cortes. Eles também entram na sequência única, na ordem de gravação, enquanto a caixa \"Entra na sequência única\" estiver marcada.",
-  "en": "Videos with no decision are now copied, unchanged, to the cuts folder. They also go into the single sequence, in recording order, as long as their single sequence box is checked.",
-  "de": "Videos ohne Entscheidung werden jetzt unverändert in den Ordner mit den Schnitten kopiert. Sie kommen auch in Aufnahmereihenfolge in die Gesamtsequenz, solange ihr Kästchen dafür angekreuzt ist."
+  "pt": "Ao cortar e reforçar o áudio, os vídeos sem decisão agora também saem com o áudio reforçado na pasta de cortes. A imagem continua idêntica à original.",
+  "en": "When you cut and boost the audio, undecided videos now also come out with boosted audio in the cuts folder. The picture stays identical to the original.",
+  "de": "Beim Schneiden mit verstärktem Ton werden jetzt auch Videos ohne Entscheidung mit verstärktem Ton in den Ordner mit den Schnitten gelegt. Das Bild bleibt identisch mit dem Original."
  },
- "instalador_sha256": "a8db9d6f1a99d7673d116aeffcffd3aaaa61469679b3df0695ff89a020280b6c",
- "zip_sha256": "bec27dfedba40ed0a2f874a9797368d2d50813d8ca2b69861c9cfdd63f1fabf4"
+ "instalador_sha256": "e529bc58a12594a6910112b0d59e9f2b33af9957866c885f876d605b9c87859e",
+ "zip_sha256": "62864e0b76ad1d3b764f56dd921fb722a81f015cc3209ba11f56b404c250778e"
 }
