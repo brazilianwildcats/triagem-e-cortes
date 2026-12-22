@@ -1,11 +1,11 @@
 {
- "versao": "0.2.12",
+ "versao": "0.2.13",
  "data": "2026-12-22",
  "novidades": {
-  "pt": "Ao abrir uma pasta que já foi exportada, o programa avisa e mostra quando foi, o modo usado e o que foi gerado. Cada exportação fica guardada junto com as marcações.",
-  "en": "When you open a folder that has already been exported, the program tells you and shows when, which mode was used and what was created. Each export is saved together with your choices.",
-  "de": "Beim Öffnen eines bereits exportierten Ordners weist das Programm darauf hin und zeigt, wann, in welchem Modus und was erstellt wurde. Jeder Export wird zusammen mit den Markierungen gespeichert."
+  "pt": "A janela de escolher a pasta agora abre no idioma escolhido no programa. Textos em alemão revisados.",
+  "en": "The window for choosing the folder now opens in the language selected in the program. German texts revised.",
+  "de": "Das Fenster zur Ordnerauswahl erscheint jetzt in der im Programm gewählten Sprache. Deutsche Texte überarbeitet."
  },
- "instalador_sha256": "618d0b47291304a5f93389a34645c7357ed209dcc5b29ea7a76656852061e4e6",
- "zip_sha256": "15737f61a55d75f52cf590bef0bf8fdceda3d37c51ec0af24deb71b8abbcea4c"
+ "instalador_sha256": "2e1916904c1ca4d396efbcedfd20f2cb4905dc2dcbe30ca6b6068752774b5f47",
+ "zip_sha256": "04399a8d7e6ba2c5b270e2c2729c14e81b776770d137e492d9e4752a15ec2210"
 }
