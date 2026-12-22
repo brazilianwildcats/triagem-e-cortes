@@ -1,11 +1,11 @@
 {
- "versao": "0.2.1",
+ "versao": "0.2.2",
  "data": "2026-12-22",
  "novidades": {
-  "pt": "Corrigido: a linha com o período das datas da pasta aparecia cortada em inglês e em alemão.",
-  "en": "Fixed: the line with the folder's date range was cut off in English and German.",
-  "de": "Behoben: Die Zeile mit dem Datumsbereich des Ordners wurde auf Englisch und Deutsch abgeschnitten."
+  "pt": "Corrigido: ao abrir uma segunda pasta, apareciam os vídeos da primeira. As marcas ficam sempre na pasta certa. A hora da gravação aparece como a câmera gravou. Se a sequência única não puder ser feita, os cortes são mantidos. Cancelar para na hora também durante as cópias. Dá para exportar só os descartados. A página recarregada volta a mostrar a exportação. Trecho marcado no fim do vídeo não exporta mais o vídeo inteiro. O programa não se desliga mais quando o computador volta da suspensão.",
+  "en": "Fixed: opening a second folder showed the videos of the first one. Marks always stay in the right folder. The recording time is shown as the camera saved it. If the single sequence cannot be made, the cuts are kept. Cancel now stops at once during copies too. You can export only the discarded videos. A reloaded page shows the running export again. A section marked at the very end no longer exports the whole video. The program no longer closes when the computer wakes from sleep.",
+  "de": "Behoben: Beim Öffnen eines zweiten Ordners wurden die Videos des ersten gezeigt. Markierungen bleiben immer im richtigen Ordner. Die Aufnahmezeit erscheint so, wie die Kamera sie gespeichert hat. Wenn die Gesamtsequenz nicht erstellt werden kann, bleiben die Schnitte erhalten. Abbrechen stoppt jetzt auch beim Kopieren sofort. Es lassen sich auch nur die verworfenen Videos exportieren. Eine neu geladene Seite zeigt den laufenden Export wieder an. Ein Abschnitt ganz am Ende exportiert nicht mehr das ganze Video. Das Programm beendet sich nicht mehr, wenn der Computer aus dem Ruhezustand kommt."
  },
- "instalador_sha256": "be6bcdf25252e9fd1a9b1ceaecf15563fa3e0c7c36db1f64076ac059940c0e9e",
- "zip_sha256": "f7d3a780cdfd31e6bd09c3b814145e3c2ca2d4980f4fa5f70b6db91889eea6d5"
+ "instalador_sha256": "f411b92fcc8755f3c7b03035feb502c4988f68cb54504a848ed5bd6d5457493b",
+ "zip_sha256": "0123543fdc7a06b50d5c3fa314bf3fc66128386f93ddcb4f9e21108e99fcf5f8"
 }
