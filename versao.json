@@ -1,11 +1,11 @@
 {
- "versao": "0.2.9",
+ "versao": "0.2.10",
  "data": "2026-12-22",
  "novidades": {
-  "pt": "Cores novas: fundo claro, topo verde floresta, botões verdes e detalhes dourados. Nada muda no uso do programa.",
-  "en": "New colors: light background, forest green header, green buttons and golden details. Nothing changes in how the program works.",
-  "de": "Neue Farben: heller Hintergrund, waldgrüne Kopfzeile, grüne Schaltflächen und goldene Details. An der Bedienung ändert sich nichts."
+  "pt": "Leitura mais fácil: letras e botões maiores, bordas mais fortes e vídeos descartados com texto legível. O uso pelo teclado ficou melhor, e a página agora cabe em telas estreitas.",
+  "en": "Easier to read: larger text and buttons, stronger borders and readable text on discarded videos. Keyboard use is better, and the page now fits narrow screens.",
+  "de": "Leichter lesbar: größere Schrift und Schaltflächen, kräftigere Rahmen und lesbarer Text bei verworfenen Videos. Die Bedienung per Tastatur ist besser, und die Seite passt jetzt auf schmale Bildschirme."
  },
- "instalador_sha256": "10da8d3057dccf7c7521b496497434b6e8dcf367a50a92e2c4ea52dc5ddec97b",
- "zip_sha256": "ff76eff3739c493c982fadcd981ce3521c9e0000e0e1d96bb592f73d3be5ed64"
+ "instalador_sha256": "09d504912013cd8b3c9318ea65110a268e760ff4dfeac327d8dd837d15ea673b",
+ "zip_sha256": "7df03ba4bb4685b9e3125942681072ddb9df2a1737a7a42786882d01ed4e3053"
 }
