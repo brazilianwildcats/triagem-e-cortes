@@ -1,10 +1,10 @@
 # =====================================================================================================
-#  TRIAGEM E CORTES — instalador e atualizador        Triage and Cuts — installer and updater       Sichtung und Schnitte — Installer
+#  TRAILCUT — instalador e atualizador        Trailcut — installer and updater       Trailcut — Installer
 #
 #  Para instalar OU atualizar, cole no PowerShell:         To install OR update, paste into PowerShell:
 #     irm https://raw.githubusercontent.com/brazilianwildcats/triagem-e-cortes/main/instalar.ps1 | iex
 #
-#  Instala em C:\Triagem e Cortes (sem administrador). Na atualização, troca só os arquivos do programa.
+#  Instala em C:\Trailcut (sem administrador). Na atualização, troca só os arquivos do programa.
 #  Precisa de: Python 3.13 e ffmpeg (o ffprobe vem junto). O instalador baixa o que faltar, das páginas oficiais.
 # =====================================================================================================
 $ErrorActionPreference = 'Stop'
@@ -22,7 +22,7 @@ $COMANDO = "irm https://raw.githubusercontent.com/$REPO/main/instalar.ps1 | iex"
 #   $env:TEC_SEM_PROGRAMAS = 1 (não instala Python/ffmpeg)   $env:TEC_SEM_PERGUNTAS = 1   $env:TEC_SEM_ATALHOS = 1
 $SEM_PERGUNTAS = [bool]$env:TEC_SEM_PERGUNTAS
 $REG = 'HKCU:\Software\Triagem e Cortes'     # onde ficou instalado (a atualização acha por aqui)
-$NOME = 'Triagem e Cortes'
+$NOME = 'Trailcut'
 
 # ----------------------------------------------------------------------------------------------- textos
 $script:IDIOMA = 'pt'   # pt | en | de
@@ -96,11 +96,11 @@ function PastaInstalada {
 }
 function EscolhePasta {
     if ($env:TEC_PASTA) { New-Item -ItemType Directory -Force $env:TEC_PASTA | Out-Null; return $env:TEC_PASTA }
-    $pasta = 'C:\Triagem e Cortes'
+    $pasta = 'C:\Trailcut'
     try {   # confere se dá para gravar ali (sem administrador); senão usa a pasta do usuário
         New-Item -ItemType Directory -Force $pasta | Out-Null
         $t = Join-Path $pasta '.teste'; Set-Content -LiteralPath $t -Value 'ok'; Remove-Item -LiteralPath $t -Force
-    } catch { $pasta = Join-Path $env:LOCALAPPDATA 'Triagem e Cortes'; New-Item -ItemType Directory -Force $pasta | Out-Null }
+    } catch { $pasta = Join-Path $env:LOCALAPPDATA 'Trailcut'; New-Item -ItemType Directory -Force $pasta | Out-Null }
     return $pasta
 }
 function VersaoPy { try { (& py -3.13 --version 2>$null) -join '' } catch { '' } }
@@ -112,7 +112,7 @@ function ExportandoAgora {
 # ----------------------------------------------------------------------------------------------- 0. idioma
 Clear-Host
 Linha
-Write-Host '   TRIAGEM E CORTES  ·  TRIAGE AND CUTS  ·  SICHTUNG UND SCHNITTE' -ForegroundColor Yellow
+Write-Host '   TRAILCUT  ·  TRIAGE AND CUTS  ·  SICHTUNG UND SCHNITTE' -ForegroundColor Yellow
 Linha
 if ($env:TEC_IDIOMA -in @('pt', 'en', 'de')) { $script:IDIOMA = $env:TEC_IDIOMA }
 else {
@@ -139,7 +139,7 @@ try {
     }
     Write-Host ''
     if ($atual) {
-        Diz "Triagem e Cortes já instalado nesta pasta (versão $atual):" "Triage and Cuts is already installed in this folder (version $atual):" "Sichtung und Schnitte ist in diesem Ordner schon installiert (Version $atual):"
+        Diz "Trailcut já instalado nesta pasta (versão $atual):" "Trailcut is already installed in this folder (version $atual):" "Trailcut ist in diesem Ordner schon installiert (Version $atual):"
         Diz "   $PASTA" "   $PASTA" "   $PASTA"
         if ($nova) {
             Diz "Versão no GitHub: $($nova.versao)  ($($nova.data))" "Version on GitHub: $($nova.versao)  ($($nova.data))" "Version auf GitHub: $($nova.versao)  ($($nova.data))"
@@ -152,7 +152,7 @@ try {
             }
         }
     } else {
-        Diz 'Este instalador vai preparar o Triagem e Cortes neste computador. Ele explica cada passo.' 'This installer will set up Triage and Cuts on this computer. It explains every step.' 'Dieses Installationsprogramm richtet Sichtung und Schnitte auf diesem Computer ein. Es erklärt jeden Schritt.'
+        Diz 'Este instalador vai preparar o Trailcut neste computador. Ele explica cada passo.' 'This installer will set up Trailcut on this computer. It explains every step.' 'Dieses Installationsprogramm richtet Trailcut auf diesem Computer ein. Es erklärt jeden Schritt.'
         if ($nova) { Diz "Versão: $($nova.versao)  ($($nova.data))" "Version: $($nova.versao)  ($($nova.data))" "Version: $($nova.versao)  ($($nova.data))" }
         $PASTA = EscolhePasta
         Diz "Pasta do programa: $PASTA" "Program folder: $PASTA" "Programmordner: $PASTA"
@@ -161,7 +161,7 @@ try {
     Diz 'O que pode ser baixado (só o que faltar; tudo gratuito, das páginas oficiais):' 'What may be downloaded (only what is missing; all free, from the official sources):' 'Was heruntergeladen werden kann (nur was fehlt; alles kostenlos, von den offiziellen Seiten):'
     Diz '  • Python 3.13 ............ a linguagem em que o programa é escrito (29,9 MB)' '  • Python 3.13 ............ the language the program is written in (29.9 MB)' '  • Python 3.13 ............ die Sprache, in der das Programm geschrieben ist (29,9 MB)'
     Diz '  • ffmpeg (com ffprobe) ... corta, junta e mede o áudio dos vídeos (264,3 MB)' '  • ffmpeg (with ffprobe) .. cuts, joins and measures the audio of the videos (264.3 MB)' '  • ffmpeg (mit ffprobe) ... schneidet, verbindet und misst den Ton der Videos (264,3 MB)'
-    Diz '  • O programa ............. Triagem e Cortes (103,1 KB (105.537 bytes))' '  • The program ............ Triage and Cuts (103.1 KB (105,537 bytes))' '  • Das Programm ........... Sichtung und Schnitte (103,1 KB (105.537 Bytes))'
+    Diz '  • O programa ............. Trailcut (102,9 KB (105.352 bytes))' '  • The program ............ Trailcut (102.9 KB (105,352 bytes))' '  • Das Programm ........... Trailcut (102,9 KB (105.352 Bytes))'
     Write-Host ''
     Diz 'Antes de continuar, saiba que:' 'Before you continue, please note:' 'Bevor Sie fortfahren:'
     Diz '  • Leva poucos minutos, conforme a internet. Espaço livre recomendado em disco: 1 GB.' '  • It takes a few minutes, depending on the internet. Recommended free disk space: 1 GB.' '  • Es dauert einige Minuten, je nach Internet. Speicherplatz: 1 GB frei.'
@@ -196,7 +196,7 @@ try {
     }
 
     # ------------------------------------------------------------------------------------------- 3. o programa
-    Titulo '3/3  Triagem e Cortes — o programa' '3/3  Triage and Cuts — the program' '3/3  Sichtung und Schnitte — das Programm'
+    Titulo '3/3  Trailcut — o programa' '3/3  Trailcut — the program' '3/3  Trailcut — das Programm'
     $tmp = Join-Path $env:TEMP ('triagem-e-cortes-' + [guid]::NewGuid().ToString('N').Substring(0, 8))
     New-Item -ItemType Directory -Force $tmp | Out-Null
     $zip = Join-Path $tmp 'triagem-e-cortes.zip'
@@ -262,36 +262,41 @@ try {
     Ok "programa na pasta $PASTA" "program in $PASTA" "Programm im Ordner $PASTA"
 
     # ------------------------------------------------------------------------------------------- 4. atalhos
-    $abrir = Join-Path $PASTA 'Abrir Triagem e Cortes.bat'
+    $abrir = Join-Path $PASTA 'Abrir Trailcut.bat'
     $icone = Join-Path $PASTA 'static\icone.ico'
-    $atualizar = Join-Path $PASTA 'Atualizar Triagem e Cortes.bat'
+    $atualizar = Join-Path $PASTA 'Atualizar Trailcut.bat'
     Set-Content -LiteralPath $atualizar -Encoding ASCII -Value @(
-        '@echo off', 'title Atualizar Triagem e Cortes',
+        '@echo off', 'title Atualizar Trailcut',
         "powershell -NoProfile -ExecutionPolicy Bypass -Command `"$COMANDO`"", 'pause')
     if (-not $env:TEC_SEM_ATALHOS) {
         $sh = New-Object -ComObject WScript.Shell
+        # versões antigas se chamavam "Triagem e Cortes": tira os atalhos e o arquivo de atualizar com o nome antigo
+        $velho = 'Triagem e Cortes'
+        Remove-Item -LiteralPath (Join-Path ([Environment]::GetFolderPath('Desktop')) ($velho + '.lnk')) -Force -ErrorAction SilentlyContinue
+        Remove-Item -LiteralPath (Join-Path ([Environment]::GetFolderPath('Programs')) $velho) -Recurse -Force -ErrorAction SilentlyContinue
+        Remove-Item -LiteralPath (Join-Path $PASTA ('Atualizar ' + $velho + '.bat')) -Force -ErrorAction SilentlyContinue
         $menu = Join-Path ([Environment]::GetFolderPath('Programs')) $NOME
         New-Item -ItemType Directory -Force $menu | Out-Null
         $pyw = (Get-Command 'pyw.exe' -ErrorAction SilentlyContinue | Select-Object -First 1).Source
         foreach ($l in @(@([Environment]::GetFolderPath('Desktop'), $NOME, $true),
                          @($menu, $NOME, $true),
-                         @($menu, (T 'Atualizar Triagem e Cortes' 'Update Triage and Cuts' 'Sichtung und Schnitte aktualisieren'), $false))) {
+                         @($menu, (T 'Atualizar Trailcut' 'Update Trailcut' 'Trailcut aktualisieren'), $false))) {
             $k = $sh.CreateShortcut((Join-Path $l[0] ($l[1] + '.lnk')))
             if ($l[2] -and $pyw) {   # sem janela preta: o servidor roda escondido e se encerra sozinho depois que a página é fechada
                 $k.TargetPath = $pyw; $k.Arguments = '-3.13 "abrir.pyw"'
             } elseif ($l[2]) { $k.TargetPath = $abrir } else { $k.TargetPath = $atualizar }
             $k.WorkingDirectory = $PASTA; $k.IconLocation = $icone; $k.Save()
         }
-        Ok 'atalho "Triagem e Cortes" na área de trabalho e no menu Iniciar' '"Triage and Cuts" shortcut on the desktop and in the Start menu' 'Verknüpfung "Sichtung und Schnitte" auf dem Desktop und im Startmenü'
+        Ok 'atalho "Trailcut" na área de trabalho e no menu Iniciar' '"Trailcut" shortcut on the desktop and in the Start menu' 'Verknüpfung "Trailcut" auf dem Desktop und im Startmenü'
     }
 
     # ------------------------------------------------------------------------------------------- pronto
     Write-Host ''
     Linha
-    Write-Host ('   ' + (T "PRONTO! Triagem e Cortes $($manNovo.versao) instalado." "DONE! Triage and Cuts $($manNovo.versao) installed." "FERTIG! Sichtung und Schnitte $($manNovo.versao) ist installiert.")) -ForegroundColor Green
+    Write-Host ('   ' + (T "PRONTO! Trailcut $($manNovo.versao) instalado." "DONE! Trailcut $($manNovo.versao) installed." "FERTIG! Trailcut $($manNovo.versao) ist installiert.")) -ForegroundColor Green
     Linha
-    Diz 'Para abrir: dois cliques em "Triagem e Cortes" na área de trabalho.' 'To open: double-click "Triagem e Cortes" on the desktop.' 'Zum Öffnen: Doppelklick auf "Triagem e Cortes" auf dem Desktop.'
-    Diz 'Para atualizar quando sair versão nova: cole o mesmo comando, ou use "Atualizar Triagem e Cortes" no menu Iniciar.' "To update when a new version comes out: paste the same command, or use 'Update Triage and Cuts' in the Start menu." 'Zum Aktualisieren, wenn eine neue Version erscheint: denselben Befehl einfügen oder im Startmenü "Sichtung und Schnitte aktualisieren" benutzen.'
+    Diz 'Para abrir: dois cliques em "Trailcut" na área de trabalho.' 'To open: double-click "Trailcut" on the desktop.' 'Zum Öffnen: Doppelklick auf "Trailcut" auf dem Desktop.'
+    Diz 'Para atualizar quando sair versão nova: cole o mesmo comando, ou use "Atualizar Trailcut" no menu Iniciar.' "To update when a new version comes out: paste the same command, or use 'Update Trailcut' in the Start menu." 'Zum Aktualisieren, wenn eine neue Version erscheint: denselben Befehl einfügen oder im Startmenü "Trailcut aktualisieren" benutzen.'
     if (-not $SEM_PERGUNTAS -and (Pergunta 'Abrir o programa agora?' 'Open the program now?' 'Programm jetzt öffnen?')) { Start-Process $abrir -WorkingDirectory $PASTA }
 }
 catch {

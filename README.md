@@ -1,6 +1,6 @@
-<p align="center"><img src="icone.png" alt="Triagem e Cortes" width="96" height="96"></p>
+<p align="center"><img src="icone.png" alt="Trailcut" width="96" height="96"></p>
 
-<h1 align="center">Triagem e Cortes</h1>
+<h1 align="center">Trailcut</h1>
 
 <p align="center">
   <b>Português</b> · <a href="#english">English</a> · <a href="#deutsch">Deutsch</a>
@@ -10,7 +10,7 @@
 
 ## Português
 
-**Triagem e Cortes** é um programa para Windows que organiza e corta os vídeos de uma câmera de trilha (armadilha fotográfica). Você abre a pasta de uma retirada, vê todos os registros em ordem de gravação, decide o que aproveitar e o que descartar, marca o trecho em que o animal aparece e o programa gera os cortes.
+**Trailcut** é um programa para Windows que organiza e corta os vídeos de uma câmera de trilha (armadilha fotográfica). Você abre a pasta de uma retirada, vê todos os registros em ordem de gravação, decide o que aproveitar e o que descartar, marca o trecho em que o animal aparece e o programa gera os cortes.
 
 **Demonstração online (sem instalar nada):** https://brazilianwildcats.github.io/triagem-e-cortes-demo/
 
@@ -36,7 +36,7 @@ Só o que faltar, tudo das páginas oficiais e sem precisar de administrador:
 |---|---|---|
 | **Python 3.13** | a linguagem em que o programa é escrito | 29,9 MB (instalador do Python 3.13.17) |
 | **ffmpeg** (com ffprobe) | corta, junta e mede o áudio dos vídeos | 264,3 MB (ffmpeg 9.1, versão completa) |
-| **Triagem e Cortes** | o programa, em `C:\Triagem e Cortes` | 103,1 KB (105.537 bytes) |
+| **Trailcut** | o programa, em `C:\Trailcut` | 102,9 KB (105.352 bytes) |
 
 Também são criados atalhos na área de trabalho e no menu Iniciar, e uma anotação no registro do Windows com a pasta instalada. Espaço livre recomendado em disco: 1 GB. Tamanhos conferidos em 21/12/2026; o Python e o ffmpeg mudam quando saem versões novas.
 
@@ -48,15 +48,15 @@ Abra o **PowerShell** (menu Iniciar, digite *PowerShell*) e cole a linha abaixo:
 irm https://raw.githubusercontent.com/brazilianwildcats/triagem-e-cortes/main/instalar.ps1 | iex
 ```
 
-O instalador pergunta o idioma, explica cada passo e só continua quando você confirmar. Ao terminar, use o atalho **Triagem e Cortes** na área de trabalho.
+O instalador pergunta o idioma, explica cada passo e só continua quando você confirmar. Ao terminar, use o atalho **Trailcut** na área de trabalho.
 
 ### Como atualizar
 
-Cole a mesma linha de novo, ou use **Atualizar Triagem e Cortes** no menu Iniciar. O instalador mostra o que mudou e troca só os arquivos do programa.
+Cole a mesma linha de novo, ou use **Atualizar Trailcut** no menu Iniciar. O instalador mostra o que mudou e troca só os arquivos do programa.
 
 ### Como desinstalar
 
-Apague a pasta `C:\Triagem e Cortes` e os atalhos. O Python e o ffmpeg saem em *Configurações > Aplicativos*.
+Apague a pasta `C:\Trailcut` (ou `C:\Triagem e Cortes`, se você instalou antes de o nome mudar) e os atalhos. O Python e o ffmpeg saem em *Configurações > Aplicativos*.
 
 ### Privacidade
 
@@ -66,7 +66,7 @@ Seus vídeos ficam no seu computador. O programa não os envia para lugar nenhum
 
 ## English
 
-**Triage and Cuts** is a Windows program that sorts and cuts the videos from a trail camera (camera trap). Open the folder of a camera pickup, see every record in recording order, decide what to keep and what to discard, mark the part where the animal appears and the program makes the cuts.
+**Trailcut** is a Windows program that sorts and cuts the videos from a trail camera (camera trap). Open the folder of a camera pickup, see every record in recording order, decide what to keep and what to discard, mark the part where the animal appears and the program makes the cuts.
 
 **Online demo (nothing to install):** https://brazilianwildcats.github.io/triagem-e-cortes-demo/
 
@@ -92,7 +92,7 @@ Only what is missing, all from the official sources and without administrator ri
 |---|---|---|
 | **Python 3.13** | the language the program is written in | 29.9 MB (Python 3.13.17 installer) |
 | **ffmpeg** (with ffprobe) | cuts, joins and measures the audio of the videos | 264.3 MB (ffmpeg 9.1, full build) |
-| **Triagem e Cortes** | the program, in `C:\Triagem e Cortes` | 103.1 KB (105,537 bytes) |
+| **Trailcut** | the program, in `C:\Trailcut` | 102.9 KB (105,352 bytes) |
 
 Shortcuts are created on the desktop and in the Start menu, and a registry entry records the installed folder. Recommended free disk space: 1 GB. Sizes checked on 2026-12-21; Python and ffmpeg change when new versions come out.
 
@@ -104,15 +104,15 @@ Open **PowerShell** (Start menu, type *PowerShell*) and paste the line below:
 irm https://raw.githubusercontent.com/brazilianwildcats/triagem-e-cortes/main/instalar.ps1 | iex
 ```
 
-The installer asks for the language, explains each step and only continues when you confirm. When it finishes, use the **Triagem e Cortes** shortcut on the desktop.
+The installer asks for the language, explains each step and only continues when you confirm. When it finishes, use the **Trailcut** shortcut on the desktop.
 
 ### How to update
 
-Paste the same line again, or use **Update Triage and Cuts** in the Start menu. The installer shows what changed and replaces only the program files.
+Paste the same line again, or use **Update Trailcut** in the Start menu. The installer shows what changed and replaces only the program files.
 
 ### How to uninstall
 
-Delete the `C:\Triagem e Cortes` folder and the shortcuts. Python and ffmpeg are removed in *Settings > Apps*.
+Delete the `C:\Trailcut` folder (or `C:\Triagem e Cortes`, if you installed before the name changed) and the shortcuts. Python and ffmpeg are removed in *Settings > Apps*.
 
 ### Privacy
 
@@ -122,7 +122,7 @@ Your videos stay on your computer. The program does not send them anywhere. The 
 
 ## Deutsch
 
-**Sichtung und Schnitte** ist ein Windows-Programm, das die Videos einer Wildkamera (Fotofalle) sortiert und schneidet. Sie öffnen den Ordner einer Kameraabholung, sehen alle Aufnahmen in Aufnahmereihenfolge, entscheiden, was behalten und was verworfen wird, markieren den Abschnitt, in dem das Tier zu sehen ist, und das Programm erstellt die Schnitte.
+**Trailcut** ist ein Windows-Programm, das die Videos einer Wildkamera (Fotofalle) sortiert und schneidet. Sie öffnen den Ordner einer Kameraabholung, sehen alle Aufnahmen in Aufnahmereihenfolge, entscheiden, was behalten und was verworfen wird, markieren den Abschnitt, in dem das Tier zu sehen ist, und das Programm erstellt die Schnitte.
 
 **Online-Demo (ohne Installation):** https://brazilianwildcats.github.io/triagem-e-cortes-demo/
 
@@ -148,7 +148,7 @@ Nur, was fehlt, alles von den offiziellen Seiten und ohne Administratorrechte:
 |---|---|---|
 | **Python 3.13** | die Sprache, in der das Programm geschrieben ist | 29,9 MB (Installer von Python 3.13.17) |
 | **ffmpeg** (mit ffprobe) | schneidet, verbindet und misst den Ton der Videos | 264,3 MB (ffmpeg 9.1, Vollversion) |
-| **Triagem e Cortes** | das Programm, in `C:\Triagem e Cortes` | 103,1 KB (105.537 Bytes) |
+| **Trailcut** | das Programm, in `C:\Trailcut` | 102,9 KB (105.352 Bytes) |
 
 Es werden Verknüpfungen auf dem Desktop und im Startmenü angelegt, und ein Registry-Eintrag merkt sich den Installationsordner. Empfohlener freier Speicherplatz: 1 GB. Größen geprüft am 21.12.2026; Python und ffmpeg ändern sich, wenn neue Versionen erscheinen.
 
@@ -160,15 +160,15 @@ Es werden Verknüpfungen auf dem Desktop und im Startmenü angelegt, und ein Reg
 irm https://raw.githubusercontent.com/brazilianwildcats/triagem-e-cortes/main/instalar.ps1 | iex
 ```
 
-Das Installationsprogramm fragt nach der Sprache, erklärt jeden Schritt und macht erst nach Ihrer Bestätigung weiter. Danach starten Sie das Programm über die Verknüpfung **Triagem e Cortes** auf dem Desktop.
+Das Installationsprogramm fragt nach der Sprache, erklärt jeden Schritt und macht erst nach Ihrer Bestätigung weiter. Danach starten Sie das Programm über die Verknüpfung **Trailcut** auf dem Desktop.
 
 ### So aktualisieren Sie
 
-Fügen Sie dieselbe Zeile erneut ein oder nutzen Sie im Startmenü **Sichtung und Schnitte aktualisieren**. Das Installationsprogramm zeigt, was neu ist, und ersetzt nur die Programmdateien.
+Fügen Sie dieselbe Zeile erneut ein oder nutzen Sie im Startmenü **Trailcut aktualisieren**. Das Installationsprogramm zeigt, was neu ist, und ersetzt nur die Programmdateien.
 
 ### So deinstallieren Sie
 
-Löschen Sie den Ordner `C:\Triagem e Cortes` und die Verknüpfungen. Python und ffmpeg entfernen Sie unter *Einstellungen > Apps*.
+Löschen Sie den Ordner `C:\Trailcut` (oder `C:\Triagem e Cortes`, wenn Sie vor der Namensänderung installiert haben) und die Verknüpfungen. Python und ffmpeg entfernen Sie unter *Einstellungen > Apps*.
 
 ### Datenschutz
 

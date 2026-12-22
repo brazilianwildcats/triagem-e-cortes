@@ -1,11 +1,11 @@
 {
- "versao": "0.1.3",
- "data": "2026-12-21",
+ "versao": "0.2.0",
+ "data": "2026-12-22",
  "novidades": {
-  "pt": "Corrigido: a lixeira dos cortes, na tela com todos os vídeos, agora tira o corte na hora. Corrigido: ao marcar o fim de novo num vídeo com dois trechos, só o trecho certo é remarcado, e não tudo o que vem antes.",
-  "en": "Fixed: the trash button on the cuts, in the screen with all videos, now removes the cut right away. Fixed: marking the end again in a video with two parts now re-marks only the right part, not everything before it.",
-  "de": "Behoben: Der Papierkorb bei den Schnitten in der Ansicht mit allen Videos entfernt den Schnitt jetzt sofort. Behoben: Wird in einem Video mit zwei Abschnitten das Ende erneut gesetzt, wird nur der richtige Abschnitt neu markiert und nicht alles davor."
+  "pt": "O programa agora se chama Trailcut. O instalador, os atalhos, o README e a demo também mudaram de nome. Quem já tinha o programa continua recebendo a atualização normalmente; o instalador troca os atalhos antigos pelos novos.",
+  "en": "The program is now called Trailcut. The installer, shortcuts, README and demo were renamed too. If you already had the program, updates keep working as usual; the installer replaces the old shortcuts with the new ones.",
+  "de": "Das Programm heißt jetzt Trailcut. Installer, Verknüpfungen, README und Demo wurden ebenfalls umbenannt. Wer das Programm schon hatte, bekommt Updates wie gewohnt; der Installer ersetzt die alten Verknüpfungen durch die neuen."
  },
- "instalador_sha256": "1dea5593e5e2348da6d4d80d5a21d376f2cabed0aceb22a1787cc21723abc9d9",
- "zip_sha256": "f326958eaf7a3039c0bde0f27ef167ea670ecc3a0527bef3ede4bed4a3785d41"
+ "instalador_sha256": "dbc323229958481bc3731e26e46d136efd66176feda0451ac88ae674ddc12a28",
+ "zip_sha256": "fac4943e4382031495fd5d4f6759f2fe55b3c6b992eb816690fa2c29418fc9c2"
 }
