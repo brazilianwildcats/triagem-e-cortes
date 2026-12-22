@@ -1,11 +1,11 @@
 {
- "versao": "0.2.13",
+ "versao": "0.2.14",
  "data": "2026-12-22",
  "novidades": {
-  "pt": "A janela de escolher a pasta agora abre no idioma escolhido no programa. Textos em alemão revisados.",
-  "en": "The window for choosing the folder now opens in the language selected in the program. German texts revised.",
-  "de": "Das Fenster zur Ordnerauswahl erscheint jetzt in der im Programm gewählten Sprache. Deutsche Texte überarbeitet."
+  "pt": "Tela mais simples: a lista de motivos do descarte foi retirada. Agora é só Aproveitar ou Descartar.",
+  "en": "Simpler screen: the list of reasons for discarding was removed. Now it is just Keep or Discard.",
+  "de": "Einfachere Ansicht: Die Liste der Gründe für das Verwerfen wurde entfernt. Jetzt gibt es nur noch Behalten oder Verwerfen."
  },
- "instalador_sha256": "2e1916904c1ca4d396efbcedfd20f2cb4905dc2dcbe30ca6b6068752774b5f47",
- "zip_sha256": "04399a8d7e6ba2c5b270e2c2729c14e81b776770d137e492d9e4752a15ec2210"
+ "instalador_sha256": "5e87dbf357621c30c753404c11a2150361ab724db6b3b07f3ab1f5fe8fb2c8f1",
+ "zip_sha256": "1ed47ffbfede933c0860de08917d08301a218f5b2aed6bd14212c1a41122381e"
 }
