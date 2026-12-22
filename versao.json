@@ -1,11 +1,11 @@
 {
- "versao": "0.2.14",
+ "versao": "0.2.15",
  "data": "2026-12-22",
  "novidades": {
-  "pt": "Tela mais simples: a lista de motivos do descarte foi retirada. Agora é só Aproveitar ou Descartar.",
-  "en": "Simpler screen: the list of reasons for discarding was removed. Now it is just Keep or Discard.",
-  "de": "Einfachere Ansicht: Die Liste der Gründe für das Verwerfen wurde entfernt. Jetzt gibt es nur noch Behalten oder Verwerfen."
+  "pt": "Novo tema escuro: use o botão de sol e lua no topo para trocar entre o claro e o escuro. A escolha fica salva.",
+  "en": "New dark theme: use the sun and moon button at the top to switch between light and dark. Your choice is saved.",
+  "de": "Neues dunkles Design: Mit der Sonne-Mond-Schaltfläche oben zwischen hell und dunkel wechseln. Die Auswahl wird gespeichert."
  },
- "instalador_sha256": "5e87dbf357621c30c753404c11a2150361ab724db6b3b07f3ab1f5fe8fb2c8f1",
- "zip_sha256": "1ed47ffbfede933c0860de08917d08301a218f5b2aed6bd14212c1a41122381e"
+ "instalador_sha256": "6f1c4f062ab06989f8c8f94f3501cf4d745249b9c4b6ea5167c88746ab4a517f",
+ "zip_sha256": "82db33dc9c80cdfcd064faca9e86de4a14bfa5014c1619775dc770812546791f"
 }
