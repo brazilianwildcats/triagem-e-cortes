@@ -1,11 +1,11 @@
 {
- "versao": "0.2.0",
+ "versao": "0.2.1",
  "data": "2026-12-22",
  "novidades": {
-  "pt": "O programa agora se chama Trailcut. O instalador, os atalhos, o README e a demo também mudaram de nome. Quem já tinha o programa continua recebendo a atualização normalmente; o instalador troca os atalhos antigos pelos novos.",
-  "en": "The program is now called Trailcut. The installer, shortcuts, README and demo were renamed too. If you already had the program, updates keep working as usual; the installer replaces the old shortcuts with the new ones.",
-  "de": "Das Programm heißt jetzt Trailcut. Installer, Verknüpfungen, README und Demo wurden ebenfalls umbenannt. Wer das Programm schon hatte, bekommt Updates wie gewohnt; der Installer ersetzt die alten Verknüpfungen durch die neuen."
+  "pt": "Corrigido: a linha com o período das datas da pasta aparecia cortada em inglês e em alemão.",
+  "en": "Fixed: the line with the folder's date range was cut off in English and German.",
+  "de": "Behoben: Die Zeile mit dem Datumsbereich des Ordners wurde auf Englisch und Deutsch abgeschnitten."
  },
- "instalador_sha256": "dbc323229958481bc3731e26e46d136efd66176feda0451ac88ae674ddc12a28",
- "zip_sha256": "fac4943e4382031495fd5d4f6759f2fe55b3c6b992eb816690fa2c29418fc9c2"
+ "instalador_sha256": "be6bcdf25252e9fd1a9b1ceaecf15563fa3e0c7c36db1f64076ac059940c0e9e",
+ "zip_sha256": "f7d3a780cdfd31e6bd09c3b814145e3c2ca2d4980f4fa5f70b6db91889eea6d5"
 }
