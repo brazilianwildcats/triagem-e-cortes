@@ -1,11 +1,11 @@
 {
- "versao": "0.2.5",
+ "versao": "0.2.6",
  "data": "2026-12-22",
  "novidades": {
-  "pt": "O programa agora abre com a janela do terminal à vista: fechar essa janela fecha o Trailcut. Se ela for fechada, a página avisa na hora, para você não continuar marcando sem salvar. O programa não se encerra mais sozinho.",
-  "en": "The program now opens with the terminal window visible: closing that window closes Trailcut. If it is closed, the page tells you right away, so you do not keep marking without saving. The program no longer closes by itself.",
-  "de": "Das Programm öffnet sich jetzt mit sichtbarem Terminalfenster: Wird dieses Fenster geschlossen, endet Trailcut. In diesem Fall meldet es die Seite sofort, damit du nicht weiter markierst, ohne dass gespeichert wird. Das Programm beendet sich nicht mehr von selbst."
+  "pt": "O programa agora abre no idioma do seu navegador (português, inglês ou alemão); se for outro idioma, abre em inglês. O idioma que você escolher no topo continua valendo. Corrigida uma falha em que a página às vezes abria sem funcionar.",
+  "en": "The program now opens in your browser's language (Portuguese, English or German); for any other language it opens in English. The language you choose at the top still applies. Fixed a problem where the page sometimes opened but did not work.",
+  "de": "Das Programm öffnet sich jetzt in der Sprache deines Browsers (Portugiesisch, Englisch oder Deutsch); bei anderen Sprachen auf Englisch. Die oben gewählte Sprache gilt weiterhin. Behoben: Die Seite öffnete sich manchmal, funktionierte aber nicht."
  },
- "instalador_sha256": "61dfbed1da4b2ae3db69a78c8f54221a2bc8f4754c0952e6dc9db097fc4600e2",
- "zip_sha256": "0fe9b0c5fa743ffb6216e561cd671f794be9cff8c0279eaad133d5d1196e4afb"
+ "instalador_sha256": "b5c9371f64c7f0559428220171cb8d5ca23a303be22eac69378451d1c027ecb4",
+ "zip_sha256": "9b61afe0bf42b71214913b8f96ef99d8471ea8e54f40dad709e61f0c3b1310a7"
 }
