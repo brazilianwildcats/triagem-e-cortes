@@ -1,11 +1,11 @@
 {
- "versao": "0.2.11",
+ "versao": "0.2.12",
  "data": "2026-12-22",
  "novidades": {
-  "pt": "Correção: no quadro \"Você parou aqui\", o texto agora fica ao lado do número do vídeo, sem ficar um em cima do outro.",
-  "en": "Fix: on the \"You stopped here\" card, the text now sits next to the video number instead of overlapping it.",
-  "de": "Korrektur: Auf der Karte \"Hier zuletzt bearbeitet\" steht der Text jetzt neben der Videonummer und überlappt sie nicht mehr."
+  "pt": "Ao abrir uma pasta que já foi exportada, o programa avisa e mostra quando foi, o modo usado e o que foi gerado. Cada exportação fica guardada junto com as marcações.",
+  "en": "When you open a folder that has already been exported, the program tells you and shows when, which mode was used and what was created. Each export is saved together with your choices.",
+  "de": "Beim Öffnen eines bereits exportierten Ordners weist das Programm darauf hin und zeigt, wann, in welchem Modus und was erstellt wurde. Jeder Export wird zusammen mit den Markierungen gespeichert."
  },
- "instalador_sha256": "4e9334078706a95fea67a53cf170c96b99cf3c2035bc6e65b232efee5504eb76",
- "zip_sha256": "d813746178d825977847d0850650fb372f438b3e5f102fc01c9c332ccfe7a429"
+ "instalador_sha256": "618d0b47291304a5f93389a34645c7357ed209dcc5b29ea7a76656852061e4e6",
+ "zip_sha256": "15737f61a55d75f52cf590bef0bf8fdceda3d37c51ec0af24deb71b8abbcea4c"
 }
