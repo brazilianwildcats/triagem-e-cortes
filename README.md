@@ -55,6 +55,10 @@ O programa avisa quando sai versão nova, com o botão **Atualizar**. Você tamb
 
 Apague a pasta `C:\Trailcut` (ou `C:\Triagem e Cortes`, se você instalou antes de o nome mudar) e os atalhos. O Python e o ffmpeg saem em *Configurações > Aplicativos*.
 
+### Sugestões e problemas
+
+O programa ainda está sendo aprimorado, e sugestões são bem-vindas: [escreva aqui](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), em qualquer idioma. É preciso ter uma conta gratuita no GitHub. A mensagem é pública: não inclua dados pessoais nem o local das suas câmeras.
+
 ### Privacidade
 
 Seus vídeos ficam no seu computador. O programa não os envia para lugar nenhum. A internet é usada só para instalar, atualizar e ver se saiu versão nova (ao abrir e a cada 6 horas com o programa aberto).
@@ -108,6 +112,10 @@ The program tells you when a new version is out, with an **Update** button. You 
 
 Delete the `C:\Trailcut` folder (or `C:\Triagem e Cortes`, if you installed before the name changed) and the shortcuts. Python and ffmpeg are removed in *Settings > Apps*.
 
+### Suggestions and problems
+
+The program is still being improved, and suggestions are welcome: [write here](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), in any language. You need a free GitHub account. Messages are public: do not include personal data or the location of your cameras.
+
 ### Privacy
 
 Your videos stay on your computer. The program does not send them anywhere. The internet is used only to install, update and check for a new version (when it opens and every 6 hours while it is open).
@@ -160,6 +168,10 @@ Das Programm meldet neue Versionen mit der Schaltfläche **Aktualisieren**. Sie 
 ### So deinstallieren Sie
 
 Löschen Sie den Ordner `C:\Trailcut` (oder `C:\Triagem e Cortes`, wenn Sie vor der Namensänderung installiert haben) und die Verknüpfungen. Python und ffmpeg entfernen Sie unter *Einstellungen > Apps*.
+
+### Vorschläge und Probleme
+
+Das Programm wird noch verbessert, Vorschläge sind willkommen: [hier schreiben](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), in jeder Sprache. Sie brauchen ein kostenloses GitHub-Konto. Nachrichten sind öffentlich: Geben Sie keine persönlichen Daten und nicht den Standort Ihrer Kameras an.
 
 ### Datenschutz
 
