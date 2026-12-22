@@ -1,11 +1,11 @@
 {
- "versao": "0.2.10",
+ "versao": "0.2.11",
  "data": "2026-12-22",
  "novidades": {
-  "pt": "Leitura mais fácil: letras e botões maiores, bordas mais fortes e vídeos descartados com texto legível. O uso pelo teclado ficou melhor, e a página agora cabe em telas estreitas.",
-  "en": "Easier to read: larger text and buttons, stronger borders and readable text on discarded videos. Keyboard use is better, and the page now fits narrow screens.",
-  "de": "Leichter lesbar: größere Schrift und Schaltflächen, kräftigere Rahmen und lesbarer Text bei verworfenen Videos. Die Bedienung per Tastatur ist besser, und die Seite passt jetzt auf schmale Bildschirme."
+  "pt": "Correção: no quadro \"Você parou aqui\", o texto agora fica ao lado do número do vídeo, sem ficar um em cima do outro.",
+  "en": "Fix: on the \"You stopped here\" card, the text now sits next to the video number instead of overlapping it.",
+  "de": "Korrektur: Auf der Karte \"Hier zuletzt bearbeitet\" steht der Text jetzt neben der Videonummer und überlappt sie nicht mehr."
  },
- "instalador_sha256": "09d504912013cd8b3c9318ea65110a268e760ff4dfeac327d8dd837d15ea673b",
- "zip_sha256": "7df03ba4bb4685b9e3125942681072ddb9df2a1737a7a42786882d01ed4e3053"
+ "instalador_sha256": "4e9334078706a95fea67a53cf170c96b99cf3c2035bc6e65b232efee5504eb76",
+ "zip_sha256": "d813746178d825977847d0850650fb372f438b3e5f102fc01c9c332ccfe7a429"
 }
