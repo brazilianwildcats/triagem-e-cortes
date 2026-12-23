@@ -1,11 +1,11 @@
 {
- "versao": "0.2.17",
+ "versao": "0.2.18",
  "data": "2026-12-23",
  "novidades": {
-  "pt": "Tela Exportar mais clara: as pastas que serão criadas aparecem sempre, com o número de vídeos de cada uma, e os dois botões ficam lado a lado. Agora sai só o que está marcado.",
-  "en": "Clearer Export screen: the folders that will be created are always shown, with the number of videos in each one, and the two buttons are side by side. Now only what is ticked is created.",
-  "de": "Übersichtlichere Export-Ansicht: Die Ordner, die erstellt werden, sind immer zu sehen, mit der Anzahl der Videos, und die beiden Schaltflächen stehen nebeneinander. Es wird jetzt nur erstellt, was angehakt ist."
+  "pt": "O Trailcut agora mostra quem o fez: no rodapé e no fim da exportação há links para o canal @brazilianwildcats no YouTube e no Instagram. Eles abrem em outra aba, e nada do canal entra nos seus vídeos.",
+  "en": "Trailcut now shows who made it: the footer and the end of the export have links to the @brazilianwildcats channel on YouTube and Instagram. They open in another tab, and nothing from the channel is added to your videos.",
+  "de": "Trailcut zeigt jetzt, wer es entwickelt hat: In der Fußzeile und am Ende des Exports gibt es Links zum Kanal @brazilianwildcats auf YouTube und Instagram. Sie öffnen sich in einem neuen Tab, und in deine Videos wird nichts vom Kanal eingefügt."
  },
- "instalador_sha256": "0fd7a8ef1f2cd6229985824bc77a49bf6645e06c0439f34455ebffe10b0b0651",
- "zip_sha256": "56c253141d0c64676b00e2a5f07411f786ec838ce31c5d087a0c71051d8d00b8"
+ "instalador_sha256": "1094dd2c699719d7c7ac6ed068fd1045dd3de9b63f27f36f736e3b1c617d6a86",
+ "zip_sha256": "e4f0ecb9997dba009021c500850bbc993a565cd02fa202a3d44128d921186853"
 }
