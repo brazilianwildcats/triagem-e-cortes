@@ -115,7 +115,12 @@ function ProtegePasta([string]$pasta) {
 function VersaoPy { try { (& py -3.13 --version 2>$null) -join '' } catch { '' } }
 # há uma exportação em andamento? (atualizar no meio trocaria os arquivos que ela está usando)
 function ExportandoAgora {
-    try { $j = Invoke-RestMethod 'http://127.0.0.1:8766/api/andamento' -UseBasicParsing -TimeoutSec 2; return ($j.status -eq 'rodando') } catch { return $false }
+    # 8766 é a porta de sempre; se outro programa a usava, o Trailcut abriu em outra e anotou qual
+    $portas = @('8766'); try { $portas += (Get-Content -LiteralPath (Join-Path $env:TEMP 'trailcut_porta.txt') -TotalCount 1 -ErrorAction Stop) -replace '\D' } catch { }
+    foreach ($p in ($portas | Where-Object { $_ } | Select-Object -Unique)) {
+        try { if ((Invoke-RestMethod "http://127.0.0.1:$p/api/andamento" -UseBasicParsing -TimeoutSec 2).status -eq 'rodando') { return $true } } catch { }
+    }
+    return $false
 }
 
 # ----------------------------------------------------------------------------------------------- 0. idioma
@@ -176,7 +181,7 @@ try {
     Diz 'O que será instalado (só o que faltar; tudo gratuito, das páginas oficiais):' 'What will be installed (only what is missing; all free, from the official sources):' 'Was installiert wird (nur was fehlt; alles kostenlos, von den offiziellen Seiten):'
     Diz "  • Python 3.13 ............ a linguagem em que o programa é escrito (29,9 MB) $(Estado $temPy)" "  • Python 3.13 ............ the language the program is written in (29.9 MB) $(Estado $temPy)" "  • Python 3.13 ............ die Sprache, in der das Programm geschrieben ist (29,9 MB) $(Estado $temPy)"
     Diz "  • ffmpeg (com ffprobe) ... corta e junta os vídeos e mede o áudio (264,3 MB) $(Estado $temFf)" "  • ffmpeg (with ffprobe) .. cuts and joins the videos and measures the audio (264.3 MB) $(Estado $temFf)" "  • ffmpeg (mit ffprobe) ... schneidet und verbindet die Videos und misst den Ton (264,3 MB) $(Estado $temFf)"
-    Diz '  • O programa ............. Trailcut (116,7 KB (119.477 bytes))' '  • The program ............ Trailcut (116.7 KB (119,477 bytes))' '  • Das Programm ........... Trailcut (116,7 KB (119.477 Bytes))'
+    Diz '  • O programa ............. Trailcut (130,3 KB (133.421 bytes))' '  • The program ............ Trailcut (130.3 KB (133,421 bytes))' '  • Das Programm ........... Trailcut (130,3 KB (133.421 Bytes))'
     Write-Host ''
     Diz 'Antes de continuar, saiba que:' 'Before you continue, please note:' 'Bevor Sie fortfahren:'
     Diz '  • Leva poucos minutos, conforme a internet. Espaço livre recomendado em disco: 1 GB.' '  • It takes a few minutes, depending on the internet. Recommended free disk space: 1 GB.' '  • Es dauert einige Minuten, je nach Internet. Speicherplatz: 1 GB frei.'

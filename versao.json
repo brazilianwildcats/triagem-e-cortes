@@ -1,11 +1,11 @@
 {
- "versao": "0.2.15",
- "data": "2026-12-22",
+ "versao": "0.2.16",
+ "data": "2026-12-23",
  "novidades": {
-  "pt": "Novo tema escuro: use o botão de sol e lua no topo para trocar entre o claro e o escuro. A escolha fica salva.",
-  "en": "New dark theme: use the sun and moon button at the top to switch between light and dark. Your choice is saved.",
-  "de": "Neues dunkles Design: Mit der Sonne-Mond-Schaltfläche oben zwischen hell und dunkel wechseln. Die Auswahl wird gespeichert."
+  "pt": "Exportação interrompida continua de onde parou, e nenhum vídeo fica pela metade. Reforçando o áudio, o som começa junto com a imagem. AVI, MTS, WMV e MOV antigo agora podem ser assistidos no programa. Se o cartão estiver protegido, dá para salvar em outra pasta. Novo botão Desfazer (Ctrl Z).",
+  "en": "An interrupted export continues where it stopped, and no video is left half done. When boosting the audio, the sound starts together with the image. AVI, MTS, WMV and old MOV files can now be watched in the program. If the card is write-protected, you can save in another folder. New Undo button (Ctrl Z).",
+  "de": "Ein unterbrochener Export macht dort weiter, wo er aufgehört hat, und kein Video bleibt halb fertig. Beim Verstärken beginnt der Ton zusammen mit dem Bild. AVI, MTS, WMV und alte MOV-Dateien lassen sich jetzt im Programm ansehen. Ist die Karte schreibgeschützt, kannst du in einem anderen Ordner speichern. Neue Schaltfläche Rückgängig (Strg Z)."
  },
- "instalador_sha256": "6f1c4f062ab06989f8c8f94f3501cf4d745249b9c4b6ea5167c88746ab4a517f",
- "zip_sha256": "82db33dc9c80cdfcd064faca9e86de4a14bfa5014c1619775dc770812546791f"
+ "instalador_sha256": "290205664e11d74a0add21b35bb2ca346e92909a6770627dcc2c51a5a975b60a",
+ "zip_sha256": "1027ec671b1239e7c0a1f82c984fa0e828652b89af5591bf7098e6e1a89ce8cc"
 }
