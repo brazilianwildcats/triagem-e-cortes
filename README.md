@@ -12,6 +12,8 @@
 
 **Trailcut** é um programa para Windows que organiza e corta os vídeos de uma câmera de trilha (armadilha fotográfica).
 
+> **⚠ Versão beta.** O programa está em fase de desenvolvimento acelerado e muda com frequência. Encontrou um erro (bug) ou tem uma sugestão? Por favor, [avise aqui](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new) para que seja corrigido.
+
 **Demonstração online (sem instalar nada):** https://brazilianwildcats.github.io/triagem-e-cortes-demo/
 
 ### O que ele faz
@@ -57,7 +59,7 @@ Apague a pasta `C:\Trailcut` (ou `C:\Triagem e Cortes`, se você instalou antes 
 
 ### Sugestões e problemas
 
-O programa ainda está sendo aprimorado, e sugestões são bem-vindas: [escreva aqui](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), em qualquer idioma. É preciso ter uma conta gratuita no GitHub. A mensagem é pública: não inclua dados pessoais nem o local das suas câmeras.
+[Escreva aqui](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), em qualquer idioma. Se for um erro, conte o que você estava fazendo, a mensagem que apareceu e a versão do programa (embaixo do nome Trailcut). É preciso ter uma conta gratuita no GitHub. A mensagem é pública: não inclua dados pessoais nem o local das suas câmeras.
 
 ### Privacidade
 
@@ -68,6 +70,8 @@ Seus vídeos ficam no seu computador. O programa não os envia para lugar nenhum
 ## English
 
 **Trailcut** is a Windows program that sorts and cuts the videos from a trail camera (camera trap).
+
+> **⚠ Beta version.** The program is under rapid development and changes often. Found a bug or have a suggestion? Please [report it here](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new) so it can be fixed.
 
 **Online demo (nothing to install):** https://brazilianwildcats.github.io/triagem-e-cortes-demo/
 
@@ -114,7 +118,7 @@ Delete the `C:\Trailcut` folder (or `C:\Triagem e Cortes`, if you installed befo
 
 ### Suggestions and problems
 
-The program is still being improved, and suggestions are welcome: [write here](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), in any language. You need a free GitHub account. Messages are public: do not include personal data or the location of your cameras.
+[Write here](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), in any language. If it is a bug, tell what you were doing, the message that appeared and the program version (below the name Trailcut). You need a free GitHub account. Messages are public: do not include personal data or the location of your cameras.
 
 ### Privacy
 
@@ -125,6 +129,8 @@ Your videos stay on your computer. The program does not send them anywhere. The 
 ## Deutsch
 
 **Trailcut** ist ein Windows-Programm, das die Videos einer Wildkamera (Fotofalle) sortiert und schneidet.
+
+> **⚠ Beta-Version.** Das Programm wird gerade intensiv weiterentwickelt und ändert sich häufig. Haben Sie einen Fehler (Bug) gefunden oder einen Vorschlag? Bitte [melden Sie ihn hier](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), damit er behoben werden kann.
 
 **Online-Demo (ohne Installation):** https://brazilianwildcats.github.io/triagem-e-cortes-demo/
 
@@ -171,7 +177,7 @@ Löschen Sie den Ordner `C:\Trailcut` (oder `C:\Triagem e Cortes`, wenn Sie vor 
 
 ### Vorschläge und Probleme
 
-Das Programm wird noch verbessert, Vorschläge sind willkommen: [hier schreiben](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), in jeder Sprache. Sie brauchen ein kostenloses GitHub-Konto. Nachrichten sind öffentlich: Geben Sie keine persönlichen Daten und nicht den Standort Ihrer Kameras an.
+[Hier schreiben](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), in jeder Sprache. Bei einem Fehler: Beschreiben Sie, was Sie gerade gemacht haben, welche Meldung erschien und welche Programmversion Sie nutzen (unter dem Namen Trailcut). Sie brauchen ein kostenloses GitHub-Konto. Nachrichten sind öffentlich: Geben Sie keine persönlichen Daten und nicht den Standort Ihrer Kameras an.
 
 ### Datenschutz
 
