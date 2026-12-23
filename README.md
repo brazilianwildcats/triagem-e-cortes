@@ -35,7 +35,7 @@ Só o que faltar, tudo das páginas oficiais e sem precisar de administrador:
 |---|---|---|
 | **Python 3.13** | a linguagem em que o programa é escrito | 29,9 MB (instalador do Python 3.13.17) |
 | **ffmpeg** (com ffprobe) | corta, junta e mede o áudio dos vídeos | 264,3 MB (ffmpeg 9.1, versão completa) |
-| **Trailcut** | o programa, em `C:\Trailcut` | 130,3 KB (133.421 bytes) |
+| **Trailcut** | o programa, em `C:\Trailcut` | 130,9 KB (134.010 bytes) |
 
 Também são criados atalhos (**Trailcut** na área de trabalho e no menu Iniciar, **Atualizar Trailcut** no menu Iniciar) e uma anotação no registro do Windows com a pasta instalada. Espaço livre recomendado em disco: 1 GB. Tamanhos conferidos em 21/12/2026; o Python e o ffmpeg mudam quando saem versões novas.
 
@@ -94,7 +94,7 @@ Only what is missing, all from the official sources and without administrator ri
 |---|---|---|
 | **Python 3.13** | the language the program is written in | 29.9 MB (Python 3.13.17 installer) |
 | **ffmpeg** (with ffprobe) | cuts, joins and measures the audio of the videos | 264.3 MB (ffmpeg 9.1, full build) |
-| **Trailcut** | the program, in `C:\Trailcut` | 130.3 KB (133,421 bytes) |
+| **Trailcut** | the program, in `C:\Trailcut` | 130.9 KB (134,010 bytes) |
 
 It also creates shortcuts (**Trailcut** on the desktop and in the Start menu, **Update Trailcut** in the Start menu) and a Windows registry entry with the installed folder. Recommended free disk space: 1 GB. Sizes checked on 2026-12-21; Python and ffmpeg change when new versions come out.
 
@@ -153,7 +153,7 @@ Nur, was fehlt, alles von den offiziellen Seiten und ohne Administratorrechte:
 |---|---|---|
 | **Python 3.13** | die Sprache, in der das Programm geschrieben ist | 29,9 MB (Installer von Python 3.13.17) |
 | **ffmpeg** (mit ffprobe) | schneidet, verbindet und misst den Ton der Videos | 264,3 MB (ffmpeg 9.1, Vollversion) |
-| **Trailcut** | das Programm, in `C:\Trailcut` | 130,3 KB (133.421 Bytes) |
+| **Trailcut** | das Programm, in `C:\Trailcut` | 130,9 KB (134.010 Bytes) |
 
 Außerdem werden Verknüpfungen (**Trailcut** auf dem Desktop und im Startmenü, **Trailcut aktualisieren** im Startmenü) und ein Registry-Eintrag mit dem Installationsordner angelegt. Empfohlener freier Speicherplatz: 1 GB. Größen geprüft am 21.12.2026; Python und ffmpeg ändern sich, wenn neue Versionen erscheinen.
 

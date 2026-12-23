@@ -1,11 +1,11 @@
 {
- "versao": "0.2.16",
+ "versao": "0.2.17",
  "data": "2026-12-23",
  "novidades": {
-  "pt": "Exportação interrompida continua de onde parou, e nenhum vídeo fica pela metade. Reforçando o áudio, o som começa junto com a imagem. AVI, MTS, WMV e MOV antigo agora podem ser assistidos no programa. Se o cartão estiver protegido, dá para salvar em outra pasta. Novo botão Desfazer (Ctrl Z).",
-  "en": "An interrupted export continues where it stopped, and no video is left half done. When boosting the audio, the sound starts together with the image. AVI, MTS, WMV and old MOV files can now be watched in the program. If the card is write-protected, you can save in another folder. New Undo button (Ctrl Z).",
-  "de": "Ein unterbrochener Export macht dort weiter, wo er aufgehört hat, und kein Video bleibt halb fertig. Beim Verstärken beginnt der Ton zusammen mit dem Bild. AVI, MTS, WMV und alte MOV-Dateien lassen sich jetzt im Programm ansehen. Ist die Karte schreibgeschützt, kannst du in einem anderen Ordner speichern. Neue Schaltfläche Rückgängig (Strg Z)."
+  "pt": "Tela Exportar mais clara: as pastas que serão criadas aparecem sempre, com o número de vídeos de cada uma, e os dois botões ficam lado a lado. Agora sai só o que está marcado.",
+  "en": "Clearer Export screen: the folders that will be created are always shown, with the number of videos in each one, and the two buttons are side by side. Now only what is ticked is created.",
+  "de": "Übersichtlichere Export-Ansicht: Die Ordner, die erstellt werden, sind immer zu sehen, mit der Anzahl der Videos, und die beiden Schaltflächen stehen nebeneinander. Es wird jetzt nur erstellt, was angehakt ist."
  },
- "instalador_sha256": "290205664e11d74a0add21b35bb2ca346e92909a6770627dcc2c51a5a975b60a",
- "zip_sha256": "1027ec671b1239e7c0a1f82c984fa0e828652b89af5591bf7098e6e1a89ce8cc"
+ "instalador_sha256": "0fd7a8ef1f2cd6229985824bc77a49bf6645e06c0439f34455ebffe10b0b0651",
+ "zip_sha256": "56c253141d0c64676b00e2a5f07411f786ec838ce31c5d087a0c71051d8d00b8"
 }
