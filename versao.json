@@ -1,11 +1,11 @@
 {
- "versao": "0.2.18",
+ "versao": "0.2.19",
  "data": "2026-12-23",
  "novidades": {
-  "pt": "O Trailcut agora mostra quem o fez: no rodapé e no fim da exportação há links para o canal @brazilianwildcats no YouTube e no Instagram. Eles abrem em outra aba, e nada do canal entra nos seus vídeos.",
-  "en": "Trailcut now shows who made it: the footer and the end of the export have links to the @brazilianwildcats channel on YouTube and Instagram. They open in another tab, and nothing from the channel is added to your videos.",
-  "de": "Trailcut zeigt jetzt, wer es entwickelt hat: In der Fußzeile und am Ende des Exports gibt es Links zum Kanal @brazilianwildcats auf YouTube und Instagram. Sie öffnen sich in einem neuen Tab, und in deine Videos wird nichts vom Kanal eingefügt."
+  "pt": "O canal @brazilianwildcats agora aparece também no topo, ao lado das etapas, com links para o YouTube e o Instagram. O topo também se ajusta melhor em janelas pequenas.",
+  "en": "The @brazilianwildcats channel now also appears at the top, next to the steps, with links to YouTube and Instagram. The top bar also fits small windows better.",
+  "de": "Der Kanal @brazilianwildcats steht jetzt auch oben neben den Schritten, mit Links zu YouTube und Instagram. Die obere Leiste passt sich außerdem kleinen Fenstern besser an."
  },
- "instalador_sha256": "1094dd2c699719d7c7ac6ed068fd1045dd3de9b63f27f36f736e3b1c617d6a86",
- "zip_sha256": "e4f0ecb9997dba009021c500850bbc993a565cd02fa202a3d44128d921186853"
+ "instalador_sha256": "1005bda2a6b60347be1cb6a10907331e9ec4c7f921b11b45abb08e00508ce329",
+ "zip_sha256": "840795caf881140899b77c1b838b99f2873b10901caf6b79e19906e6d6d58916"
 }
