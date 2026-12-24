@@ -1,11 +1,11 @@
 {
- "versao": "0.2.20",
+ "versao": "0.2.21",
  "data": "2026-12-24",
  "novidades": {
-  "pt": "Ícone novo: uma tesoura cortando a câmera de trilha ao meio.",
-  "en": "New icon: a pair of scissors cutting the trail camera in half.",
-  "de": "Neues Symbol: eine Schere, die die Wildkamera in der Mitte durchschneidet."
+  "pt": "A janela de escolher a pasta não abre mais duas vezes: clicar de novo traz a mesma janela para a frente.",
+  "en": "The folder window no longer opens twice: clicking again brings the same window to the front.",
+  "de": "Das Fenster zur Ordnerauswahl öffnet sich nicht mehr doppelt: Ein erneuter Klick holt dasselbe Fenster nach vorne."
  },
- "instalador_sha256": "27bdb5653af7fe3970e874ab3b8702a3396e66d7a05b78d40c48268284954d8d",
- "zip_sha256": "ebea45372970a776493415dbd7e633ac21d5fd26a6086bd60331ef49edf7e09e"
+ "instalador_sha256": "0e08a519c20cec78d99b0d5846af7c49ceef561cd8d8f469df3bb66dbe0b76ae",
+ "zip_sha256": "967b80b36cdb7bef1086ce1f0565e6ee2214907453edfda992cbc4ab3c81c26c"
 }
