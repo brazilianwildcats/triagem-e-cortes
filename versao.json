@@ -1,11 +1,11 @@
 {
- "versao": "0.2.19",
- "data": "2026-12-23",
+ "versao": "0.2.20",
+ "data": "2026-12-24",
  "novidades": {
-  "pt": "O canal @brazilianwildcats agora aparece também no topo, ao lado das etapas, com links para o YouTube e o Instagram. O topo também se ajusta melhor em janelas pequenas.",
-  "en": "The @brazilianwildcats channel now also appears at the top, next to the steps, with links to YouTube and Instagram. The top bar also fits small windows better.",
-  "de": "Der Kanal @brazilianwildcats steht jetzt auch oben neben den Schritten, mit Links zu YouTube und Instagram. Die obere Leiste passt sich außerdem kleinen Fenstern besser an."
+  "pt": "Ícone novo: uma tesoura cortando a câmera de trilha ao meio.",
+  "en": "New icon: a pair of scissors cutting the trail camera in half.",
+  "de": "Neues Symbol: eine Schere, die die Wildkamera in der Mitte durchschneidet."
  },
- "instalador_sha256": "1005bda2a6b60347be1cb6a10907331e9ec4c7f921b11b45abb08e00508ce329",
- "zip_sha256": "840795caf881140899b77c1b838b99f2873b10901caf6b79e19906e6d6d58916"
+ "instalador_sha256": "27bdb5653af7fe3970e874ab3b8702a3396e66d7a05b78d40c48268284954d8d",
+ "zip_sha256": "ebea45372970a776493415dbd7e633ac21d5fd26a6086bd60331ef49edf7e09e"
 }
