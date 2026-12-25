@@ -1,11 +1,11 @@
 {
- "versao": "0.2.21",
- "data": "2026-12-24",
+ "versao": "0.2.22",
+ "data": "2026-12-25",
  "novidades": {
-  "pt": "A janela de escolher a pasta não abre mais duas vezes: clicar de novo traz a mesma janela para a frente.",
-  "en": "The folder window no longer opens twice: clicking again brings the same window to the front.",
-  "de": "Das Fenster zur Ordnerauswahl öffnet sich nicht mehr doppelt: Ein erneuter Klick holt dasselbe Fenster nach vorne."
+  "pt": "Limpeza interna: saiu o código de uma tela antiga que não era mais usada. Nada muda no uso do programa.",
+  "en": "Internal cleanup: removed the code of an old screen that was no longer used. Nothing changes in how the program works.",
+  "de": "Interne Bereinigung: Der Code eines alten Bildschirms, der nicht mehr verwendet wurde, ist entfernt. An der Bedienung ändert sich nichts."
  },
- "instalador_sha256": "0e08a519c20cec78d99b0d5846af7c49ceef561cd8d8f469df3bb66dbe0b76ae",
- "zip_sha256": "967b80b36cdb7bef1086ce1f0565e6ee2214907453edfda992cbc4ab3c81c26c"
+ "instalador_sha256": "16e0b3aef6f954ee3e37defd5bdf66cc88202bb42616d84317f22470c783b1fc",
+ "zip_sha256": "6394f305e39997ca388e373678c16ef1656e1329e047b5b26889638a3c4f8d99"
 }
