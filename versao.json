@@ -1,10 +1,10 @@
 {
- "versao": "0.2.25",
+ "versao": "0.2.26",
  "data": "2026-12-26",
  "novidades": {
-  "pt": "No fim da exportação, um quadro mostra o tamanho da pasta original, dos cortes e dos descartados, e quanto espaço você economiza. Na tela Exportar, a sequência única agora vem desmarcada; cortes individuais e descartados continuam marcados.",
-  "en": "At the end of the export, a panel shows the size of the original folder, the cuts and the discarded videos, and how much space you save. On the Export screen, the single sequence now starts unticked; individual cuts and discarded stay ticked.",
-  "de": "Am Ende des Exports zeigt eine Übersicht die Größe des Originalordners, der Schnitte und der verworfenen Videos und wie viel Speicherplatz du sparst. Auf der Seite Exportieren ist die Gesamtsequenz jetzt nicht mehr vorausgewählt; einzelne Schnitte und Verworfen bleiben ausgewählt."
+  "pt": "Janela do vídeo nova: o vídeo fica maior e sem barras pretas, com os botões juntos logo embaixo. Um botão só aprova e já abre o próximo, e Descartar também. Uma tira de fotos mostra onde o animal aparece, e dá para repetir só o trecho, assistir mais rápido e marcar o vídeo inteiro com uma tecla. A detecção automática agora marca 1 segundo antes e 2 segundos depois (dá para mudar nos ajustes).",
+  "en": "New video window: the video is larger and has no black bars, with the buttons together right below it. A single button keeps the video and opens the next one, and so does Discard. A strip of photos shows where the animal appears, and you can repeat only the segment, watch faster and mark the whole video with one key. Automatic detection now marks 1 second before and 2 seconds after (you can change this in the settings).",
+  "de": "Neues Videofenster: Das Video ist größer und ohne schwarze Balken, die Schaltflächen liegen zusammen direkt darunter. Eine einzige Schaltfläche behält das Video und öffnet das nächste, Verwerfen ebenso. Ein Fotostreifen zeigt, wo das Tier zu sehen ist. Du kannst nur den Abschnitt wiederholen, schneller ansehen und mit einer Taste das ganze Video markieren. Die automatische Erkennung markiert jetzt 1 Sekunde davor und 2 Sekunden danach (in den Einstellungen änderbar)."
  },
  "ia": {
   "versao": "1",
@@ -12,6 +12,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "bcdf25eeef275c4d62118ad4db77d3372de06ee76c71a79aa366a560e8825994",
- "zip_sha256": "ee167c360a2a3cb94e549e929af3268be331e00b112be63586dff33dce23b640"
+ "instalador_sha256": "8eaedd8cfafaa30631dc7d15dea2bc7187e86cffdd8ae7da6629e8ec86117cd1",
+ "zip_sha256": "b882827d6aeaced34eb6eb8e5343069bd4871646b552795fedf13305ff64673d"
 }
