@@ -1,10 +1,10 @@
 {
- "versao": "0.2.26",
+ "versao": "0.2.27",
  "data": "2026-12-26",
  "novidades": {
-  "pt": "Janela do vídeo nova: o vídeo fica maior e sem barras pretas, com os botões juntos logo embaixo. Um botão só aprova e já abre o próximo, e Descartar também. Uma tira de fotos mostra onde o animal aparece, e dá para repetir só o trecho, assistir mais rápido e marcar o vídeo inteiro com uma tecla. A detecção automática agora marca 1 segundo antes e 2 segundos depois (dá para mudar nos ajustes).",
-  "en": "New video window: the video is larger and has no black bars, with the buttons together right below it. A single button keeps the video and opens the next one, and so does Discard. A strip of photos shows where the animal appears, and you can repeat only the segment, watch faster and mark the whole video with one key. Automatic detection now marks 1 second before and 2 seconds after (you can change this in the settings).",
-  "de": "Neues Videofenster: Das Video ist größer und ohne schwarze Balken, die Schaltflächen liegen zusammen direkt darunter. Eine einzige Schaltfläche behält das Video und öffnet das nächste, Verwerfen ebenso. Ein Fotostreifen zeigt, wo das Tier zu sehen ist. Du kannst nur den Abschnitt wiederholen, schneller ansehen und mit einer Taste das ganze Video markieren. Die automatische Erkennung markiert jetzt 1 Sekunde davor und 2 Sekunden danach (in den Einstellungen änderbar)."
+  "pt": "Correção: depois de conferir os vídeos descartados pela IA, a lista de registros abre no primeiro vídeo, ou onde você já estava, e não mais no último vídeo conferido.",
+  "en": "Fix: after checking the videos discarded by the AI, the list of recordings opens at the first video, or where you already were, and no longer at the last video you checked.",
+  "de": "Korrektur: Nach dem Prüfen der von der KI verworfenen Videos öffnet sich die Liste der Aufnahmen beim ersten Video oder dort, wo du schon warst, und nicht mehr beim zuletzt geprüften Video."
  },
  "ia": {
   "versao": "1",
@@ -12,6 +12,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "8eaedd8cfafaa30631dc7d15dea2bc7187e86cffdd8ae7da6629e8ec86117cd1",
- "zip_sha256": "b882827d6aeaced34eb6eb8e5343069bd4871646b552795fedf13305ff64673d"
+ "instalador_sha256": "d006606b37bf608ae1c3d13539172b8d4111ae3f36e61d0ea86e6395c71d828c",
+ "zip_sha256": "6262e47d7c71181d8d6238f321c00ad3faa55b13b436ffbc6a44d0870a967e05"
 }
