@@ -1,10 +1,10 @@
 {
- "versao": "0.2.24",
+ "versao": "0.2.25",
  "data": "2026-12-26",
  "novidades": {
-  "pt": "Novidade: detecção automática (opcional). Uma inteligência artificial sugere o trecho em que aparece um animal, uma pessoa ou um veículo e separa os vídeos vazios para você conferir por fotos. Roda no seu computador, sem internet, e quem decide é você. Também: vídeos já editados ficam fora da lista, contador do que falta decidir, aviso de pasta feita ao lado dos vídeos, a palavra Finalizado no fim da exportação dizendo se o áudio foi reforçado, e o botão escolhido em destaque.",
-  "en": "New: automatic detection (optional). An artificial intelligence suggests the part where an animal, a person or a vehicle appears and sets the empty videos aside for you to check by photos. It runs on your computer, without internet, and you decide. Also: already edited videos are left out of the list, a counter of what is still to decide, a reminder file next to the videos of a finished folder, a Finished line after the export saying whether the audio was boosted, and the chosen button highlighted.",
-  "de": "Neu: automatische Erkennung (optional). Eine künstliche Intelligenz schlägt den Abschnitt vor, in dem ein Tier, eine Person oder ein Fahrzeug zu sehen ist, und sortiert leere Videos aus, die du anhand von Fotos prüfst. Sie läuft auf deinem Computer, ohne Internet, und du entscheidest. Außerdem: Bereits bearbeitete Videos werden weggelassen, ein Zähler zeigt, was noch offen ist, neben den Videos liegt eine Erinnerungsdatei für fertige Ordner, nach dem Export steht dort, ob der Ton verstärkt wurde, und die gewählte Schaltfläche ist hervorgehoben."
+  "pt": "No fim da exportação, um quadro mostra o tamanho da pasta original, dos cortes e dos descartados, e quanto espaço você economiza. Na tela Exportar, a sequência única agora vem desmarcada; cortes individuais e descartados continuam marcados.",
+  "en": "At the end of the export, a panel shows the size of the original folder, the cuts and the discarded videos, and how much space you save. On the Export screen, the single sequence now starts unticked; individual cuts and discarded stay ticked.",
+  "de": "Am Ende des Exports zeigt eine Übersicht die Größe des Originalordners, der Schnitte und der verworfenen Videos und wie viel Speicherplatz du sparst. Auf der Seite Exportieren ist die Gesamtsequenz jetzt nicht mehr vorausgewählt; einzelne Schnitte und Verworfen bleiben ausgewählt."
  },
  "ia": {
   "versao": "1",
@@ -12,6 +12,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "a070376fcb049e6f75e0203b9b03cfa245faf71c281099055d7e3898ae7bd7d1",
- "zip_sha256": "d01ea89914f11dfdc2d54f9d4058020d8264c20bfe17d192bb4e0c3897d06d75"
+ "instalador_sha256": "bcdf25eeef275c4d62118ad4db77d3372de06ee76c71a79aa366a560e8825994",
+ "zip_sha256": "ee167c360a2a3cb94e549e929af3268be331e00b112be63586dff33dce23b640"
 }
