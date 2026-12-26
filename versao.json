@@ -1,11 +1,11 @@
 {
- "versao": "0.2.22",
+ "versao": "0.2.23",
  "data": "2026-12-25",
  "novidades": {
-  "pt": "Limpeza interna: saiu o código de uma tela antiga que não era mais usada. Nada muda no uso do programa.",
-  "en": "Internal cleanup: removed the code of an old screen that was no longer used. Nothing changes in how the program works.",
-  "de": "Interne Bereinigung: Der Code eines alten Bildschirms, der nicht mehr verwendet wurde, ist entfernt. An der Bedienung ändert sich nichts."
+  "pt": "Nome novo: o Trailcut agora se chama TrailCam Cut. O programa é o mesmo, e a atualização troca os atalhos sozinha.",
+  "en": "New name: Trailcut is now called TrailCam Cut. It is the same program, and the update replaces the shortcuts by itself.",
+  "de": "Neuer Name: Trailcut heißt jetzt TrailCam Cut. Es ist dasselbe Programm, und die Aktualisierung ersetzt die Verknüpfungen von selbst."
  },
- "instalador_sha256": "16e0b3aef6f954ee3e37defd5bdf66cc88202bb42616d84317f22470c783b1fc",
- "zip_sha256": "6394f305e39997ca388e373678c16ef1656e1329e047b5b26889638a3c4f8d99"
+ "instalador_sha256": "2d6680a945bcf7c3413c872e811ceb592210e47008324d3ee516e2d8afa9919f",
+ "zip_sha256": "5b2e5bfad683f97bd8d55552e9a25d624c819362967e5736f8d64682d94b6c0e"
 }

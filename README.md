@@ -1,6 +1,6 @@
-<p align="center"><img src="icone.png" alt="Trailcut" width="96" height="96"></p>
+<p align="center"><img src="icone.png" alt="TrailCam Cut" width="96" height="96"></p>
 
-<h1 align="center">Trailcut</h1>
+<h1 align="center">TrailCam Cut</h1>
 
 <p align="center">
   <b>Português</b> · <a href="#english">English</a> · <a href="#deutsch">Deutsch</a>
@@ -15,7 +15,7 @@
 
 ## Português
 
-**Trailcut** é um programa para Windows que organiza e corta os vídeos de uma câmera de trilha (armadilha fotográfica).
+**TrailCam Cut** é um programa para Windows que organiza e corta os vídeos de uma câmera de trilha (armadilha fotográfica).
 
 > **⚠ Versão beta.** O programa está em fase de desenvolvimento acelerado e muda com frequência. Encontrou um erro (bug) ou tem uma sugestão? Por favor, [avise aqui](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new) para que seja corrigido.
 
@@ -40,9 +40,9 @@ Só o que faltar, tudo das páginas oficiais e sem precisar de administrador:
 |---|---|---|
 | **Python 3.13** | a linguagem em que o programa é escrito | 29,9 MB (instalador do Python 3.13.17) |
 | **ffmpeg** (com ffprobe) | corta, junta e mede o áudio dos vídeos | 264,3 MB (ffmpeg 9.1, versão completa) |
-| **Trailcut** | o programa, em `C:\Trailcut` | 170,6 KB (174.730 bytes) |
+| **TrailCam Cut** | o programa, em `C:\TrailCam Cut` | 170,7 KB (174.827 bytes) |
 
-Também são criados atalhos (**Trailcut** na área de trabalho e no menu Iniciar, **Atualizar Trailcut** no menu Iniciar) e uma anotação no registro do Windows com a pasta instalada. Espaço livre recomendado em disco: 1 GB. Tamanhos conferidos em 21/12/2026; o Python e o ffmpeg mudam quando saem versões novas.
+Também são criados atalhos (**TrailCam Cut** na área de trabalho e no menu Iniciar, **Atualizar TrailCam Cut** no menu Iniciar) e uma anotação no registro do Windows com a pasta instalada. Espaço livre recomendado em disco: 1 GB. Tamanhos conferidos em 21/12/2026; o Python e o ffmpeg mudam quando saem versões novas.
 
 ### Como instalar
 
@@ -52,19 +52,19 @@ Abra o **PowerShell** (menu Iniciar, digite *PowerShell*) e cole a linha abaixo:
 irm https://raw.githubusercontent.com/brazilianwildcats/triagem-e-cortes/main/instalar.ps1 | iex
 ```
 
-O instalador pergunta o idioma, explica cada passo e só continua quando você confirmar. Ao terminar, use o atalho **Trailcut** na área de trabalho. O programa abre no navegador, junto com uma janela de terminal: fechar essa janela fecha o programa.
+O instalador pergunta o idioma, explica cada passo e só continua quando você confirmar. Ao terminar, use o atalho **TrailCam Cut** na área de trabalho. O programa abre no navegador, junto com uma janela de terminal: fechar essa janela fecha o programa.
 
 ### Como atualizar
 
-O programa avisa quando sai versão nova, com o botão **Atualizar**. Você também pode usar **Atualizar Trailcut** no menu Iniciar ou colar a mesma linha de novo. O instalador mostra o que mudou e troca só os arquivos do programa.
+O programa avisa quando sai versão nova, com o botão **Atualizar**. Você também pode usar **Atualizar TrailCam Cut** no menu Iniciar ou colar a mesma linha de novo. O instalador mostra o que mudou e troca só os arquivos do programa.
 
 ### Como desinstalar
 
-Apague a pasta `C:\Trailcut` (ou `C:\Triagem e Cortes`, se você instalou antes de o nome mudar) e os atalhos. O Python e o ffmpeg saem em *Configurações > Aplicativos*.
+Apague a pasta `C:\TrailCam Cut` (ou `C:\Trailcut` ou `C:\Triagem e Cortes`, se você instalou antes de o nome mudar) e os atalhos. O Python e o ffmpeg saem em *Configurações > Aplicativos*.
 
 ### Sugestões e problemas
 
-[Escreva aqui](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), em qualquer idioma. Se for um erro, conte o que você estava fazendo, a mensagem que apareceu e a versão do programa (embaixo do nome Trailcut). É preciso ter uma conta gratuita no GitHub. A mensagem é pública: não inclua dados pessoais nem o local das suas câmeras.
+[Escreva aqui](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), em qualquer idioma. Se for um erro, conte o que você estava fazendo, a mensagem que apareceu e a versão do programa (embaixo do nome TrailCam Cut). É preciso ter uma conta gratuita no GitHub. A mensagem é pública: não inclua dados pessoais nem o local das suas câmeras.
 
 ### Privacidade
 
@@ -74,7 +74,7 @@ Seus vídeos ficam no seu computador. O programa não os envia para lugar nenhum
 
 ## English
 
-**Trailcut** is a Windows program that sorts and cuts the videos from a trail camera (camera trap).
+**TrailCam Cut** is a Windows program that sorts and cuts the videos from a trail camera (camera trap).
 
 > **⚠ Beta version.** The program is under rapid development and changes often. Found a bug or have a suggestion? Please [report it here](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new) so it can be fixed.
 
@@ -99,9 +99,9 @@ Only what is missing, all from the official sources and without administrator ri
 |---|---|---|
 | **Python 3.13** | the language the program is written in | 29.9 MB (Python 3.13.17 installer) |
 | **ffmpeg** (with ffprobe) | cuts, joins and measures the audio of the videos | 264.3 MB (ffmpeg 9.1, full build) |
-| **Trailcut** | the program, in `C:\Trailcut` | 170.6 KB (174,730 bytes) |
+| **TrailCam Cut** | the program, in `C:\TrailCam Cut` | 170.7 KB (174,827 bytes) |
 
-It also creates shortcuts (**Trailcut** on the desktop and in the Start menu, **Update Trailcut** in the Start menu) and a Windows registry entry with the installed folder. Recommended free disk space: 1 GB. Sizes checked on 2026-12-21; Python and ffmpeg change when new versions come out.
+It also creates shortcuts (**TrailCam Cut** on the desktop and in the Start menu, **Update TrailCam Cut** in the Start menu) and a Windows registry entry with the installed folder. Recommended free disk space: 1 GB. Sizes checked on 2026-12-21; Python and ffmpeg change when new versions come out.
 
 ### How to install
 
@@ -111,19 +111,19 @@ Open **PowerShell** (Start menu, type *PowerShell*) and paste the line below:
 irm https://raw.githubusercontent.com/brazilianwildcats/triagem-e-cortes/main/instalar.ps1 | iex
 ```
 
-The installer asks for the language, explains each step and only continues when you confirm. When it finishes, use the **Trailcut** shortcut on the desktop. The program opens in the browser, together with a terminal window: closing that window closes the program.
+The installer asks for the language, explains each step and only continues when you confirm. When it finishes, use the **TrailCam Cut** shortcut on the desktop. The program opens in the browser, together with a terminal window: closing that window closes the program.
 
 ### How to update
 
-The program tells you when a new version is out, with an **Update** button. You can also use **Update Trailcut** in the Start menu or paste the same line again. The installer shows what changed and replaces only the program files.
+The program tells you when a new version is out, with an **Update** button. You can also use **Update TrailCam Cut** in the Start menu or paste the same line again. The installer shows what changed and replaces only the program files.
 
 ### How to uninstall
 
-Delete the `C:\Trailcut` folder (or `C:\Triagem e Cortes`, if you installed before the name changed) and the shortcuts. Python and ffmpeg are removed in *Settings > Apps*.
+Delete the `C:\TrailCam Cut` folder (or `C:\Trailcut` or `C:\Triagem e Cortes`, if you installed before the name changed) and the shortcuts. Python and ffmpeg are removed in *Settings > Apps*.
 
 ### Suggestions and problems
 
-[Write here](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), in any language. If it is a bug, tell what you were doing, the message that appeared and the program version (below the name Trailcut). You need a free GitHub account. Messages are public: do not include personal data or the location of your cameras.
+[Write here](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), in any language. If it is a bug, tell what you were doing, the message that appeared and the program version (below the name TrailCam Cut). You need a free GitHub account. Messages are public: do not include personal data or the location of your cameras.
 
 ### Privacy
 
@@ -133,7 +133,7 @@ Your videos stay on your computer. The program does not send them anywhere. The 
 
 ## Deutsch
 
-**Trailcut** ist ein Windows-Programm, das die Videos einer Wildkamera (Fotofalle) sortiert und schneidet.
+**TrailCam Cut** ist ein Windows-Programm, das die Videos einer Wildkamera (Fotofalle) sortiert und schneidet.
 
 > **⚠ Beta-Version.** Das Programm wird gerade intensiv weiterentwickelt und ändert sich häufig. Haben Sie einen Fehler (Bug) gefunden oder einen Vorschlag? Bitte [melden Sie ihn hier](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), damit er behoben werden kann.
 
@@ -158,9 +158,9 @@ Nur, was fehlt, alles von den offiziellen Seiten und ohne Administratorrechte:
 |---|---|---|
 | **Python 3.13** | die Sprache, in der das Programm geschrieben ist | 29,9 MB (Installer von Python 3.13.17) |
 | **ffmpeg** (mit ffprobe) | schneidet, verbindet und misst den Ton der Videos | 264,3 MB (ffmpeg 9.1, Vollversion) |
-| **Trailcut** | das Programm, in `C:\Trailcut` | 170,6 KB (174.730 Bytes) |
+| **TrailCam Cut** | das Programm, in `C:\TrailCam Cut` | 170,7 KB (174.827 Bytes) |
 
-Außerdem werden Verknüpfungen (**Trailcut** auf dem Desktop und im Startmenü, **Trailcut aktualisieren** im Startmenü) und ein Registry-Eintrag mit dem Installationsordner angelegt. Empfohlener freier Speicherplatz: 1 GB. Größen geprüft am 21.12.2026; Python und ffmpeg ändern sich, wenn neue Versionen erscheinen.
+Außerdem werden Verknüpfungen (**TrailCam Cut** auf dem Desktop und im Startmenü, **TrailCam Cut aktualisieren** im Startmenü) und ein Registry-Eintrag mit dem Installationsordner angelegt. Empfohlener freier Speicherplatz: 1 GB. Größen geprüft am 21.12.2026; Python und ffmpeg ändern sich, wenn neue Versionen erscheinen.
 
 ### So installieren Sie
 
@@ -170,19 +170,19 @@ Außerdem werden Verknüpfungen (**Trailcut** auf dem Desktop und im Startmenü,
 irm https://raw.githubusercontent.com/brazilianwildcats/triagem-e-cortes/main/instalar.ps1 | iex
 ```
 
-Das Installationsprogramm fragt nach der Sprache, erklärt jeden Schritt und macht erst nach Ihrer Bestätigung weiter. Danach starten Sie das Programm über die Verknüpfung **Trailcut** auf dem Desktop. Es öffnet sich im Browser, zusammen mit einem Terminalfenster: Wird dieses Fenster geschlossen, endet das Programm.
+Das Installationsprogramm fragt nach der Sprache, erklärt jeden Schritt und macht erst nach Ihrer Bestätigung weiter. Danach starten Sie das Programm über die Verknüpfung **TrailCam Cut** auf dem Desktop. Es öffnet sich im Browser, zusammen mit einem Terminalfenster: Wird dieses Fenster geschlossen, endet das Programm.
 
 ### So aktualisieren Sie
 
-Das Programm meldet neue Versionen mit der Schaltfläche **Aktualisieren**. Sie können auch im Startmenü **Trailcut aktualisieren** nutzen oder dieselbe Zeile erneut einfügen. Das Installationsprogramm zeigt, was neu ist, und ersetzt nur die Programmdateien.
+Das Programm meldet neue Versionen mit der Schaltfläche **Aktualisieren**. Sie können auch im Startmenü **TrailCam Cut aktualisieren** nutzen oder dieselbe Zeile erneut einfügen. Das Installationsprogramm zeigt, was neu ist, und ersetzt nur die Programmdateien.
 
 ### So deinstallieren Sie
 
-Löschen Sie den Ordner `C:\Trailcut` (oder `C:\Triagem e Cortes`, wenn Sie vor der Namensänderung installiert haben) und die Verknüpfungen. Python und ffmpeg entfernen Sie unter *Einstellungen > Apps*.
+Löschen Sie den Ordner `C:\TrailCam Cut` (oder `C:\Trailcut` oder `C:\Triagem e Cortes`, wenn Sie vor der Namensänderung installiert haben) und die Verknüpfungen. Python und ffmpeg entfernen Sie unter *Einstellungen > Apps*.
 
 ### Vorschläge und Probleme
 
-[Hier schreiben](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), in jeder Sprache. Bei einem Fehler: Beschreiben Sie, was Sie gerade gemacht haben, welche Meldung erschien und welche Programmversion Sie nutzen (unter dem Namen Trailcut). Sie brauchen ein kostenloses GitHub-Konto. Nachrichten sind öffentlich: Geben Sie keine persönlichen Daten und nicht den Standort Ihrer Kameras an.
+[Hier schreiben](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), in jeder Sprache. Bei einem Fehler: Beschreiben Sie, was Sie gerade gemacht haben, welche Meldung erschien und welche Programmversion Sie nutzen (unter dem Namen TrailCam Cut). Sie brauchen ein kostenloses GitHub-Konto. Nachrichten sind öffentlich: Geben Sie keine persönlichen Daten und nicht den Standort Ihrer Kameras an.
 
 ### Datenschutz
 

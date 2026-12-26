@@ -1,10 +1,10 @@
 # =====================================================================================================
-#  TRAILCUT — instalador e atualizador        Trailcut — installer and updater       Trailcut — Installer
+#  TrailCam Cut — instalador e atualizador        TrailCam Cut — installer and updater       TrailCam Cut — Installer
 #
 #  Para instalar OU atualizar, cole no PowerShell:         To install OR update, paste into PowerShell:
 #     irm https://raw.githubusercontent.com/brazilianwildcats/triagem-e-cortes/main/instalar.ps1 | iex
 #
-#  Instala em C:\Trailcut (sem administrador). Na atualização, troca só os arquivos do programa.
+#  Instala em C:\TrailCam Cut (sem administrador). Na atualização, troca só os arquivos do programa.
 #  A pasta do programa fica só para o seu usuário do Windows (os outros usuários do PC podem ler, não mudar).
 #  Precisa de: Python 3.13 e ffmpeg (o ffprobe vem junto). O instalador baixa o que faltar, das páginas oficiais.
 # =====================================================================================================
@@ -23,7 +23,7 @@ $COMANDO = "irm https://raw.githubusercontent.com/$REPO/main/instalar.ps1 | iex"
 #   $env:TEC_SEM_PROGRAMAS = 1 (não instala Python/ffmpeg)   $env:TEC_SEM_PERGUNTAS = 1   $env:TEC_SEM_ATALHOS = 1
 $SEM_PERGUNTAS = [bool]$env:TEC_SEM_PERGUNTAS
 $REG = 'HKCU:\Software\Triagem e Cortes'     # onde ficou instalado (a atualização acha por aqui)
-$NOME = 'Trailcut'
+$NOME = 'TrailCam Cut'
 
 # ----------------------------------------------------------------------------------------------- textos
 $script:IDIOMA = 'pt'   # pt | en | de
@@ -97,11 +97,11 @@ function PastaInstalada {
 }
 function EscolhePasta {
     if ($env:TEC_PASTA) { New-Item -ItemType Directory -Force $env:TEC_PASTA | Out-Null; return $env:TEC_PASTA }
-    $pasta = 'C:\Trailcut'
+    $pasta = 'C:\TrailCam Cut'
     try {   # confere se dá para gravar ali (sem administrador); senão usa a pasta do usuário
         New-Item -ItemType Directory -Force $pasta | Out-Null
         $t = Join-Path $pasta '.teste'; Set-Content -LiteralPath $t -Value 'ok'; Remove-Item -LiteralPath $t -Force
-    } catch { $pasta = Join-Path $env:LOCALAPPDATA 'Trailcut'; New-Item -ItemType Directory -Force $pasta | Out-Null }
+    } catch { $pasta = Join-Path $env:LOCALAPPDATA 'TrailCam Cut'; New-Item -ItemType Directory -Force $pasta | Out-Null }
     return $pasta
 }
 # pasta criada direto no C:\ nasce aberta para os outros usuários do PC mudarem os arquivos: fica só para quem instalou
@@ -115,7 +115,7 @@ function ProtegePasta([string]$pasta) {
 function VersaoPy { try { (& py -3.13 --version 2>$null) -join '' } catch { '' } }
 # há uma exportação em andamento? (atualizar no meio trocaria os arquivos que ela está usando)
 function ExportandoAgora {
-    # 8766 é a porta de sempre; se outro programa a usava, o Trailcut abriu em outra e anotou qual
+    # 8766 é a porta de sempre; se outro programa a usava, o TrailCam Cut abriu em outra e anotou qual
     $portas = @('8766'); try { $portas += (Get-Content -LiteralPath (Join-Path $env:TEMP 'trailcut_porta.txt') -TotalCount 1 -ErrorAction Stop) -replace '\D' } catch { }
     foreach ($p in ($portas | Where-Object { $_ } | Select-Object -Unique)) {
         try { if ((Invoke-RestMethod "http://127.0.0.1:$p/api/andamento" -UseBasicParsing -TimeoutSec 2).status -eq 'rodando') { return $true } } catch { }
@@ -126,7 +126,7 @@ function ExportandoAgora {
 # ----------------------------------------------------------------------------------------------- 0. idioma
 Clear-Host
 Linha
-Write-Host '   TRAILCUT' -ForegroundColor Yellow
+Write-Host '   TrailCam Cut' -ForegroundColor Yellow
 Linha
 if ($env:TEC_IDIOMA -in @('pt', 'en', 'de')) { $script:IDIOMA = $env:TEC_IDIOMA }
 else {
@@ -153,7 +153,7 @@ try {
     }
     Write-Host ''
     if ($atual) {
-        Diz "Trailcut já instalado nesta pasta (versão $atual):" "Trailcut is already installed in this folder (version $atual):" "Trailcut ist in diesem Ordner schon installiert (Version $atual):"
+        Diz "TrailCam Cut já instalado nesta pasta (versão $atual):" "TrailCam Cut is already installed in this folder (version $atual):" "TrailCam Cut ist in diesem Ordner schon installiert (Version $atual):"
         Diz "   $PASTA" "   $PASTA" "   $PASTA"
         if ($nova) {
             Diz "Versão no GitHub: $($nova.versao)  ($($nova.data))" "Version on GitHub: $($nova.versao)  ($($nova.data))" "Version auf GitHub: $($nova.versao)  ($($nova.data))"
@@ -166,13 +166,13 @@ try {
             }
         }
     } else {
-        Diz 'Este instalador vai preparar o Trailcut neste computador. Ele explica cada passo.' 'This installer will set up Trailcut on this computer. It explains every step.' 'Dieses Installationsprogramm richtet Trailcut auf diesem Computer ein. Es erklärt jeden Schritt.'
+        Diz 'Este instalador vai preparar o TrailCam Cut neste computador. Ele explica cada passo.' 'This installer will set up TrailCam Cut on this computer. It explains every step.' 'Dieses Installationsprogramm richtet TrailCam Cut auf diesem Computer ein. Es erklärt jeden Schritt.'
         if ($nova) { Diz "Versão: $($nova.versao)  ($($nova.data))" "Version: $($nova.versao)  ($($nova.data))" "Version: $($nova.versao)  ($($nova.data))" }
         $PASTA = EscolhePasta
         Diz "Pasta do programa: $PASTA" "Program folder: $PASTA" "Programmordner: $PASTA"
         Write-Host ''
         Diz 'O que é: você abre a pasta de vídeos da câmera de trilha, escolhe o que aproveitar, marca onde o animal' 'What it is: you open the folder of trail camera videos, choose what to keep, mark where the animal' 'Was es ist: Sie öffnen den Ordner mit den Wildkamera-Videos, wählen aus, was bleibt, markieren, wo das Tier'
-        Diz 'aparece, e o Trailcut gera os cortes. Os vídeos originais não são alterados.' 'appears, and Trailcut makes the cuts. The original videos are not changed.' 'zu sehen ist, und Trailcut erstellt die Schnitte. Die Originalvideos werden nicht verändert.'
+        Diz 'aparece, e o TrailCam Cut gera os cortes. Os vídeos originais não são alterados.' 'appears, and TrailCam Cut makes the cuts. The original videos are not changed.' 'zu sehen ist, und TrailCam Cut erstellt die Schnitte. Die Originalvideos werden nicht verändert.'
     }
     Write-Host ''
     AtualizaPath
@@ -181,12 +181,12 @@ try {
     Diz 'O que será instalado (só o que faltar; tudo gratuito, das páginas oficiais):' 'What will be installed (only what is missing; all free, from the official sources):' 'Was installiert wird (nur was fehlt; alles kostenlos, von den offiziellen Seiten):'
     Diz "  • Python 3.13 ............ a linguagem em que o programa é escrito (29,9 MB) $(Estado $temPy)" "  • Python 3.13 ............ the language the program is written in (29.9 MB) $(Estado $temPy)" "  • Python 3.13 ............ die Sprache, in der das Programm geschrieben ist (29,9 MB) $(Estado $temPy)"
     Diz "  • ffmpeg (com ffprobe) ... corta e junta os vídeos e mede o áudio (264,3 MB) $(Estado $temFf)" "  • ffmpeg (with ffprobe) .. cuts and joins the videos and measures the audio (264.3 MB) $(Estado $temFf)" "  • ffmpeg (mit ffprobe) ... schneidet und verbindet die Videos und misst den Ton (264,3 MB) $(Estado $temFf)"
-    Diz '  • O programa ............. Trailcut (170,6 KB (174.730 bytes))' '  • The program ............ Trailcut (170.6 KB (174,730 bytes))' '  • Das Programm ........... Trailcut (170,6 KB (174.730 Bytes))'
+    Diz '  • O programa ............. TrailCam Cut (170,7 KB (174.827 bytes))' '  • The program ............ TrailCam Cut (170.7 KB (174,827 bytes))' '  • Das Programm ........... TrailCam Cut (170,7 KB (174.827 Bytes))'
     Write-Host ''
     Diz 'Antes de continuar, saiba que:' 'Before you continue, please note:' 'Bevor Sie fortfahren:'
     Diz '  • Leva poucos minutos, conforme a internet. Espaço livre recomendado em disco: 1 GB.' '  • It takes a few minutes, depending on the internet. Recommended free disk space: 1 GB.' '  • Es dauert einige Minuten, je nach Internet. Speicherplatz: 1 GB frei.'
     Diz '  • Ao continuar, você aceita os termos de uso do Python e do ffmpeg (o instalador aceita por você).' '  • By continuing you accept the licence terms of Python and ffmpeg (the installer accepts them for you).' '  • Mit dem Fortfahren akzeptieren Sie die Lizenzbedingungen von Python und ffmpeg (das Installationsprogramm akzeptiert sie für Sie).'
-    Diz '  • Atalhos: "Trailcut" na área de trabalho e no menu Iniciar, e "Atualizar Trailcut" no menu Iniciar.' '  • Shortcuts: "Trailcut" on the desktop and in the Start menu, and "Update Trailcut" in the Start menu.' '  • Verknüpfungen: "Trailcut" auf dem Desktop und im Startmenü sowie "Trailcut aktualisieren" im Startmenü.'
+    Diz '  • Atalhos: "TrailCam Cut" na área de trabalho e no menu Iniciar, e "Atualizar TrailCam Cut" no menu Iniciar.' '  • Shortcuts: "TrailCam Cut" on the desktop and in the Start menu, and "Update TrailCam Cut" in the Start menu.' '  • Verknüpfungen: "TrailCam Cut" auf dem Desktop und im Startmenü sowie "TrailCam Cut aktualisieren" im Startmenü.'
     Diz '  • Uma anotação no registro do Windows com a pasta instalada (HKCU\Software\Triagem e Cortes, o nome antigo do programa).' '  • An entry in the Windows registry with the installed folder (HKCU\Software\Triagem e Cortes, the program''s old name).' '  • Ein Eintrag in der Windows-Registry mit dem Installationsordner (HKCU\Software\Triagem e Cortes, der alte Programmname).'
     Diz '  • Seus vídeos ficam no seu computador, o programa não os envia. A internet só é usada para instalar, atualizar e ver se saiu versão nova.' '  • Your videos stay on your computer; the program does not send them anywhere. The internet is only used to install, update and check for a new version.' '  • Ihre Videos bleiben auf Ihrem Computer, das Programm sendet sie nicht. Das Internet wird nur zum Installieren, Aktualisieren und zur Suche nach einer neuen Version genutzt.'
     Diz '  • Os originais nunca são alterados: tudo vai para uma pasta nova (Registros), dentro da pasta dos vídeos.' '  • The originals are never changed: everything goes into a new folder (Records) inside the videos folder.' '  • Die Originale werden nie verändert: Alles landet in einem neuen Ordner (Aufnahmen) im Videoordner.'
@@ -217,7 +217,7 @@ try {
     }
 
     # ------------------------------------------------------------------------------------------- 3. o programa
-    Titulo '3/3  Trailcut — o programa' '3/3  Trailcut — the program' '3/3  Trailcut — das Programm'
+    Titulo '3/3  TrailCam Cut — o programa' '3/3  TrailCam Cut — the program' '3/3  TrailCam Cut — das Programm'
     $tmp = Join-Path $env:TEMP ('triagem-e-cortes-' + [guid]::NewGuid().ToString('N').Substring(0, 8))
     New-Item -ItemType Directory -Force $tmp | Out-Null
     $zip = Join-Path $tmp 'triagem-e-cortes.zip'
@@ -284,40 +284,41 @@ try {
     Ok "programa na pasta $PASTA" "program in $PASTA" "Programm im Ordner $PASTA"
 
     # ------------------------------------------------------------------------------------------- 4. atalhos
-    $abrir = Join-Path $PASTA 'Abrir Trailcut.bat'
+    $abrir = Join-Path $PASTA 'Abrir TrailCam Cut.bat'
     $icone = Join-Path $PASTA 'static\trailcut.ico'
-    $atualizar = Join-Path $PASTA 'Atualizar Trailcut.bat'
+    $atualizar = Join-Path $PASTA 'Atualizar TrailCam Cut.bat'
     Set-Content -LiteralPath $atualizar -Encoding ASCII -Value @(
-        '@echo off', 'title Atualizar Trailcut',
+        '@echo off', 'title Atualizar TrailCam Cut',
         "powershell -NoProfile -ExecutionPolicy Bypass -Command `"$COMANDO`"", 'pause')
     if (-not $env:TEC_SEM_ATALHOS) {
         $sh = New-Object -ComObject WScript.Shell
-        # versões antigas se chamavam "Triagem e Cortes": tira os atalhos e o arquivo de atualizar com o nome antigo
-        $velho = 'Triagem e Cortes'
-        Remove-Item -LiteralPath (Join-Path ([Environment]::GetFolderPath('Desktop')) ($velho + '.lnk')) -Force -ErrorAction SilentlyContinue
-        Remove-Item -LiteralPath (Join-Path ([Environment]::GetFolderPath('Programs')) $velho) -Recurse -Force -ErrorAction SilentlyContinue
-        Remove-Item -LiteralPath (Join-Path $PASTA ('Atualizar ' + $velho + '.bat')) -Force -ErrorAction SilentlyContinue
+        # nomes que o programa já teve: tira os atalhos e o arquivo de atualizar com o nome antigo
+        foreach ($velho in 'Triagem e Cortes', 'Trailcut') {
+            Remove-Item -LiteralPath (Join-Path ([Environment]::GetFolderPath('Desktop')) ($velho + '.lnk')) -Force -ErrorAction SilentlyContinue
+            Remove-Item -LiteralPath (Join-Path ([Environment]::GetFolderPath('Programs')) $velho) -Recurse -Force -ErrorAction SilentlyContinue
+            Remove-Item -LiteralPath (Join-Path $PASTA ('Atualizar ' + $velho + '.bat')) -Force -ErrorAction SilentlyContinue
+        }
         $menu = Join-Path ([Environment]::GetFolderPath('Programs')) $NOME
         New-Item -ItemType Directory -Force $menu | Out-Null
         $pyw = (Get-Command 'pyw.exe' -ErrorAction SilentlyContinue | Select-Object -First 1).Source
         foreach ($l in @(@([Environment]::GetFolderPath('Desktop'), $NOME, $true),
                          @($menu, $NOME, $true),
-                         @($menu, (T 'Atualizar Trailcut' 'Update Trailcut' 'Trailcut aktualisieren'), $false))) {
+                         @($menu, (T 'Atualizar TrailCam Cut' 'Update TrailCam Cut' 'TrailCam Cut aktualisieren'), $false))) {
             $k = $sh.CreateShortcut((Join-Path $l[0] ($l[1] + '.lnk')))
             if ($l[2] -and $pyw) {   # abre o programa com o terminal à vista (fechar o terminal fecha o programa)
                 $k.TargetPath = $pyw; $k.Arguments = '-3.13 "abrir.pyw"'
             } elseif ($l[2]) { $k.TargetPath = $abrir } else { $k.TargetPath = $atualizar }
             $k.WorkingDirectory = $PASTA; $k.IconLocation = $icone; $k.Save()
         }
-        Ok 'atalho "Trailcut" na área de trabalho e no menu Iniciar' '"Trailcut" shortcut on the desktop and in the Start menu' 'Verknüpfung "Trailcut" auf dem Desktop und im Startmenü'
+        Ok 'atalho "TrailCam Cut" na área de trabalho e no menu Iniciar' '"TrailCam Cut" shortcut on the desktop and in the Start menu' 'Verknüpfung "TrailCam Cut" auf dem Desktop und im Startmenü'
     }
 
     # ------------------------------------------------------------------------------------------- pronto
     Write-Host ''
     Linha
-    Write-Host ('   ' + (T "PRONTO! Trailcut $($manNovo.versao) instalado." "DONE! Trailcut $($manNovo.versao) installed." "FERTIG! Trailcut $($manNovo.versao) ist installiert.")) -ForegroundColor Green
+    Write-Host ('   ' + (T "PRONTO! TrailCam Cut $($manNovo.versao) instalado." "DONE! TrailCam Cut $($manNovo.versao) installed." "FERTIG! TrailCam Cut $($manNovo.versao) ist installiert.")) -ForegroundColor Green
     Linha
-    Diz 'Para abrir: dois cliques em "Trailcut" na área de trabalho.' 'To open: double-click "Trailcut" on the desktop.' 'Zum Öffnen: Doppelklick auf "Trailcut" auf dem Desktop.'
+    Diz 'Para abrir: dois cliques em "TrailCam Cut" na área de trabalho.' 'To open: double-click "TrailCam Cut" on the desktop.' 'Zum Öffnen: Doppelklick auf "TrailCam Cut" auf dem Desktop.'
     Diz 'Junto abre uma janela de terminal: deixe-a aberta enquanto usa. Fechar essa janela fecha o programa.' 'A terminal window opens with it: keep it open while you use the program. Closing that window closes the program.' 'Dabei öffnet sich ein Terminalfenster: Lassen Sie es offen, solange Sie das Programm benutzen. Wird es geschlossen, endet das Programm.'
     Diz 'Para atualizar: quando sair versão nova, o próprio programa avisa e mostra o botão "Atualizar".' 'To update: when a new version comes out, the program itself tells you and shows the "Update" button.' 'Zum Aktualisieren: Erscheint eine neue Version, meldet es das Programm selbst und zeigt die Schaltfläche "Aktualisieren".'
     if (-not $SEM_PERGUNTAS -and (Pergunta 'Abrir o programa agora?' 'Open the program now?' 'Programm jetzt öffnen?')) { Start-Process $abrir -WorkingDirectory $PASTA }
