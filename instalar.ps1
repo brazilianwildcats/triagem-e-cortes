@@ -252,7 +252,7 @@ try {
     Diz 'O que será instalado (só o que faltar; tudo gratuito, das páginas oficiais):' 'What will be installed (only what is missing; all free, from the official sources):' 'Was installiert wird (nur was fehlt; alles kostenlos, von den offiziellen Seiten):' 'Qué se instalará (solo lo que falte; todo gratuito, de las páginas oficiales):' 'Ce qui sera installé (seulement ce qui manque ; tout est gratuit, depuis les sites officiels) :'
     Diz "  • Python 3.13 ............ a linguagem em que o programa é escrito (29,9 MB) $(Estado $temPy)" "  • Python 3.13 ............ the language the program is written in (29.9 MB) $(Estado $temPy)" "  • Python 3.13 ............ die Sprache, in der das Programm geschrieben ist (29,9 MB) $(Estado $temPy)" "  • Python 3.13 ............ el lenguaje en que está escrito el programa (29,9 MB) $(Estado $temPy)" "  • Python 3.13 ............ le langage dans lequel le programme est écrit (29,9 Mo) $(Estado $temPy)"
     Diz "  • ffmpeg (com ffprobe) ... corta e junta os vídeos e mede o áudio (264,3 MB) $(Estado $temFf)" "  • ffmpeg (with ffprobe) .. cuts and joins the videos and measures the audio (264.3 MB) $(Estado $temFf)" "  • ffmpeg (mit ffprobe) ... schneidet und verbindet die Videos und misst den Ton (264,3 MB) $(Estado $temFf)" "  • ffmpeg (con ffprobe) ... corta y une los videos y mide el audio (264,3 MB) $(Estado $temFf)" "  • ffmpeg (avec ffprobe) .. coupe et réunit les vidéos et mesure le son (264,3 Mo) $(Estado $temFf)"
-    Diz '  • O programa ............. TrailCam Cut (259,4 KB (265.610 bytes))' '  • The program ............ TrailCam Cut (259.4 KB (265,610 bytes))' '  • Das Programm ........... TrailCam Cut (259,4 KB (265.610 Bytes))' '  • El programa ............ TrailCam Cut (259,4 KB (265.610 bytes))' '  • Le programme ........... TrailCam Cut (259,4 Ko (265 610 octets))'
+    Diz '  • O programa ............. TrailCam Cut (264,5 KB (270.851 bytes))' '  • The program ............ TrailCam Cut (264.5 KB (270,851 bytes))' '  • Das Programm ........... TrailCam Cut (264,5 KB (270.851 Bytes))' '  • El programa ............ TrailCam Cut (264,5 KB (270.851 bytes))' '  • Le programme ........... TrailCam Cut (264,5 Ko (270 851 octets))'
     if ($ia) {
         $temIA = (VersaoIA $PASTA) -eq "$($ia.versao)"; $q = if ($temIA) { Estado $true } else { T '[opcional: pergunto a seguir]' '[optional: I will ask next]' '[optional: Frage folgt]' '[opcional: te pregunto enseguida]' '[facultatif : question juste après]' }
         if ($SEM_PERGUNTAS -and -not $temIA) { $q = if ($env:TEC_IA -eq '1' -or (VersaoIA $PASTA)) { Estado $false } else { T '[opcional: dá para instalar pelo programa]' '[optional: can be installed from the program]' '[optional: im Programm installierbar]' '[opcional: se puede instalar desde el programa]' '[facultatif : installable depuis le programme]' } }
@@ -368,7 +368,7 @@ try {
         }
     }
     ProtegePasta $PASTA
-    if (-not $env:TEC_PASTA) { New-Item -Path $REG -Force | Out-Null; Set-ItemProperty -Path $REG -Name 'Pasta' -Value $PASTA }
+    if (-not $env:TEC_PASTA) { if (-not (Test-Path $REG)) { New-Item -Path $REG -Force | Out-Null }; Set-ItemProperty -Path $REG -Name 'Pasta' -Value $PASTA }   # recriar a chave apagaria o "não" à detecção de animais
     Remove-Item -Recurse -Force $tmp -ErrorAction SilentlyContinue
     Ok "programa na pasta $PASTA" "program in $PASTA" "Programm im Ordner $PASTA" "programa en la carpeta $PASTA" "programme dans le dossier $PASTA"
 
