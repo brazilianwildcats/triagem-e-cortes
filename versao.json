@@ -1,12 +1,12 @@
 {
- "versao": "0.2.29",
+ "versao": "0.2.30",
  "data": "2026-12-27",
  "novidades": {
-  "pt": "Os cortes guardam melhor as informações da câmera: o tipo do arquivo sai igual ao do original e a data da gravação não se perde mais, mesmo em vídeos que já tinham passado por outro programa. No áudio reforçado, o arquivo não leva mais o nome do conversor. A imagem continua copiada sem perder qualidade.",
-  "en": "Cuts now keep the camera's information better: the file type matches the original, and the recording date is no longer lost, even in videos that had already gone through another program. With boosted audio, the file no longer carries the converter's name. The picture is still copied with no loss of quality.",
-  "de": "Schnitte behalten die Angaben der Kamera jetzt besser: Der Dateityp entspricht dem Original, und das Aufnahmedatum geht nicht mehr verloren, auch nicht bei Videos, die schon mit einem anderen Programm bearbeitet wurden. Bei verstärktem Ton steht der Name des Konverters nicht mehr in der Datei. Das Bild wird weiterhin ohne Qualitätsverlust kopiert.",
-  "es": "Los cortes conservan mejor la información de la cámara: el tipo de archivo es igual al del original y la fecha de grabación ya no se pierde, ni siquiera en videos que ya habían pasado por otro programa. Con el audio reforzado, el archivo ya no lleva el nombre del conversor. La imagen se sigue copiando sin perder calidad.",
-  "fr": "Les coupes conservent mieux les informations de la caméra : le type de fichier est le même que celui de l’original et la date d’enregistrement ne se perd plus, même pour les vidéos déjà passées par un autre programme. Avec le son renforcé, le fichier ne porte plus le nom du convertisseur. L’image est toujours copiée sans perte de qualité."
+  "pt": "A foto de cada vídeo na lista agora mostra o momento em que a detecção automática viu melhor o animal. Antes ela saía sempre no mesmo ponto do vídeo, e muitas vezes o animal já tinha ido embora. Vale também para as pastas que você já analisou, sem analisar de novo. Sem a detecção, a foto continua como antes.",
+  "en": "The picture of each video in the list now shows the moment when automatic detection saw the animal best. Before, it was always taken at the same point of the video, and the animal had often already left. This also works for folders you have already analyzed, with no need to analyze them again. Without detection, the picture stays as before.",
+  "de": "Das Bild jedes Videos in der Liste zeigt jetzt den Moment, in dem die automatische Erkennung das Tier am besten gesehen hat. Bisher wurde es immer an derselben Stelle des Videos aufgenommen, und oft war das Tier dann schon weg. Das gilt auch für Ordner, die Sie bereits analysiert haben, ohne neue Analyse. Ohne die Erkennung bleibt das Bild wie bisher.",
+  "es": "La foto de cada video en la lista ahora muestra el momento en que la detección automática vio mejor al animal. Antes se tomaba siempre en el mismo punto del video, y muchas veces el animal ya se había ido. También funciona en las carpetas que ya analizaste, sin analizarlas de nuevo. Sin la detección, la foto sigue como antes.",
+  "fr": "L'image de chaque vidéo dans la liste montre maintenant le moment où la détection automatique a le mieux vu l'animal. Avant, elle était toujours prise au même endroit de la vidéo, et l'animal était souvent déjà parti. Cela marche aussi pour les dossiers que vous avez déjà analysés, sans nouvelle analyse. Sans la détection, l'image reste comme avant."
  },
  "ia": {
   "versao": "1",
@@ -14,6 +14,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "9656bc41a9cfbd68837507f6cdaad64e9b519b621c60795be666913a5baedfc4",
- "zip_sha256": "9388e212681f8856156156aebb008679c04feb0280ddb166cdff6d297384e56d"
+ "instalador_sha256": "5d056fe994b7fdcb38e1bd1b3fa65301eef4357731122c080137de2261e4a3a0",
+ "zip_sha256": "46f44181713bf78c9ce5e381688bf5c1a4cec632910454794c4d02cb83059b90"
 }
