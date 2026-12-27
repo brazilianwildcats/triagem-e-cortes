@@ -1,10 +1,12 @@
 {
- "versao": "0.2.27",
+ "versao": "0.2.28",
  "data": "2026-12-26",
  "novidades": {
-  "pt": "Correção: depois de conferir os vídeos descartados pela IA, a lista de registros abre no primeiro vídeo, ou onde você já estava, e não mais no último vídeo conferido.",
-  "en": "Fix: after checking the videos discarded by the AI, the list of recordings opens at the first video, or where you already were, and no longer at the last video you checked.",
-  "de": "Korrektur: Nach dem Prüfen der von der KI verworfenen Videos öffnet sich die Liste der Aufnahmen beim ersten Video oder dort, wo du schon warst, und nicht mehr beim zuletzt geprüften Video."
+  "pt": "O programa agora também fala espanhol e francês: na tela, nas pastas criadas, no relatório e no instalador. Suas marcas ficam mais protegidas: se outro programa estiver usando o arquivo delas, o TrailCam Cut espera e tenta de novo. No celular, os ajustes da detecção cabem na tela em todos os idiomas.",
+  "en": "The program now also speaks Spanish and French: on screen, in the folders it creates, in the report and in the installer. Your marks are better protected: if another program is using their file, TrailCam Cut waits and tries again. On phones, the detection settings fit the screen in every language.",
+  "de": "Das Programm spricht jetzt auch Spanisch und Französisch: auf dem Bildschirm, in den erstellten Ordnern, im Bericht und im Installationsprogramm. Ihre Markierungen sind besser geschützt: Wenn ein anderes Programm deren Datei gerade benutzt, wartet TrailCam Cut und versucht es erneut. Auf dem Handy passen die Einstellungen der Erkennung in jeder Sprache auf den Bildschirm.",
+  "es": "El programa ahora también habla español y francés: en la pantalla, en las carpetas que crea, en el informe y en el instalador. Tus marcas están más protegidas: si otro programa está usando su archivo, TrailCam Cut espera y lo intenta de nuevo. En el celular, los ajustes de la detección caben en la pantalla en todos los idiomas.",
+  "fr": "Le programme parle maintenant aussi espagnol et français : à l'écran, dans les dossiers créés, dans le rapport et dans le programme d'installation. Vos marques sont mieux protégées : si un autre programme utilise leur fichier, TrailCam Cut attend et réessaie. Sur téléphone, les réglages de la détection tiennent à l'écran dans toutes les langues."
  },
  "ia": {
   "versao": "1",
@@ -12,6 +14,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "d006606b37bf608ae1c3d13539172b8d4111ae3f36e61d0ea86e6395c71d828c",
- "zip_sha256": "6262e47d7c71181d8d6238f321c00ad3faa55b13b436ffbc6a44d0870a967e05"
+ "instalador_sha256": "c1cea90f6fe625ab21d75ed3718d8647296907a41edb00c2d9e1bd4528b92a07",
+ "zip_sha256": "d3b4aedc2002359a65cf1b0ccdeceffcd74a7e2c54dcb3c2b269c653669aadc3"
 }

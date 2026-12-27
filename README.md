@@ -3,11 +3,11 @@
 <h1 align="center">TrailCam Cut</h1>
 
 <p align="center">
-  <b>Português</b> · <a href="#english">English</a> · <a href="#deutsch">Deutsch</a>
+  <b>Português</b> · <a href="#english">English</a> · <a href="#deutsch">Deutsch</a> · <a href="#español">Español</a> · <a href="#français">Français</a>
 </p>
 
 <p align="center">
-  Feito por · Made by · Entwickelt von <b>@brazilianwildcats</b><br>
+  Feito por · Made by · Entwickelt von · Hecho por · Créé par <b>@brazilianwildcats</b><br>
   <a href="https://www.youtube.com/@brazilianwildcats">YouTube</a> · <a href="https://www.instagram.com/brazilianwildcats/">Instagram</a>
 </p>
 
@@ -31,7 +31,7 @@
 - A imagem **não perde qualidade**: é copiada, não recodificada. A data e as etiquetas internas do original são mantidas.
 - **Vídeos já editados ficam de fora**: montagens prontas guardadas na mesma pasta são reconhecidas e puladas. O programa mostra quais são, e você traz de volta com um clique.
 - As escolhas ficam salvas: você pode fechar e continuar depois.
-- Em português, inglês e alemão, com tema claro ou escuro.
+- Em português, inglês, alemão, espanhol e francês, com tema claro ou escuro.
 
 ### Detecção automática de animais (opcional)
 
@@ -54,7 +54,7 @@ Só o que faltar, tudo das páginas oficiais e sem precisar de administrador:
 |---|---|---|
 | **Python 3.13** | a linguagem em que o programa é escrito | 29,9 MB (instalador do Python 3.13.17) |
 | **ffmpeg** (com ffprobe) | corta, junta e mede o áudio dos vídeos | 264,3 MB (ffmpeg 9.1, versão completa) |
-| **TrailCam Cut** | o programa, em `C:\TrailCam Cut` | 222,7 KB (228.083 bytes) |
+| **TrailCam Cut** | o programa, em `C:\TrailCam Cut` | 247,0 KB (252.968 bytes) |
 | **Detecção de animais** (opcional) | sugere o trecho com animal, pessoa ou veículo | 77,2 MB (81.001.329 bytes) |
 
 Também são criados atalhos (**TrailCam Cut** na área de trabalho e no menu Iniciar, **Atualizar TrailCam Cut** no menu Iniciar) e uma anotação no registro do Windows com a pasta instalada. Espaço livre recomendado em disco: 1 GB. Tamanhos conferidos em 21/12/2026; o Python e o ffmpeg mudam quando saem versões novas.
@@ -105,7 +105,7 @@ Seus vídeos ficam no seu computador. O programa não os envia para lugar nenhum
 - The picture **loses no quality**: it is copied, not re-encoded. The original's date and internal tags are kept.
 - **Already edited videos are left out**: finished edits kept in the same folder are recognized and skipped. The program shows which ones, and you bring them back with one click.
 - Your choices are saved: you can close the program and continue later.
-- In Portuguese, English and German, with a light or dark theme.
+- In Portuguese, English, German, Spanish and French, with a light or dark theme.
 
 ### Automatic animal detection (optional)
 
@@ -128,7 +128,7 @@ Only what is missing, all from the official sources and without administrator ri
 |---|---|---|
 | **Python 3.13** | the language the program is written in | 29.9 MB (Python 3.13.17 installer) |
 | **ffmpeg** (with ffprobe) | cuts, joins and measures the audio of the videos | 264.3 MB (ffmpeg 9.1, full build) |
-| **TrailCam Cut** | the program, in `C:\TrailCam Cut` | 222.7 KB (228,083 bytes) |
+| **TrailCam Cut** | the program, in `C:\TrailCam Cut` | 247.0 KB (252,968 bytes) |
 | **Animal detection** (optional) | suggests the part with an animal, person or vehicle | 77.2 MB (81,001,329 bytes) |
 
 It also creates shortcuts (**TrailCam Cut** on the desktop and in the Start menu, **Update TrailCam Cut** in the Start menu) and a Windows registry entry with the installed folder. Recommended free disk space: 1 GB. Sizes checked on 2026-12-21; Python and ffmpeg change when new versions come out.
@@ -179,7 +179,7 @@ Your videos stay on your computer. The program does not send them anywhere, not 
 - Das Bild **verliert keine Qualität**: Es wird kopiert, nicht neu kodiert. Datum und interne Tags des Originals bleiben erhalten.
 - **Bereits bearbeitete Videos werden weggelassen**: Fertige Schnittvideos im selben Ordner werden erkannt und übersprungen. Das Programm zeigt, welche es sind, und Sie holen sie mit einem Klick zurück.
 - Ihre Auswahl wird gespeichert: Sie können das Programm schließen und später weitermachen.
-- Auf Portugiesisch, Englisch und Deutsch, mit hellem oder dunklem Design.
+- Auf Portugiesisch, Englisch, Deutsch, Spanisch und Französisch, mit hellem oder dunklem Design.
 
 ### Automatische Tiererkennung (optional)
 
@@ -202,7 +202,7 @@ Nur, was fehlt, alles von den offiziellen Seiten und ohne Administratorrechte:
 |---|---|---|
 | **Python 3.13** | die Sprache, in der das Programm geschrieben ist | 29,9 MB (Installer von Python 3.13.17) |
 | **ffmpeg** (mit ffprobe) | schneidet, verbindet und misst den Ton der Videos | 264,3 MB (ffmpeg 9.1, Vollversion) |
-| **TrailCam Cut** | das Programm, in `C:\TrailCam Cut` | 222,7 KB (228.083 Bytes) |
+| **TrailCam Cut** | das Programm, in `C:\TrailCam Cut` | 247,0 KB (252.968 Bytes) |
 | **Tiererkennung** (optional) | schlägt den Abschnitt mit Tier, Person oder Fahrzeug vor | 77,2 MB (81.001.329 Bytes) |
 
 Außerdem werden Verknüpfungen (**TrailCam Cut** auf dem Desktop und im Startmenü, **TrailCam Cut aktualisieren** im Startmenü) und ein Registry-Eintrag mit dem Installationsordner angelegt. Empfohlener freier Speicherplatz: 1 GB. Größen geprüft am 21.12.2026; Python und ffmpeg ändern sich, wenn neue Versionen erscheinen.
@@ -232,3 +232,151 @@ Löschen Sie den Ordner `C:\TrailCam Cut` (oder `C:\Trailcut` oder `C:\Triagem e
 ### Datenschutz
 
 Ihre Videos bleiben auf Ihrem Computer. Das Programm sendet sie nirgendwohin, auch nicht für die Tiererkennung. Das Internet wird nur zum Installieren, Aktualisieren und zur Suche nach einer neuen Version genutzt (beim Öffnen und alle 6 Stunden, solange das Programm offen ist).
+
+---
+
+## Español
+
+**TrailCam Cut** es un programa para Windows que organiza y corta los videos de una cámara trampa (fototrampeo).
+
+> **⚠ Versión beta.** El programa está en pleno desarrollo y cambia con frecuencia. ¿Encontraste un error (bug) o tienes una sugerencia? Por favor, [avisa aquí](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new) para que se corrija.
+
+**Demostración en línea (sin instalar nada):** https://brazilianwildcats.github.io/triagem-e-cortes-demo/
+
+### Qué hace
+
+1. **Abre la carpeta** con los videos. Los registros aparecen en orden de grabación.
+2. **Elige** qué conservar y qué descartar, y marca el tramo en que aparece el animal.
+3. **Exporta**: un corte por video, todos los cortes juntos en un solo video, o las dos cosas. Si quieres, el programa también refuerza el audio. Al final, muestra el tamaño de la carpeta original, de los cortes y de los descartados, y cuánto espacio ahorras.
+
+- Los **originales nunca se modifican, mueven ni borran**: todo va a la carpeta nueva *Registros*, dentro de la carpeta de los videos. Junto a los videos queda solo un pequeño recordatorio, el archivo *TrailCam Cut - carpeta lista.json*, para que sepas que ya hiciste esa carpeta.
+- La imagen **no pierde calidad**: se copia, no se recodifica. Se mantienen la fecha y las etiquetas internas del original.
+- **Los videos ya editados quedan fuera**: los montajes terminados que estén en la misma carpeta se reconocen y se saltan. El programa muestra cuáles son, y los traes de vuelta con un clic.
+- Tus decisiones quedan guardadas: puedes cerrar y continuar después.
+- En portugués, inglés, alemán, español y francés, con tema claro u oscuro.
+
+### Detección automática de animales (opcional)
+
+Una inteligencia artificial mira los videos y **sugiere el tramo** en que aparece un **animal, una persona o un vehículo**, y dice cuál de los tres es. Tú confirmas con la tecla **C** o ajustas los extremos.
+
+- **Los videos vacíos ya vienen separados.** Cuando no encuentra nada, el video aparece como **descartado por la IA**. Revisas 6 fotos de cada uno, primero los dudosos, y confirmas varios a la vez. ¿Viste un animal? Haz clic en **Hay un animal**.
+- **Quien decide eres tú.** No corta, no borra y no cambia lo que ya marcaste. Un video vacío que no revisaste queda fuera de los cortes y se copia a una carpeta aparte, nunca a la de los que se pueden borrar.
+- **Se equivoca.** Puede no ver un animal (pequeño, lejano, camuflado o de noche), confundir una rama con uno o cambiar los nombres (decir animal donde hay una persona). Por eso, revisa los videos en los que no encontró nada.
+- **No dice la especie** ni reconoce quién es la persona.
+- **Privacidad:** funciona en tu equipo, dentro del navegador, y sin internet. No se envía ningún video ni imagen.
+- **Tiempo:** con tarjeta gráfica, unos 3 segundos por cada video de 20 segundos. Sin ella, de 15 segundos a 1 minuto, según el procesador. El programa lo mide en tu equipo y te avisa antes de empezar.
+- **Necesita** Chrome o Edge actualizado. Si dices que no en la instalación, el programa funciona con normalidad y puedes instalarla después, desde el propio programa.
+- **Licencias:** [MegaDetector v6](https://github.com/microsoft/MegaDetector) (modelo MDV6-apa-rtdetr-c, Microsoft AI for Good Lab, Apache-2.0) y [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) (Microsoft, MIT). Los textos completos vienen con el programa. TrailCam Cut no tiene relación con Microsoft.
+
+### Qué se instalará en tu equipo
+
+Solo lo que falte, todo de las páginas oficiales y sin permisos de administrador:
+
+| Programa | Para qué sirve | Tamaño |
+|---|---|---|
+| **Python 3.13** | el lenguaje en que está escrito el programa | 29,9 MB (instalador de Python 3.13.17) |
+| **ffmpeg** (con ffprobe) | corta, une y mide el audio de los videos | 264,3 MB (ffmpeg 9.1, versión completa) |
+| **TrailCam Cut** | el programa, en `C:\TrailCam Cut` | 247,0 KB (252.968 bytes) |
+| **Detección de animales** (opcional) | sugiere el tramo con un animal, una persona o un vehículo | 77,2 MB (81.001.329 bytes) |
+
+También se crean accesos directos (**TrailCam Cut** en el escritorio y en el menú Inicio, **Actualizar TrailCam Cut** en el menú Inicio) y una anotación en el registro de Windows con la carpeta instalada. Espacio libre recomendado en el disco: 1 GB. Tamaños comprobados el 21/12/2026; Python y ffmpeg cambian cuando salen versiones nuevas.
+
+### Cómo instalar
+
+Abre **PowerShell** (menú Inicio, escribe *PowerShell*) y pega esta línea:
+
+```powershell
+irm https://raw.githubusercontent.com/brazilianwildcats/triagem-e-cortes/main/instalar.ps1 | iex
+```
+
+El instalador pregunta el idioma, explica cada paso y solo continúa cuando confirmas. Al terminar, usa el acceso directo **TrailCam Cut** del escritorio. El programa se abre en el navegador, junto con una ventana de terminal: si cierras esa ventana, se cierra el programa.
+
+### Cómo actualizar
+
+El programa avisa cuando sale una versión nueva, con el botón **Actualizar**. También puedes usar **Actualizar TrailCam Cut** en el menú Inicio o pegar la misma línea de nuevo. El instalador muestra qué cambió y reemplaza solo los archivos del programa. La detección de animales solo se descarga de nuevo si cambia.
+
+### Cómo desinstalar
+
+Borra la carpeta `C:\TrailCam Cut` (o `C:\Trailcut` o `C:\Triagem e Cortes`, si instalaste antes de que cambiara el nombre) y los accesos directos. Python y ffmpeg se quitan en *Configuración > Aplicaciones*. Para quitar solo la detección de animales, borra la carpeta `ia` que está dentro de la carpeta del programa.
+
+### Sugerencias y problemas
+
+[Escribe aquí](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), en cualquier idioma. Si es un error, cuenta qué estabas haciendo, el mensaje que apareció y la versión del programa (debajo del nombre TrailCam Cut). Hace falta una cuenta gratuita de GitHub. El mensaje es público: no incluyas datos personales ni la ubicación de tus cámaras.
+
+### Privacidad
+
+Tus videos se quedan en tu equipo. El programa no los envía a ningún lugar, tampoco para la detección de animales. Internet solo se usa para instalar, actualizar y ver si hay una versión nueva (al abrir y cada 6 horas con el programa abierto).
+
+---
+
+## Français
+
+**TrailCam Cut** est un programme pour Windows qui trie et coupe les vidéos d'un piège photo (caméra de chasse).
+
+> **⚠ Version bêta.** Le programme est en plein développement et change souvent. Vous avez trouvé une erreur (bug) ou vous avez une suggestion ? Merci de [la signaler ici](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new) pour qu'elle soit corrigée.
+
+**Démonstration en ligne (rien à installer) :** https://brazilianwildcats.github.io/triagem-e-cortes-demo/
+
+### Ce qu'il fait
+
+1. **Ouvrez le dossier** des vidéos. Les enregistrements apparaissent dans l'ordre de prise de vue.
+2. **Choisissez** ce que vous gardez et ce que vous écartez, et marquez le passage où l'animal apparaît.
+3. **Exportez** : une coupe par vidéo, toutes les coupes réunies en une seule vidéo, ou les deux. Si vous voulez, le programme amplifie aussi le son. À la fin, il montre la taille du dossier d'origine, des coupes et des vidéos écartées, et l'espace que vous gagnez.
+
+- Les **originaux ne sont jamais modifiés, déplacés ni supprimés** : tout va dans un nouveau dossier *Enregistrements*, à l'intérieur du dossier des vidéos. À côté des vidéos, il ne reste qu'un petit rappel, le fichier *TrailCam Cut - dossier fini.json*, pour que vous sachiez que ce dossier est déjà fait.
+- L'image **ne perd pas en qualité** : elle est copiée, pas réencodée. La date et les étiquettes internes de l'original sont conservées.
+- **Les vidéos déjà montées sont laissées de côté** : les montages terminés rangés dans le même dossier sont reconnus et ignorés. Le programme indique lesquels, et vous les remettez en un clic.
+- Vos choix sont enregistrés : vous pouvez fermer et continuer plus tard.
+- En portugais, anglais, allemand, espagnol et français, avec un thème clair ou sombre.
+
+### Détection automatique des animaux (facultatif)
+
+Une intelligence artificielle regarde les vidéos et **suggère le passage** où apparaît un **animal, une personne ou un véhicule**, en précisant lequel des trois. Vous confirmez avec la touche **C** ou vous ajustez les bords.
+
+- **Les vidéos vides sont déjà mises de côté.** Quand elle ne trouve rien, la vidéo apparaît comme **écartée par l'IA**. Vous vérifiez 6 photos de chacune, les cas douteux d'abord, et vous en confirmez plusieurs à la fois. Vous avez vu une bête ? Cliquez sur **Il y a un animal**.
+- **C'est vous qui décidez.** Elle ne coupe pas, ne supprime pas et ne change pas ce que vous avez déjà marqué. Une vidéo vide que vous n'avez pas vérifiée reste hors des coupes et est copiée dans un dossier à part, jamais dans celui des vidéos à supprimer.
+- **Elle se trompe.** Elle peut manquer un animal (petit, loin, camouflé ou de nuit), prendre une branche pour une bête ou confondre les noms (dire animal là où il y a une personne). Vérifiez donc les vidéos où elle n'a rien trouvé.
+- **Elle ne donne pas l'espèce** et ne reconnaît pas qui est la personne.
+- **Confidentialité :** elle fonctionne sur votre ordinateur, dans le navigateur, et sans internet. Aucune vidéo ni image n'est envoyée.
+- **Durée :** avec une carte graphique, environ 3 secondes par vidéo de 20 secondes. Sans carte graphique, de 15 secondes à 1 minute, selon le processeur. Le programme le mesure sur votre ordinateur et vous le dit avant de commencer.
+- **Il faut** Chrome ou Edge à jour. Si vous répondez non pendant l'installation, le programme marche normalement et vous pouvez l'installer plus tard, depuis le programme lui-même.
+- **Licences :** [MegaDetector v6](https://github.com/microsoft/MegaDetector) (modèle MDV6-apa-rtdetr-c, Microsoft AI for Good Lab, Apache-2.0) et [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) (Microsoft, MIT). Les textes complets sont fournis avec le programme. TrailCam Cut n'a aucun lien avec Microsoft.
+
+### Ce qui sera installé sur votre ordinateur
+
+Seulement ce qui manque, tout depuis les sites officiels et sans droits d'administrateur :
+
+| Programme | À quoi il sert | Taille |
+|---|---|---|
+| **Python 3.13** | le langage dans lequel le programme est écrit | 29,9 Mo (installateur de Python 3.13.17) |
+| **ffmpeg** (avec ffprobe) | coupe, réunit et mesure le son des vidéos | 264,3 Mo (ffmpeg 9.1, version complète) |
+| **TrailCam Cut** | le programme, dans `C:\TrailCam Cut` | 247,0 Ko (252 968 octets) |
+| **Détection des animaux** (facultatif) | suggère le passage avec un animal, une personne ou un véhicule | 77,2 Mo (81 001 329 octets) |
+
+Des raccourcis sont aussi créés (**TrailCam Cut** sur le bureau et dans le menu Démarrer, **Mettre à jour TrailCam Cut** dans le menu Démarrer), ainsi qu'une entrée dans le registre de Windows avec le dossier installé. Espace libre conseillé sur le disque : 1 Go. Tailles vérifiées le 21/12/2026 ; Python et ffmpeg changent quand de nouvelles versions sortent.
+
+### Comment installer
+
+Ouvrez **PowerShell** (menu Démarrer, tapez *PowerShell*) et collez cette ligne :
+
+```powershell
+irm https://raw.githubusercontent.com/brazilianwildcats/triagem-e-cortes/main/instalar.ps1 | iex
+```
+
+Le programme d'installation demande la langue, explique chaque étape et ne continue que si vous confirmez. À la fin, utilisez le raccourci **TrailCam Cut** sur le bureau. Le programme s'ouvre dans le navigateur, avec une fenêtre de terminal : fermer cette fenêtre ferme le programme.
+
+### Comment mettre à jour
+
+Le programme vous prévient quand une nouvelle version sort, avec le bouton **Mettre à jour**. Vous pouvez aussi utiliser **Mettre à jour TrailCam Cut** dans le menu Démarrer ou coller de nouveau la même ligne. Le programme d'installation montre ce qui a changé et ne remplace que les fichiers du programme. La détection des animaux n'est téléchargée de nouveau que si elle change.
+
+### Comment désinstaller
+
+Supprimez le dossier `C:\TrailCam Cut` (ou `C:\Trailcut` ou `C:\Triagem e Cortes`, si vous l'avez installé avant le changement de nom) et les raccourcis. Python et ffmpeg se retirent dans *Paramètres > Applications*. Pour retirer seulement la détection des animaux, supprimez le dossier `ia` qui se trouve dans le dossier du programme.
+
+### Suggestions et problèmes
+
+[Écrivez ici](https://github.com/brazilianwildcats/triagem-e-cortes/issues/new), dans n'importe quelle langue. Pour une erreur, dites ce que vous étiez en train de faire, le message affiché et la version du programme (sous le nom TrailCam Cut). Il faut un compte GitHub gratuit. Le message est public : n'indiquez ni données personnelles ni l'emplacement de vos caméras.
+
+### Confidentialité
+
+Vos vidéos restent sur votre ordinateur. Le programme ne les envoie nulle part, même pas pour la détection des animaux. Internet sert seulement à installer, à mettre à jour et à voir si une nouvelle version est sortie (à l'ouverture, puis toutes les 6 heures tant que le programme est ouvert).
