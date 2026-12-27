@@ -25,10 +25,10 @@
 
 1. **Abra a pasta** com os vídeos. Os registros aparecem em ordem de gravação.
 2. **Escolha** o que aproveitar e o que descartar, e marque o trecho em que o animal aparece.
-3. **Exporte**: um corte por vídeo, todos os cortes juntos em um só vídeo, ou os dois. Se quiser, o programa também reforça o áudio. No fim, ele mostra o tamanho da pasta original, dos cortes e dos descartados, e quanto espaço você economiza.
+3. **Exporte**: um corte por vídeo, todos os cortes juntos em um só vídeo, ou os dois. Se quiser, o vídeo único escurece na passagem de um corte para o outro, e o programa também reforça o áudio. No fim, ele mostra o tamanho da pasta original, dos cortes e dos descartados, e quanto espaço você economiza.
 
 - Os **originais nunca são alterados, movidos ou apagados**: tudo vai para a pasta nova *Registros*, dentro da pasta dos vídeos. Ao lado dos vídeos fica só um pequeno lembrete, o arquivo *TrailCam Cut - pasta feita.json*, para você saber que já fez aquela pasta.
-- A imagem **não perde qualidade**: é copiada, não recodificada. A data e as etiquetas internas do original são mantidas.
+- A imagem **não perde qualidade**: é copiada, não recodificada (só no escurecer opcional do vídeo único as pontas são convertidas). A data e as etiquetas internas do original são mantidas.
 - **Vídeos já editados ficam de fora**: montagens prontas guardadas na mesma pasta são reconhecidas e puladas. O programa mostra quais são, e você traz de volta com um clique.
 - As escolhas ficam salvas: você pode fechar e continuar depois.
 - Em português, inglês, alemão, espanhol e francês, com tema claro ou escuro.
@@ -54,7 +54,7 @@ Só o que faltar, tudo das páginas oficiais e sem precisar de administrador:
 |---|---|---|
 | **Python 3.13** | a linguagem em que o programa é escrito | 29,9 MB (instalador do Python 3.13.17) |
 | **ffmpeg** (com ffprobe) | corta, junta e mede o áudio dos vídeos | 264,3 MB (ffmpeg 9.1, versão completa) |
-| **TrailCam Cut** | o programa, em `C:\TrailCam Cut` | 264,5 KB (270.851 bytes) |
+| **TrailCam Cut** | o programa, em `C:\TrailCam Cut` | 272,9 KB (279.421 bytes) |
 | **Detecção de animais** (opcional) | sugere o trecho com animal, pessoa ou veículo | 77,2 MB (81.001.329 bytes) |
 
 Também são criados atalhos (**TrailCam Cut** na área de trabalho e no menu Iniciar, **Atualizar TrailCam Cut** no menu Iniciar) e uma anotação no registro do Windows com a pasta instalada. Espaço livre recomendado em disco: 1 GB. Tamanhos conferidos em 21/12/2026; o Python e o ffmpeg mudam quando saem versões novas.
@@ -99,10 +99,10 @@ Seus vídeos ficam no seu computador. O programa não os envia para lugar nenhum
 
 1. **Open the folder** with the videos. The records appear in recording order.
 2. **Choose** what to keep and what to discard, and mark the part where the animal appears.
-3. **Export**: one cut per video, all the cuts joined into one video, or both. The program can also boost the audio. At the end, it shows the size of the original folder, the cuts and the discarded videos, and how much space you save.
+3. **Export**: one cut per video, all the cuts joined into one video, or both. If you want, the single video fades to black between one cut and the next, and the program can also boost the audio. At the end, it shows the size of the original folder, the cuts and the discarded videos, and how much space you save.
 
 - The **originals are never changed, moved or deleted**: everything goes into a new *Records* folder inside the videos folder. Next to the videos there is only a small reminder, the file *TrailCam Cut - folder done.json*, so you know you have already done that folder.
-- The picture **loses no quality**: it is copied, not re-encoded. The original's date and internal tags are kept.
+- The picture **loses no quality**: it is copied, not re-encoded (only the optional fade in the single video converts the ends of each cut). The original's date and internal tags are kept.
 - **Already edited videos are left out**: finished edits kept in the same folder are recognized and skipped. The program shows which ones, and you bring them back with one click.
 - Your choices are saved: you can close the program and continue later.
 - In Portuguese, English, German, Spanish and French, with a light or dark theme.
@@ -128,7 +128,7 @@ Only what is missing, all from the official sources and without administrator ri
 |---|---|---|
 | **Python 3.13** | the language the program is written in | 29.9 MB (Python 3.13.17 installer) |
 | **ffmpeg** (with ffprobe) | cuts, joins and measures the audio of the videos | 264.3 MB (ffmpeg 9.1, full build) |
-| **TrailCam Cut** | the program, in `C:\TrailCam Cut` | 264.5 KB (270,851 bytes) |
+| **TrailCam Cut** | the program, in `C:\TrailCam Cut` | 272.9 KB (279,421 bytes) |
 | **Animal detection** (optional) | suggests the part with an animal, person or vehicle | 77.2 MB (81,001,329 bytes) |
 
 It also creates shortcuts (**TrailCam Cut** on the desktop and in the Start menu, **Update TrailCam Cut** in the Start menu) and a Windows registry entry with the installed folder. Recommended free disk space: 1 GB. Sizes checked on 2026-12-21; Python and ffmpeg change when new versions come out.
@@ -173,10 +173,10 @@ Your videos stay on your computer. The program does not send them anywhere, not 
 
 1. **Ordner öffnen** mit den Videos. Die Aufnahmen erscheinen in der Reihenfolge der Aufzeichnung.
 2. **Auswählen**, was behalten und was verworfen wird, und den Abschnitt markieren, in dem das Tier zu sehen ist.
-3. **Exportieren**: ein Schnitt pro Video, alle Schnitte in einem einzigen Video oder beides. Auf Wunsch verstärkt das Programm auch den Ton. Am Ende zeigt es die Größe des Originalordners, der Schnitte und der verworfenen Videos und wie viel Speicherplatz Sie sparen.
+3. **Exportieren**: ein Schnitt pro Video, alle Schnitte in einem einzigen Video oder beides. Auf Wunsch blendet das gemeinsame Video zwischen den Schnitten kurz ins Schwarze, und das Programm verstärkt auch den Ton. Am Ende zeigt es die Größe des Originalordners, der Schnitte und der verworfenen Videos und wie viel Speicherplatz Sie sparen.
 
 - Die **Originale werden nie verändert, verschoben oder gelöscht**: Alles landet in einem neuen Ordner *Aufnahmen* im Videoordner. Neben den Videos liegt nur eine kleine Erinnerung, die Datei *TrailCam Cut - Ordner fertig.json*, damit Sie wissen, dass der Ordner schon fertig ist.
-- Das Bild **verliert keine Qualität**: Es wird kopiert, nicht neu kodiert. Datum und interne Tags des Originals bleiben erhalten.
+- Das Bild **verliert keine Qualität**: Es wird kopiert, nicht neu kodiert (nur bei der optionalen Schwarzblende im gemeinsamen Video werden die Enden umgewandelt). Datum und interne Tags des Originals bleiben erhalten.
 - **Bereits bearbeitete Videos werden weggelassen**: Fertige Schnittvideos im selben Ordner werden erkannt und übersprungen. Das Programm zeigt, welche es sind, und Sie holen sie mit einem Klick zurück.
 - Ihre Auswahl wird gespeichert: Sie können das Programm schließen und später weitermachen.
 - Auf Portugiesisch, Englisch, Deutsch, Spanisch und Französisch, mit hellem oder dunklem Design.
@@ -202,7 +202,7 @@ Nur, was fehlt, alles von den offiziellen Seiten und ohne Administratorrechte:
 |---|---|---|
 | **Python 3.13** | die Sprache, in der das Programm geschrieben ist | 29,9 MB (Installer von Python 3.13.17) |
 | **ffmpeg** (mit ffprobe) | schneidet, verbindet und misst den Ton der Videos | 264,3 MB (ffmpeg 9.1, Vollversion) |
-| **TrailCam Cut** | das Programm, in `C:\TrailCam Cut` | 264,5 KB (270.851 Bytes) |
+| **TrailCam Cut** | das Programm, in `C:\TrailCam Cut` | 272,9 KB (279.421 Bytes) |
 | **Tiererkennung** (optional) | schlägt den Abschnitt mit Tier, Person oder Fahrzeug vor | 77,2 MB (81.001.329 Bytes) |
 
 Außerdem werden Verknüpfungen (**TrailCam Cut** auf dem Desktop und im Startmenü, **TrailCam Cut aktualisieren** im Startmenü) und ein Registry-Eintrag mit dem Installationsordner angelegt. Empfohlener freier Speicherplatz: 1 GB. Größen geprüft am 21.12.2026; Python und ffmpeg ändern sich, wenn neue Versionen erscheinen.
@@ -247,10 +247,10 @@ Ihre Videos bleiben auf Ihrem Computer. Das Programm sendet sie nirgendwohin, au
 
 1. **Abre la carpeta** con los videos. Los registros aparecen en orden de grabación.
 2. **Elige** qué conservar y qué descartar, y marca el tramo en que aparece el animal.
-3. **Exporta**: un corte por video, todos los cortes juntos en un solo video, o las dos cosas. Si quieres, el programa también refuerza el audio. Al final, muestra el tamaño de la carpeta original, de los cortes y de los descartados, y cuánto espacio ahorras.
+3. **Exporta**: un corte por video, todos los cortes juntos en un solo video, o las dos cosas. Si quieres, el video único se oscurece al pasar de un corte a otro, y el programa también refuerza el audio. Al final, muestra el tamaño de la carpeta original, de los cortes y de los descartados, y cuánto espacio ahorras.
 
 - Los **originales nunca se modifican, mueven ni borran**: todo va a la carpeta nueva *Registros*, dentro de la carpeta de los videos. Junto a los videos queda solo un pequeño recordatorio, el archivo *TrailCam Cut - carpeta lista.json*, para que sepas que ya hiciste esa carpeta.
-- La imagen **no pierde calidad**: se copia, no se recodifica. Se mantienen la fecha y las etiquetas internas del original.
+- La imagen **no pierde calidad**: se copia, no se recodifica (solo en el oscurecimiento opcional del video único se convierten los extremos). Se mantienen la fecha y las etiquetas internas del original.
 - **Los videos ya editados quedan fuera**: los montajes terminados que estén en la misma carpeta se reconocen y se saltan. El programa muestra cuáles son, y los traes de vuelta con un clic.
 - Tus decisiones quedan guardadas: puedes cerrar y continuar después.
 - En portugués, inglés, alemán, español y francés, con tema claro u oscuro.
@@ -276,7 +276,7 @@ Solo lo que falte, todo de las páginas oficiales y sin permisos de administrado
 |---|---|---|
 | **Python 3.13** | el lenguaje en que está escrito el programa | 29,9 MB (instalador de Python 3.13.17) |
 | **ffmpeg** (con ffprobe) | corta, une y mide el audio de los videos | 264,3 MB (ffmpeg 9.1, versión completa) |
-| **TrailCam Cut** | el programa, en `C:\TrailCam Cut` | 264,5 KB (270.851 bytes) |
+| **TrailCam Cut** | el programa, en `C:\TrailCam Cut` | 272,9 KB (279.421 bytes) |
 | **Detección de animales** (opcional) | sugiere el tramo con un animal, una persona o un vehículo | 77,2 MB (81.001.329 bytes) |
 
 También se crean accesos directos (**TrailCam Cut** en el escritorio y en el menú Inicio, **Actualizar TrailCam Cut** en el menú Inicio) y una anotación en el registro de Windows con la carpeta instalada. Espacio libre recomendado en el disco: 1 GB. Tamaños comprobados el 21/12/2026; Python y ffmpeg cambian cuando salen versiones nuevas.
@@ -321,10 +321,10 @@ Tus videos se quedan en tu equipo. El programa no los envía a ningún lugar, ta
 
 1. **Ouvrez le dossier** des vidéos. Les enregistrements apparaissent dans l'ordre de prise de vue.
 2. **Choisissez** ce que vous gardez et ce que vous écartez, et marquez le passage où l'animal apparaît.
-3. **Exportez** : une coupe par vidéo, toutes les coupes réunies en une seule vidéo, ou les deux. Si vous voulez, le programme amplifie aussi le son. À la fin, il montre la taille du dossier d'origine, des coupes et des vidéos écartées, et l'espace que vous gagnez.
+3. **Exportez** : une coupe par vidéo, toutes les coupes réunies en une seule vidéo, ou les deux. Si vous voulez, la vidéo unique passe par un fondu au noir entre deux coupes, et le programme amplifie aussi le son. À la fin, il montre la taille du dossier d'origine, des coupes et des vidéos écartées, et l'espace que vous gagnez.
 
 - Les **originaux ne sont jamais modifiés, déplacés ni supprimés** : tout va dans un nouveau dossier *Enregistrements*, à l'intérieur du dossier des vidéos. À côté des vidéos, il ne reste qu'un petit rappel, le fichier *TrailCam Cut - dossier fini.json*, pour que vous sachiez que ce dossier est déjà fait.
-- L'image **ne perd pas en qualité** : elle est copiée, pas réencodée. La date et les étiquettes internes de l'original sont conservées.
+- L'image **ne perd pas en qualité** : elle est copiée, pas réencodée (seul le fondu au noir facultatif de la vidéo unique convertit les extrémités). La date et les étiquettes internes de l'original sont conservées.
 - **Les vidéos déjà montées sont laissées de côté** : les montages terminés rangés dans le même dossier sont reconnus et ignorés. Le programme indique lesquels, et vous les remettez en un clic.
 - Vos choix sont enregistrés : vous pouvez fermer et continuer plus tard.
 - En portugais, anglais, allemand, espagnol et français, avec un thème clair ou sombre.
@@ -350,7 +350,7 @@ Seulement ce qui manque, tout depuis les sites officiels et sans droits d'admini
 |---|---|---|
 | **Python 3.13** | le langage dans lequel le programme est écrit | 29,9 Mo (installateur de Python 3.13.17) |
 | **ffmpeg** (avec ffprobe) | coupe, réunit et mesure le son des vidéos | 264,3 Mo (ffmpeg 9.1, version complète) |
-| **TrailCam Cut** | le programme, dans `C:\TrailCam Cut` | 264,5 Ko (270 851 octets) |
+| **TrailCam Cut** | le programme, dans `C:\TrailCam Cut` | 272,9 Ko (279 421 octets) |
 | **Détection des animaux** (facultatif) | suggère le passage avec un animal, une personne ou un véhicule | 77,2 Mo (81 001 329 octets) |
 
 Des raccourcis sont aussi créés (**TrailCam Cut** sur le bureau et dans le menu Démarrer, **Mettre à jour TrailCam Cut** dans le menu Démarrer), ainsi qu'une entrée dans le registre de Windows avec le dossier installé. Espace libre conseillé sur le disque : 1 Go. Tailles vérifiées le 21/12/2026 ; Python et ffmpeg changent quand de nouvelles versions sortent.
