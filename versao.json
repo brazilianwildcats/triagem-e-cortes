@@ -1,12 +1,12 @@
 {
- "versao": "0.2.30",
+ "versao": "0.2.31",
  "data": "2026-12-27",
  "novidades": {
-  "pt": "A foto de cada vídeo na lista agora mostra o momento em que a detecção automática viu melhor o animal. Antes ela saía sempre no mesmo ponto do vídeo, e muitas vezes o animal já tinha ido embora. Vale também para as pastas que você já analisou, sem analisar de novo. Sem a detecção, a foto continua como antes.",
-  "en": "The picture of each video in the list now shows the moment when automatic detection saw the animal best. Before, it was always taken at the same point of the video, and the animal had often already left. This also works for folders you have already analyzed, with no need to analyze them again. Without detection, the picture stays as before.",
-  "de": "Das Bild jedes Videos in der Liste zeigt jetzt den Moment, in dem die automatische Erkennung das Tier am besten gesehen hat. Bisher wurde es immer an derselben Stelle des Videos aufgenommen, und oft war das Tier dann schon weg. Das gilt auch für Ordner, die Sie bereits analysiert haben, ohne neue Analyse. Ohne die Erkennung bleibt das Bild wie bisher.",
-  "es": "La foto de cada video en la lista ahora muestra el momento en que la detección automática vio mejor al animal. Antes se tomaba siempre en el mismo punto del video, y muchas veces el animal ya se había ido. También funciona en las carpetas que ya analizaste, sin analizarlas de nuevo. Sin la detección, la foto sigue como antes.",
-  "fr": "L'image de chaque vidéo dans la liste montre maintenant le moment où la détection automatique a le mieux vu l'animal. Avant, elle était toujours prise au même endroit de la vidéo, et l'animal était souvent déjà parti. Cela marche aussi pour les dossiers que vous avez déjà analysés, sans nouvelle analyse. Sans la détection, l'image reste comme avant."
+  "pt": "Correções e melhorias em todo o programa. As suas marcas agora têm uma cópia de reserva e voltam se o arquivo delas estragar. Vídeo que ficou incompleto na gravação aparece com um aviso e também pode ser cortado. A detecção automática perde menos animais; nas pastas que você já analisou, ela analisa de novo só os vídeos sem decisão. As telas Registros e Exportar mostram mais coisa sem rolar, e a primeira tela lista as últimas pastas abertas. A atualização do programa também ficou mais segura.",
+  "en": "Fixes and improvements across the program. Your marks now have a backup copy and come back if their file gets damaged. A video that was left incomplete by the camera shows a warning and can still be cut. Automatic detection misses fewer animals; in folders you have already analyzed, it only analyzes again the videos with no decision. The Records and Export screens show more without scrolling, and the first screen lists the last folders you opened. Updating the program is also safer.",
+  "de": "Korrekturen und Verbesserungen im ganzen Programm. Ihre Markierungen haben jetzt eine Sicherungskopie und kommen zurück, wenn ihre Datei beschädigt wird. Ein Video, das bei der Aufnahme unvollständig blieb, zeigt einen Hinweis und kann trotzdem geschnitten werden. Die automatische Erkennung übersieht weniger Tiere; in bereits analysierten Ordnern analysiert sie nur die Videos ohne Entscheidung noch einmal. Die Seiten Aufnahmen und Exportieren zeigen mehr ohne Scrollen, und die erste Seite listet die zuletzt geöffneten Ordner auf. Auch das Aktualisieren des Programms ist sicherer.",
+  "es": "Correcciones y mejoras en todo el programa. Tus marcas ahora tienen una copia de reserva y vuelven si su archivo se daña. Un video que quedó incompleto en la grabación aparece con un aviso y también se puede cortar. La detección automática pierde menos animales; en las carpetas que ya analizaste, vuelve a analizar solo los videos sin decidir. Las pantallas Registros y Exportar muestran más sin desplazarse, y la primera pantalla muestra las últimas carpetas abiertas. La actualización del programa también es más segura.",
+  "fr": "Corrections et améliorations dans tout le programme. Vos marques ont maintenant une copie de secours et reviennent si leur fichier est endommagé. Une vidéo restée incomplète à l'enregistrement affiche un avertissement et peut quand même être coupée. La détection automatique manque moins d'animaux ; dans les dossiers déjà analysés, elle n'analyse de nouveau que les vidéos sans décision. Les écrans Enregistrements et Exporter montrent plus de choses sans défiler, et le premier écran liste les derniers dossiers ouverts. La mise à jour du programme est aussi plus sûre."
  },
  "ia": {
   "versao": "1",
@@ -14,6 +14,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "5d056fe994b7fdcb38e1bd1b3fa65301eef4357731122c080137de2261e4a3a0",
- "zip_sha256": "46f44181713bf78c9ce5e381688bf5c1a4cec632910454794c4d02cb83059b90"
+ "instalador_sha256": "3198e13fd566155963e7832e6ef267b7ae053acf71371afeb496cfa2b1ae5605",
+ "zip_sha256": "491476c4a0125fbeed63a0c13d6d1fbf9a9c2c370889a887f2500d06c22ba675"
 }

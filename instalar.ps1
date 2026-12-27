@@ -16,7 +16,6 @@ try { [Console]::OutputEncoding = [Text.Encoding]::UTF8 } catch {}
 
 $REPO = 'brazilianwildcats/triagem-e-cortes'
 $URL_VERSAO = "https://raw.githubusercontent.com/$REPO/main/versao.json"
-$URL_ZIP = "https://github.com/$REPO/releases/latest/download/triagem-e-cortes.zip"
 $COMANDO = "irm https://raw.githubusercontent.com/$REPO/main/instalar.ps1 | iex"
 
 # para testar sem a internet / noutra pasta (uso do autor):
@@ -208,7 +207,8 @@ try {
         Aviso 'Há uma exportação em andamento. O programa não foi alterado. Quando ela terminar, rode o atualizador de novo.' 'An export is in progress. The program was not changed. When it finishes, run the updater again.' 'Ein Export läuft gerade. Das Programm wurde nicht geändert. Starten Sie das Update erneut, wenn er fertig ist.' 'Hay una exportación en curso. El programa no se cambió. Cuando termine, vuelve a ejecutar el actualizador.' 'Un export est en cours. Le programme n''a pas été modifié. Quand il sera terminé, relancez la mise à jour.'
         return
     }
-    $atual = if ($PASTA) { (Get-Content (Join-Path $PASTA 'versao.json') -Raw -Encoding UTF8 | ConvertFrom-Json).versao } else { $null }
+    $atual = $null   # '?' = instalado, mas o versao.json não abre (disco com defeito, atualização interrompida): instala por cima e conserta
+    if ($PASTA) { try { $atual = "$((Get-Content (Join-Path $PASTA 'versao.json') -Raw -Encoding UTF8 | ConvertFrom-Json).versao)" } catch {}; if (-not $atual) { $atual = '?' } }
     if ($env:TEC_ZIP) {
         $nova = $null
         Add-Type -AssemblyName System.IO.Compression.FileSystem
@@ -217,6 +217,8 @@ try {
     } else {
         try { $nova = Invoke-RestMethod $URL_VERSAO -UseBasicParsing }
         catch { Para 'Não consegui falar com o GitHub. Confira a internet e tente de novo.' "I couldn't reach GitHub. Check the internet connection and try again." 'GitHub ist nicht erreichbar. Prüfen Sie die Internetverbindung und versuchen Sie es erneut.' 'No se pudo conectar con GitHub. Revisa la conexión a internet e inténtalo de nuevo.' 'Impossible de joindre GitHub. Vérifiez la connexion internet et réessayez.' }
+        if ("$($nova.versao)" -notmatch '^\d+(\.\d+){1,3}$') { Para 'O GitHub respondeu algo inesperado. Tente de novo mais tarde.' 'GitHub gave an unexpected answer. Try again later.' 'GitHub hat unerwartet geantwortet. Versuchen Sie es später erneut.' 'GitHub dio una respuesta inesperada. Inténtalo de nuevo más tarde.' 'GitHub a donné une réponse inattendue. Réessayez plus tard.' }
+        $URL_ZIP = "https://github.com/$REPO/releases/download/v$($nova.versao)/triagem-e-cortes.zip"   # o zip desta versão: nunca o de outra
         $ia = InfoIA $nova
     }
     Write-Host ''
@@ -250,7 +252,7 @@ try {
     Diz 'O que será instalado (só o que faltar; tudo gratuito, das páginas oficiais):' 'What will be installed (only what is missing; all free, from the official sources):' 'Was installiert wird (nur was fehlt; alles kostenlos, von den offiziellen Seiten):' 'Qué se instalará (solo lo que falte; todo gratuito, de las páginas oficiales):' 'Ce qui sera installé (seulement ce qui manque ; tout est gratuit, depuis les sites officiels) :'
     Diz "  • Python 3.13 ............ a linguagem em que o programa é escrito (29,9 MB) $(Estado $temPy)" "  • Python 3.13 ............ the language the program is written in (29.9 MB) $(Estado $temPy)" "  • Python 3.13 ............ die Sprache, in der das Programm geschrieben ist (29,9 MB) $(Estado $temPy)" "  • Python 3.13 ............ el lenguaje en que está escrito el programa (29,9 MB) $(Estado $temPy)" "  • Python 3.13 ............ le langage dans lequel le programme est écrit (29,9 Mo) $(Estado $temPy)"
     Diz "  • ffmpeg (com ffprobe) ... corta e junta os vídeos e mede o áudio (264,3 MB) $(Estado $temFf)" "  • ffmpeg (with ffprobe) .. cuts and joins the videos and measures the audio (264.3 MB) $(Estado $temFf)" "  • ffmpeg (mit ffprobe) ... schneidet und verbindet die Videos und misst den Ton (264,3 MB) $(Estado $temFf)" "  • ffmpeg (con ffprobe) ... corta y une los videos y mide el audio (264,3 MB) $(Estado $temFf)" "  • ffmpeg (avec ffprobe) .. coupe et réunit les vidéos et mesure le son (264,3 Mo) $(Estado $temFf)"
-    Diz '  • O programa ............. TrailCam Cut (249,2 KB (255.168 bytes))' '  • The program ............ TrailCam Cut (249.2 KB (255,168 bytes))' '  • Das Programm ........... TrailCam Cut (249,2 KB (255.168 Bytes))' '  • El programa ............ TrailCam Cut (249,2 KB (255.168 bytes))' '  • Le programme ........... TrailCam Cut (249,2 Ko (255 168 octets))'
+    Diz '  • O programa ............. TrailCam Cut (259,4 KB (265.610 bytes))' '  • The program ............ TrailCam Cut (259.4 KB (265,610 bytes))' '  • Das Programm ........... TrailCam Cut (259,4 KB (265.610 Bytes))' '  • El programa ............ TrailCam Cut (259,4 KB (265.610 bytes))' '  • Le programme ........... TrailCam Cut (259,4 Ko (265 610 octets))'
     if ($ia) {
         $temIA = (VersaoIA $PASTA) -eq "$($ia.versao)"; $q = if ($temIA) { Estado $true } else { T '[opcional: pergunto a seguir]' '[optional: I will ask next]' '[optional: Frage folgt]' '[opcional: te pregunto enseguida]' '[facultatif : question juste après]' }
         if ($SEM_PERGUNTAS -and -not $temIA) { $q = if ($env:TEC_IA -eq '1' -or (VersaoIA $PASTA)) { Estado $false } else { T '[opcional: dá para instalar pelo programa]' '[optional: can be installed from the program]' '[optional: im Programm installierbar]' '[opcional: se puede instalar desde el programa]' '[facultatif : installable depuis le programme]' } }
@@ -286,7 +288,7 @@ try {
         else {
             Diz 'Baixando e instalando o ffmpeg (gyan.dev)…' 'Downloading and installing ffmpeg (gyan.dev)…' 'ffmpeg wird heruntergeladen und installiert (gyan.dev)…' 'Descargando e instalando ffmpeg (gyan.dev)…' 'Téléchargement et installation de ffmpeg (gyan.dev)…'
             InstalaComWinget 'Gyan.FFmpeg' 'ffmpeg' '' { (Tem 'ffmpeg') -and (Tem 'ffprobe') }
-            if (-not (Tem 'ffmpeg')) { Para 'O ffmpeg não ficou disponível. Feche esta janela, abra outra e cole o comando de novo.' 'ffmpeg is not available yet. Close this window, open a new one and paste the command again.' 'ffmpeg ist noch nicht verfügbar. Schließen Sie dieses Fenster, öffnen Sie ein neues und fügen Sie den Befehl erneut ein.' 'ffmpeg todavía no está disponible. Cierra esta ventana, abre otra y pega el comando de nuevo.' 'ffmpeg n''est pas encore disponible. Fermez cette fenêtre, ouvrez-en une autre et collez de nouveau la commande.' }
+            if (-not ((Tem 'ffmpeg') -and (Tem 'ffprobe'))) { Para 'O ffmpeg não ficou disponível. Feche esta janela, abra outra e cole o comando de novo.' 'ffmpeg is not available yet. Close this window, open a new one and paste the command again.' 'ffmpeg ist noch nicht verfügbar. Schließen Sie dieses Fenster, öffnen Sie ein neues und fügen Sie den Befehl erneut ein.' 'ffmpeg todavía no está disponible. Cierra esta ventana, abre otra y pega el comando de nuevo.' 'ffmpeg n''est pas encore disponible. Fermez cette fenêtre, ouvrez-en une autre et collez de nouveau la commande.' }
             Ok 'instalado' 'installed' 'installiert' 'instalado' 'installé'
         }
     }
@@ -336,15 +338,27 @@ try {
     New-Item -ItemType Directory -Force $PASTA | Out-Null
     $manVelhoP = Join-Path $PASTA 'manifesto.json'
     $arqVelhos = @()
-    if (Test-Path $manVelhoP) { $arqVelhos = @((Get-Content $manVelhoP -Raw -Encoding UTF8 | ConvertFrom-Json).arquivos.PSObject.Properties.Name) }
+    if (Test-Path $manVelhoP) { try { $arqVelhos = @((Get-Content $manVelhoP -Raw -Encoding UTF8 | ConvertFrom-Json).arquivos.PSObject.Properties.Name) } catch {} }
     # (o Python já leu os arquivos ao ligar: trocar enquanto o programa está aberto é seguro; a versão nova vale na próxima abertura)
     Diz 'Copiando os arquivos do programa…' 'Copying the program files…' 'Programmdateien werden kopiert…' 'Copiando los archivos del programa…' 'Copie des fichiers du programme…'
-    foreach ($f in $arqNovos) {
-        $dst = Join-Path $PASTA $f
-        New-Item -ItemType Directory -Force (Split-Path $dst) | Out-Null
-        Copy-Item -LiteralPath (Join-Path $novoDir $f) -Destination $dst -Force
+    # Guarda antes uma cópia dos arquivos em uso: se um deles não puder ser trocado (preso por outro programa, disco cheio), tudo volta ao que era. O versao.json
+    # é o último: se faltar energia no meio, o programa continua se dizendo na versão antiga, e atualizar de novo conserta. Só cópias simples, de propósito:
+    # renomear os arquivos um a um fez um antivírus (Kaspersky) barrar o instalador.
+    $ordem = @($arqNovos | Where-Object { $_ -notin 'manifesto.json', 'versao.json' }) + 'manifesto.json' + @($arqNovos | Where-Object { $_ -eq 'versao.json' })
+    $antes = Join-Path $tmp 'antes'; $trocados = New-Object 'System.Collections.Generic.List[string]'
+    function Copia([string]$de, [string]$para) { New-Item -ItemType Directory -Force (Split-Path $para) | Out-Null; Copy-Item -LiteralPath $de -Destination $para -Force -ErrorAction Stop }
+    try {
+        foreach ($f in $ordem) { $dst = Join-Path $PASTA $f; if (Test-Path -LiteralPath $dst) { Copia $dst (Join-Path $antes $f) } }
+        foreach ($f in $ordem) { $trocados.Add($f); Copia (Join-Path $novoDir $f) (Join-Path $PASTA $f) }
+    } catch {
+        $porque = $_.Exception.Message
+        foreach ($f in $trocados) {
+            $dst = Join-Path $PASTA $f; $a = Join-Path $antes $f
+            try { if (Test-Path -LiteralPath $a) { Copia $a $dst } elseif (Test-Path -LiteralPath $dst) { Remove-Item -LiteralPath $dst -Force -ErrorAction Stop } } catch {}
+        }
+        Write-Host "   $porque" -ForegroundColor DarkGray
+        Para 'Não consegui trocar os arquivos do programa. O que você já tinha continua como estava. Feche o TrailCam Cut e tente de novo.' 'I couldn''t replace the program files. What you already had is unchanged. Close TrailCam Cut and try again.' 'Die Programmdateien konnten nicht ersetzt werden. Was Sie schon hatten, ist unverändert. Schließen Sie TrailCam Cut und versuchen Sie es erneut.' 'No se pudieron reemplazar los archivos del programa. Lo que ya tenías sigue igual. Cierra TrailCam Cut e inténtalo de nuevo.' 'Impossible de remplacer les fichiers du programme. Ce que vous aviez déjà n''a pas changé. Fermez TrailCam Cut et réessayez.'
     }
-    Copy-Item -LiteralPath (Join-Path $novoDir 'manifesto.json') -Destination $manVelhoP -Force
     # arquivos que a versão nova não tem mais (só os que vieram com o programa)
     $setNovos = New-Object 'System.Collections.Generic.HashSet[string]' (, [string[]]$arqNovos)
     foreach ($f in $arqVelhos) {
