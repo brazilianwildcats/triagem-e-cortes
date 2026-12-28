@@ -1,12 +1,12 @@
 {
- "versao": "0.2.33",
+ "versao": "0.2.34",
  "data": "2026-12-27",
  "novidades": {
-  "pt": "Nova opção na tela Exportar: Sequência única com transição. Cada vídeo escurece até o preto e o seguinte clareia aos poucos, e o som acompanha. Na maioria das câmeras, só essas pontas são convertidas: o resto da imagem é copiado do original, e o arquivo fica quase do mesmo tamanho. A opção vem desmarcada; sem ela, nada muda nos cortes nem na sequência única.",
-  "en": "New option in the Export screen: Single sequence with transitions. Each video fades to black and the next one fades in, and the sound follows. With most cameras only those ends are converted: the rest of the picture is copied from the original, and the file stays almost the same size. The option is off by default; without it, nothing changes in the cuts or in the single sequence.",
-  "de": "Neue Option im Bereich Exportieren: Gesamtsequenz mit Übergängen. Jedes Video wird langsam schwarz und das nächste langsam wieder hell, und der Ton folgt dem Bild. Bei den meisten Kameras werden nur diese Enden umgewandelt: Der Rest des Bildes wird aus dem Original kopiert, und die Datei bleibt fast gleich groß. Die Option ist zunächst ausgeschaltet; ohne sie ändert sich weder an den Schnitten noch an der Gesamtsequenz etwas.",
-  "es": "Nueva opción en la pantalla Exportar: Secuencia única con transición. Cada video se oscurece hasta el negro y el siguiente se aclara poco a poco, y el sonido acompaña. En la mayoría de las cámaras solo se convierten esos extremos: el resto de la imagen se copia del original, y el archivo queda casi del mismo tamaño. La opción viene desmarcada; sin ella, nada cambia en los cortes ni en la secuencia única.",
-  "fr": "Nouvelle option dans l'écran Exporter : Séquence unique avec transitions. Chaque vidéo s'assombrit jusqu'au noir et la suivante s'éclaircit peu à peu, et le son suit. Avec la plupart des caméras, seules ces extrémités sont converties : le reste de l'image est copié de l'original, et le fichier garde presque la même taille. L'option est décochée au départ ; sans elle, rien ne change dans les coupes ni dans la séquence unique."
+  "pt": "Aviso mais certo no fim da exportação: o programa agora considera os cortes que você já fez antes nesta pasta. Só aparece \"guarde o original\" quando o vídeo não tem mesmo nenhum corte pronto. Se você mudou o trecho depois de exportar, o corte antigo não conta. O quadro de economia mostra os cortes anteriores.",
+  "en": "More accurate notice at the end of the export: the program now takes into account the cuts you already made in this folder. \"Keep its original\" only appears when the video really has no cut yet. If you changed the part after exporting, the old cut does not count. The savings panel shows the earlier cuts.",
+  "de": "Genauerer Hinweis am Ende des Exports: Das Programm berücksichtigt jetzt die Schnitte, die du in diesem Ordner schon früher erstellt hast. \"Das Original aufbewahren\" erscheint nur noch, wenn ein Video wirklich keinen Schnitt hat. Wurde der Abschnitt nach dem Export geändert, zählt der alte Schnitt nicht. Die Übersicht zur Ersparnis zeigt die früheren Schnitte.",
+  "es": "Aviso más preciso al final de la exportación: el programa ahora tiene en cuenta los cortes que ya hiciste en esta carpeta. \"Guarda su original\" solo aparece cuando el video de verdad no tiene ningún corte listo. Si cambiaste el tramo después de exportar, el corte antiguo no cuenta. El cuadro de ahorro muestra los cortes anteriores.",
+  "fr": "Avertissement plus juste à la fin de l'exportation : le programme tient maintenant compte des coupes déjà faites dans ce dossier. « Gardez son original » n'apparaît que si la vidéo n'a vraiment aucune coupe prête. Si vous avez changé le passage après l'exportation, l'ancienne coupe ne compte pas. Le tableau d'économie montre les coupes précédentes."
  },
  "ia": {
   "versao": "1",
@@ -14,6 +14,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "2db643c343479cd89254cda20fc4f6685c6dbb78e5c8dcabe8461b0890c53d2a",
- "zip_sha256": "baede39b14b6c7f7c64b6b8cf22244119e1420dab67abc24ed1fd44a6029093d"
+ "instalador_sha256": "2ff0be67cce83cd75da3f29517b44c67011f59320606fc828400fa0117cc7290",
+ "zip_sha256": "46ee24a8a116d125d7c73d562b8a1d56f19d182b2958fb11834eb402fcfb8217"
 }
