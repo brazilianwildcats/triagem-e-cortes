@@ -1,12 +1,12 @@
 {
- "versao": "0.2.34",
- "data": "2026-12-27",
+ "versao": "0.2.35",
+ "data": "2026-12-29",
  "novidades": {
-  "pt": "Aviso mais certo no fim da exportação: o programa agora considera os cortes que você já fez antes nesta pasta. Só aparece \"guarde o original\" quando o vídeo não tem mesmo nenhum corte pronto. Se você mudou o trecho depois de exportar, o corte antigo não conta. O quadro de economia mostra os cortes anteriores.",
-  "en": "More accurate notice at the end of the export: the program now takes into account the cuts you already made in this folder. \"Keep its original\" only appears when the video really has no cut yet. If you changed the part after exporting, the old cut does not count. The savings panel shows the earlier cuts.",
-  "de": "Genauerer Hinweis am Ende des Exports: Das Programm berücksichtigt jetzt die Schnitte, die du in diesem Ordner schon früher erstellt hast. \"Das Original aufbewahren\" erscheint nur noch, wenn ein Video wirklich keinen Schnitt hat. Wurde der Abschnitt nach dem Export geändert, zählt der alte Schnitt nicht. Die Übersicht zur Ersparnis zeigt die früheren Schnitte.",
-  "es": "Aviso más preciso al final de la exportación: el programa ahora tiene en cuenta los cortes que ya hiciste en esta carpeta. \"Guarda su original\" solo aparece cuando el video de verdad no tiene ningún corte listo. Si cambiaste el tramo después de exportar, el corte antiguo no cuenta. El cuadro de ahorro muestra los cortes anteriores.",
-  "fr": "Avertissement plus juste à la fin de l'exportation : le programme tient maintenant compte des coupes déjà faites dans ce dossier. « Gardez son original » n'apparaît que si la vidéo n'a vraiment aucune coupe prête. Si vous avez changé le passage après l'exportation, l'ancienne coupe ne compte pas. Le tableau d'économie montre les coupes précédentes."
+  "pt": "Opção nova na tela Exportar: Pessoas e veículos separados. Com a caixa marcada, os vídeos com pessoa ou veículo, e sem animal, vão para pastas próprias, fora dos cortes. Ela vem desmarcada: sem marcar, nada muda. Precisa da detecção automática (IA). O aviso que aparece ao desfazer várias vezes seguidas não some mais antes da hora.",
+  "en": "New option on the Export screen: People and vehicles set apart. With the box ticked, videos with a person or a vehicle, and no animal, go to folders of their own, outside the cuts. It is not ticked by default: if you leave it that way, nothing changes. It needs the automatic detection (AI). The message shown when you undo several times in a row no longer disappears too soon.",
+  "de": "Neue Option auf der Seite Exportieren: Personen und Fahrzeuge getrennt. Mit angekreuztem Kästchen kommen Videos mit Person oder Fahrzeug, aber ohne Tier, in eigene Ordner, außerhalb der Schnitte. Das Kästchen ist zunächst nicht angekreuzt: Dann ändert sich nichts. Dafür wird die automatische Erkennung (KI) benötigt. Der Hinweis beim mehrmaligen Rückgängigmachen verschwindet nicht mehr zu früh.",
+  "es": "Opción nueva en la pantalla Exportar: Personas y vehículos aparte. Con la casilla marcada, los videos con persona o vehículo, y sin animal, van a carpetas propias, fuera de los cortes. Viene sin marcar: si la dejas así, nada cambia. Necesita la detección automática (IA). El aviso que aparece al deshacer varias veces seguidas ya no desaparece antes de tiempo.",
+  "fr": "Nouvelle option dans l'écran Exporter : Personnes et véhicules à part. Avec la case cochée, les vidéos avec une personne ou un véhicule, et sans animal, vont dans des dossiers à part, hors des coupes. La case n'est pas cochée au départ : dans ce cas, rien ne change. Elle a besoin de la détection automatique (IA). Le message affiché quand vous annulez plusieurs fois de suite ne disparaît plus trop tôt."
  },
  "ia": {
   "versao": "1",
@@ -14,6 +14,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "2ff0be67cce83cd75da3f29517b44c67011f59320606fc828400fa0117cc7290",
- "zip_sha256": "46ee24a8a116d125d7c73d562b8a1d56f19d182b2958fb11834eb402fcfb8217"
+ "instalador_sha256": "f3a8e741653bc943e872b110f1072c00302d855acaf41e46a0a51cb3705dc098",
+ "zip_sha256": "152feae902700b2d1a089bb15fab5619ae90952e46bc72d857a17ae2f188d425"
 }
