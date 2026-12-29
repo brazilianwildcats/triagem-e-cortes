@@ -44,7 +44,7 @@ Uma inteligência artificial olha os vídeos e **sugere o trecho** em que aparec
 - **Ela erra.** Pode perder um animal (pequeno, longe, camuflado ou à noite), confundir um galho com um bicho ou trocar os nomes (dizer animal onde há uma pessoa). Por isso, confira os vídeos em que ela não achou nada.
 - **Não diz a espécie** e não reconhece quem é a pessoa.
 - **Privacidade:** roda no seu computador, dentro do navegador, e funciona sem internet. Nenhum vídeo ou imagem é enviado.
-- **Tempo:** com placa de vídeo, cerca de 3 segundos por vídeo de 20 segundos. Sem ela, de 15 segundos a 1 minuto, conforme o processador. O programa mede no seu computador e avisa antes de começar.
+- **Tempo:** com placa de vídeo, cerca de 2 segundos por vídeo de 20 segundos. Sem ela, de 15 segundos a 1 minuto, conforme o processador. O programa mede no seu computador e avisa antes de começar.
 - **Precisa de** Chrome ou Edge atualizado. Quem disser não na instalação usa o programa normalmente e pode instalar depois, pelo próprio programa.
 - **Licenças:** [MegaDetector v6](https://github.com/microsoft/MegaDetector) (modelo MDV6-apa-rtdetr-c, Microsoft AI for Good Lab, Apache-2.0) e [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) (Microsoft, MIT). Os textos completos vêm com o programa. O TrailCam Cut não tem ligação com a Microsoft.
 
@@ -56,7 +56,7 @@ Só o que faltar, tudo das páginas oficiais e sem precisar de administrador:
 |---|---|---|
 | **Python 3.13** | a linguagem em que o programa é escrito | 29,9 MB (instalador do Python 3.13.17) |
 | **ffmpeg** (com ffprobe) | corta, junta e mede o áudio dos vídeos | 264,3 MB (ffmpeg 9.1, versão completa) |
-| **TrailCam Cut** | o programa, em `C:\TrailCam Cut` | 287,4 KB (294.271 bytes) |
+| **TrailCam Cut** | o programa, em `C:\TrailCam Cut` | 291,2 KB (298.229 bytes) |
 | **Detecção de animais** (opcional) | sugere o trecho com animal, pessoa ou veículo | 77,2 MB (81.001.329 bytes) |
 
 Também são criados atalhos (**TrailCam Cut** na área de trabalho e no menu Iniciar, **Atualizar TrailCam Cut** no menu Iniciar) e uma anotação no registro do Windows com a pasta instalada. Espaço livre recomendado em disco: 1 GB. Tamanhos conferidos em 21/12/2026; o Python e o ffmpeg mudam quando saem versões novas.
@@ -120,7 +120,7 @@ An artificial intelligence looks at the videos and **suggests the part** where a
 - **It makes mistakes.** It can miss an animal (small, far away, camouflaged or at night), mistake a branch for one or mix up the names (say animal where there is a person). So do check the videos where it found nothing.
 - **It does not name the species** and does not recognize who the person is.
 - **Privacy:** it runs on your computer, inside the browser, and works without internet. No video or image is sent anywhere.
-- **Time:** with a graphics card, about 3 seconds per 20-second video. Without one, from 15 seconds to 1 minute, depending on the processor. The program measures it on your computer and tells you before starting.
+- **Time:** with a graphics card, about 2 seconds per 20-second video. Without one, from 15 seconds to 1 minute, depending on the processor. The program measures it on your computer and tells you before starting.
 - **It needs** an up-to-date Chrome or Edge. If you say no during installation, the program works as usual and you can install it later, from the program itself.
 - **Licenses:** [MegaDetector v6](https://github.com/microsoft/MegaDetector) (model MDV6-apa-rtdetr-c, Microsoft AI for Good Lab, Apache-2.0) and [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) (Microsoft, MIT). The full texts come with the program. TrailCam Cut is not affiliated with Microsoft.
 
@@ -132,7 +132,7 @@ Only what is missing, all from the official sources and without administrator ri
 |---|---|---|
 | **Python 3.13** | the language the program is written in | 29.9 MB (Python 3.13.17 installer) |
 | **ffmpeg** (with ffprobe) | cuts, joins and measures the audio of the videos | 264.3 MB (ffmpeg 9.1, full build) |
-| **TrailCam Cut** | the program, in `C:\TrailCam Cut` | 287.4 KB (294,271 bytes) |
+| **TrailCam Cut** | the program, in `C:\TrailCam Cut` | 291.2 KB (298,229 bytes) |
 | **Animal detection** (optional) | suggests the part with an animal, person or vehicle | 77.2 MB (81,001,329 bytes) |
 
 It also creates shortcuts (**TrailCam Cut** on the desktop and in the Start menu, **Update TrailCam Cut** in the Start menu) and a Windows registry entry with the installed folder. Recommended free disk space: 1 GB. Sizes checked on 2026-12-21; Python and ffmpeg change when new versions come out.
@@ -196,7 +196,7 @@ Eine künstliche Intelligenz sieht sich die Videos an und **schlägt den Abschni
 - **Sie macht Fehler.** Sie kann ein Tier übersehen (klein, weit weg, getarnt oder nachts), einen Ast für ein Tier halten oder die Namen verwechseln (Tier statt Person). Prüfen Sie deshalb die Videos, in denen sie nichts gefunden hat.
 - **Sie nennt nicht die Tierart** und erkennt nicht, wer die Person ist.
 - **Datenschutz:** Sie läuft auf Ihrem Computer, im Browser, und funktioniert ohne Internet. Kein Video oder Bild wird gesendet.
-- **Dauer:** mit Grafikkarte etwa 3 Sekunden pro 20-Sekunden-Video. Ohne Grafikkarte 15 Sekunden bis 1 Minute, je nach Prozessor. Das Programm misst es auf Ihrem Computer und sagt es Ihnen vor dem Start.
+- **Dauer:** mit Grafikkarte etwa 2 Sekunden pro 20-Sekunden-Video. Ohne Grafikkarte 15 Sekunden bis 1 Minute, je nach Prozessor. Das Programm misst es auf Ihrem Computer und sagt es Ihnen vor dem Start.
 - **Voraussetzung:** ein aktueller Chrome oder Edge. Wenn Sie bei der Installation ablehnen, funktioniert das Programm wie gewohnt, und Sie können die Erkennung später im Programm installieren.
 - **Lizenzen:** [MegaDetector v6](https://github.com/microsoft/MegaDetector) (Modell MDV6-apa-rtdetr-c, Microsoft AI for Good Lab, Apache-2.0) und [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) (Microsoft, MIT). Die vollständigen Texte liegen dem Programm bei. TrailCam Cut steht in keiner Verbindung zu Microsoft.
 
@@ -208,7 +208,7 @@ Nur, was fehlt, alles von den offiziellen Seiten und ohne Administratorrechte:
 |---|---|---|
 | **Python 3.13** | die Sprache, in der das Programm geschrieben ist | 29,9 MB (Installer von Python 3.13.17) |
 | **ffmpeg** (mit ffprobe) | schneidet, verbindet und misst den Ton der Videos | 264,3 MB (ffmpeg 9.1, Vollversion) |
-| **TrailCam Cut** | das Programm, in `C:\TrailCam Cut` | 287,4 KB (294.271 Bytes) |
+| **TrailCam Cut** | das Programm, in `C:\TrailCam Cut` | 291,2 KB (298.229 Bytes) |
 | **Tiererkennung** (optional) | schlägt den Abschnitt mit Tier, Person oder Fahrzeug vor | 77,2 MB (81.001.329 Bytes) |
 
 Außerdem werden Verknüpfungen (**TrailCam Cut** auf dem Desktop und im Startmenü, **TrailCam Cut aktualisieren** im Startmenü) und ein Registry-Eintrag mit dem Installationsordner angelegt. Empfohlener freier Speicherplatz: 1 GB. Größen geprüft am 21.12.2026; Python und ffmpeg ändern sich, wenn neue Versionen erscheinen.
@@ -272,7 +272,7 @@ Una inteligencia artificial mira los videos y **sugiere el tramo** en que aparec
 - **Se equivoca.** Puede no ver un animal (pequeño, lejano, camuflado o de noche), confundir una rama con uno o cambiar los nombres (decir animal donde hay una persona). Por eso, revisa los videos en los que no encontró nada.
 - **No dice la especie** ni reconoce quién es la persona.
 - **Privacidad:** funciona en tu equipo, dentro del navegador, y sin internet. No se envía ningún video ni imagen.
-- **Tiempo:** con tarjeta gráfica, unos 3 segundos por cada video de 20 segundos. Sin ella, de 15 segundos a 1 minuto, según el procesador. El programa lo mide en tu equipo y te avisa antes de empezar.
+- **Tiempo:** con tarjeta gráfica, unos 2 segundos por cada video de 20 segundos. Sin ella, de 15 segundos a 1 minuto, según el procesador. El programa lo mide en tu equipo y te avisa antes de empezar.
 - **Necesita** Chrome o Edge actualizado. Si dices que no en la instalación, el programa funciona con normalidad y puedes instalarla después, desde el propio programa.
 - **Licencias:** [MegaDetector v6](https://github.com/microsoft/MegaDetector) (modelo MDV6-apa-rtdetr-c, Microsoft AI for Good Lab, Apache-2.0) y [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) (Microsoft, MIT). Los textos completos vienen con el programa. TrailCam Cut no tiene relación con Microsoft.
 
@@ -284,7 +284,7 @@ Solo lo que falte, todo de las páginas oficiales y sin permisos de administrado
 |---|---|---|
 | **Python 3.13** | el lenguaje en que está escrito el programa | 29,9 MB (instalador de Python 3.13.17) |
 | **ffmpeg** (con ffprobe) | corta, une y mide el audio de los videos | 264,3 MB (ffmpeg 9.1, versión completa) |
-| **TrailCam Cut** | el programa, en `C:\TrailCam Cut` | 287,4 KB (294.271 bytes) |
+| **TrailCam Cut** | el programa, en `C:\TrailCam Cut` | 291,2 KB (298.229 bytes) |
 | **Detección de animales** (opcional) | sugiere el tramo con un animal, una persona o un vehículo | 77,2 MB (81.001.329 bytes) |
 
 También se crean accesos directos (**TrailCam Cut** en el escritorio y en el menú Inicio, **Actualizar TrailCam Cut** en el menú Inicio) y una anotación en el registro de Windows con la carpeta instalada. Espacio libre recomendado en el disco: 1 GB. Tamaños comprobados el 21/12/2026; Python y ffmpeg cambian cuando salen versiones nuevas.
@@ -348,7 +348,7 @@ Une intelligence artificielle regarde les vidéos et **suggère le passage** où
 - **Elle se trompe.** Elle peut manquer un animal (petit, loin, camouflé ou de nuit), prendre une branche pour une bête ou confondre les noms (dire animal là où il y a une personne). Vérifiez donc les vidéos où elle n'a rien trouvé.
 - **Elle ne donne pas l'espèce** et ne reconnaît pas qui est la personne.
 - **Confidentialité :** elle fonctionne sur votre ordinateur, dans le navigateur, et sans internet. Aucune vidéo ni image n'est envoyée.
-- **Durée :** avec une carte graphique, environ 3 secondes par vidéo de 20 secondes. Sans carte graphique, de 15 secondes à 1 minute, selon le processeur. Le programme le mesure sur votre ordinateur et vous le dit avant de commencer.
+- **Durée :** avec une carte graphique, environ 2 secondes par vidéo de 20 secondes. Sans carte graphique, de 15 secondes à 1 minute, selon le processeur. Le programme le mesure sur votre ordinateur et vous le dit avant de commencer.
 - **Il faut** Chrome ou Edge à jour. Si vous répondez non pendant l'installation, le programme marche normalement et vous pouvez l'installer plus tard, depuis le programme lui-même.
 - **Licences :** [MegaDetector v6](https://github.com/microsoft/MegaDetector) (modèle MDV6-apa-rtdetr-c, Microsoft AI for Good Lab, Apache-2.0) et [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) (Microsoft, MIT). Les textes complets sont fournis avec le programme. TrailCam Cut n'a aucun lien avec Microsoft.
 
@@ -360,7 +360,7 @@ Seulement ce qui manque, tout depuis les sites officiels et sans droits d'admini
 |---|---|---|
 | **Python 3.13** | le langage dans lequel le programme est écrit | 29,9 Mo (installateur de Python 3.13.17) |
 | **ffmpeg** (avec ffprobe) | coupe, réunit et mesure le son des vidéos | 264,3 Mo (ffmpeg 9.1, version complète) |
-| **TrailCam Cut** | le programme, dans `C:\TrailCam Cut` | 287,4 Ko (294 271 octets) |
+| **TrailCam Cut** | le programme, dans `C:\TrailCam Cut` | 291,2 Ko (298 229 octets) |
 | **Détection des animaux** (facultatif) | suggère le passage avec un animal, une personne ou un véhicule | 77,2 Mo (81 001 329 octets) |
 
 Des raccourcis sont aussi créés (**TrailCam Cut** sur le bureau et dans le menu Démarrer, **Mettre à jour TrailCam Cut** dans le menu Démarrer), ainsi qu'une entrée dans le registre de Windows avec le dossier installé. Espace libre conseillé sur le disque : 1 Go. Tailles vérifiées le 21/12/2026 ; Python et ffmpeg changent quand de nouvelles versions sortent.

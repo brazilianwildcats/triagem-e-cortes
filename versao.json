@@ -1,12 +1,12 @@
 {
- "versao": "0.2.36",
+ "versao": "0.2.37",
  "data": "2026-12-29",
  "novidades": {
-  "pt": "Resumo completo no fim da exportação: quanto espaço você economizou, quanto a IA acertou (animal, pessoa, veículo e vídeo sem animal) e quantos cortes usaram o trecho dela sem mexer. As mesmas contas vêm no começo do relatorio.txt, que agora abre com um botão. Na janela do vídeo, clique no que a IA viu para corrigir quando ela errar.",
-  "en": "Full summary at the end of the export: how much space you saved, how often the AI was right (animal, person, vehicle and videos with no animal) and how many cuts used its segment unchanged. The same numbers come first in report.txt, which now opens with one button. In the video window, click what the AI saw to correct it when it is wrong.",
-  "de": "Vollständige Übersicht am Ende des Exports: wie viel Speicherplatz du sparst, wie oft die KI richtig lag (Tier, Person, Fahrzeug und Videos ohne Tier) und wie viele Schnitte ihren Abschnitt unverändert nutzen. Dieselben Zahlen stehen am Anfang von Bericht.txt, das sich jetzt mit einem Knopf öffnen lässt. Klicke im Videofenster auf das, was die KI gesehen hat, um es zu korrigieren, wenn sie falsch lag.",
-  "es": "Resumen completo al final de la exportación: cuánto espacio ahorraste, cuánto acertó la IA (animal, persona, vehículo y videos sin animal) y cuántos cortes usaron su tramo sin cambios. Las mismas cuentas aparecen al comienzo de informe.txt, que ahora se abre con un botón. En la ventana del video, haz clic en lo que vio la IA para corregirla cuando se equivoque.",
-  "fr": "Résumé complet à la fin de l'export : l'espace gagné, les réussites de l'IA (animal, personne, véhicule et vidéos sans animal) et le nombre de coupes qui gardent son passage tel quel. Les mêmes chiffres ouvrent rapport.txt, qui s'ouvre maintenant avec un bouton. Dans la fenêtre de la vidéo, cliquez sur ce que l'IA a vu pour la corriger quand elle se trompe."
+  "pt": "A detecção automática ficou mais rápida em computadores com placa de vídeo: cerca de 40% menos tempo no nosso teste, com exatamente as mesmas sugestões. Pastas que você já analisou continuam valendo, e não é preciso baixar a detecção de novo.",
+  "en": "Automatic detection is faster on computers with a graphics card: about 40% less time in our test, with exactly the same suggestions. Folders you have already analyzed remain valid, and there is no need to download the detection again.",
+  "de": "Die automatische Erkennung ist auf Computern mit Grafikkarte schneller: etwa 40 % weniger Zeit in unserem Test, mit genau denselben Vorschlägen. Bereits analysierte Ordner bleiben gültig, und du musst die Erkennung nicht erneut herunterladen.",
+  "es": "La detección automática es más rápida en equipos con tarjeta gráfica: cerca de un 40 % menos de tiempo en nuestra prueba, con exactamente las mismas sugerencias. Las carpetas que ya analizaste siguen siendo válidas y no hace falta descargar la detección de nuevo.",
+  "fr": "La détection automatique est plus rapide sur les ordinateurs avec carte graphique : environ 40 % de temps en moins dans notre test, avec exactement les mêmes suggestions. Les dossiers déjà analysés restent valables, et il n'est pas nécessaire de télécharger la détection à nouveau."
  },
  "ia": {
   "versao": "1",
@@ -14,6 +14,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "99b272d787f38c93744e48f49157d12fee209ab74eb0f4d402ef77ad49109e45",
- "zip_sha256": "26669fb97dc975ecffadda0d5978cea4f2be208b1c61f5290adc9c0910d96704"
+ "instalador_sha256": "89bec8eb14b71ad6e73b0ecdab0ebe5c00913cecd7488a7118a158384c52043a",
+ "zip_sha256": "49701bde22c3f93689bd9ec266b09d9809ac0009b90a854d2d73de4780bd2781"
 }
