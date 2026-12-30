@@ -1,12 +1,12 @@
 {
- "versao": "0.2.38",
- "data": "2026-12-29",
+ "versao": "0.2.39",
+ "data": "2026-12-30",
  "novidades": {
-  "pt": "Dois ou mais trechos do mesmo vídeo, de novo à mão: o botão \"+ Trecho\" (tecla M) guarda o trecho marcado, inclusive o sugerido pela IA, e espera você marcar o outro. Na lista, \"+ outro trecho deste vídeo\" voltou a aparecer também nos vídeos com sugestão da IA.",
-  "en": "Two or more segments from the same video, within reach again: the \"+ Segment\" button (M key) keeps the marked segment, including the one suggested by the AI, and waits for you to mark the other one. In the list, \"+ another segment of this video\" now also appears on videos with an AI suggestion.",
-  "de": "Zwei oder mehr Abschnitte aus demselben Video, wieder direkt erreichbar: Der Knopf \"+ Abschnitt\" (Taste M) behält den markierten Abschnitt, auch den von der KI vorgeschlagenen, und wartet, bis du den nächsten markierst. In der Liste erscheint \"+ weiterer Abschnitt dieses Videos\" jetzt auch bei Videos mit KI-Vorschlag.",
-  "es": "Dos o más tramos del mismo video, de nuevo a mano: el botón \"+ Tramo\" (tecla M) guarda el tramo marcado, incluso el sugerido por la IA, y espera a que marques el otro. En la lista, \"+ otro tramo de este video\" ahora aparece también en los videos con sugerencia de la IA.",
-  "fr": "Deux passages ou plus dans la même vidéo, de nouveau à portée de main : le bouton \"+ Passage\" (touche M) garde le passage marqué, même celui suggéré par l'IA, et attend que vous marquiez l'autre. Dans la liste, \"+ un autre passage de cette vidéo\" apparaît maintenant aussi sur les vidéos avec une suggestion de l'IA."
+  "pt": "A detecção automática (IA) agora vem desligada: o programa avisa isso na tela, e você ativa quando quiser com o botão \"Ativar a IA\". Recomendamos um computador com placa de vídeo, porque sem ela a análise demora bem mais. A IA também erra menos com folhas e galhos: o que se repete no mesmo lugar em muitos vídeos deixa de virar sugestão, e esses vídeos vão para os descartados pela IA, para você conferir. Pastas antigas: os vídeos ainda sem decisão são analisados de novo quando você ativar a IA.",
+  "en": "Automatic detection (AI) now comes switched off: the program says so on screen, and you turn it on whenever you like with the \"Turn on the AI\" button. We recommend a computer with a graphics card, because without one the analysis takes much longer. The AI is also fooled less often by leaves and branches: whatever repeats in the same spot in many videos no longer becomes a suggestion, and those videos go to the ones discarded by the AI, for you to check. Older folders: videos still without a decision are analyzed again when you turn on the AI.",
+  "de": "Die automatische Erkennung (KI) ist jetzt zunächst ausgeschaltet: Das Programm zeigt das an, und du schaltest sie bei Bedarf mit dem Knopf \"KI einschalten\" ein. Wir empfehlen einen Computer mit Grafikkarte, denn ohne sie dauert die Analyse deutlich länger. Außerdem lässt sich die KI seltener von Blättern und Ästen täuschen: Was sich in vielen Videos an derselben Stelle wiederholt, wird nicht mehr vorgeschlagen. Diese Videos gelten als von der KI verworfen, und du prüfst sie. Ältere Ordner: Videos ohne Entscheidung werden neu analysiert, wenn du die KI einschaltest.",
+  "es": "La detección automática (IA) ahora viene desactivada: el programa lo avisa en la pantalla y tú la activas cuando quieras con el botón \"Activar la IA\". Recomendamos un equipo con tarjeta gráfica, porque sin ella el análisis tarda mucho más. La IA también se confunde menos con hojas y ramas: lo que se repite en el mismo lugar en muchos videos ya no se convierte en sugerencia, y esos videos van a los descartados por la IA, para que los revises. Carpetas antiguas: los videos aún sin decisión se analizan de nuevo cuando actives la IA.",
+  "fr": "La détection automatique (IA) est maintenant désactivée au départ : le programme l'indique à l'écran, et vous l'activez quand vous voulez avec le bouton \"Activer l'IA\". Nous recommandons un ordinateur avec carte graphique, car sans elle l'analyse est bien plus longue. L'IA se laisse aussi moins tromper par les feuilles et les branches : ce qui se répète au même endroit dans beaucoup de vidéos ne devient plus une suggestion, et ces vidéos vont dans celles écartées par l'IA, pour que vous les vérifiiez. Anciens dossiers : les vidéos encore sans décision sont analysées à nouveau quand vous activez l'IA."
  },
  "ia": {
   "versao": "1",
@@ -14,6 +14,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "941fe7020c1972679ad1af8ba0214354e5ad9e53601cdb35eedecd9f5f578c85",
- "zip_sha256": "893c080f231816bb84bc0a9727b3be508ecffd9f41e02d437192bceeac3f3edb"
+ "instalador_sha256": "22707708bd20e982669fad6d6e2348b23f82a18d56a1f7e12ffbabaf5af20051",
+ "zip_sha256": "8d86c216d1106c2f44a780c1f66e4ea33f8824a108f4594f796fa5dd1e9f22f2"
 }
