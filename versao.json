@@ -1,12 +1,12 @@
 {
- "versao": "0.2.43",
+ "versao": "0.2.44",
  "data": "2026-12-30",
  "novidades": {
-  "pt": "A conferência dos descartados pela IA agora anda pelo teclado: Espaço ou ↓ vai ao próximo vídeo, já com as 6 fotos à vista, ↑ volta e T marca \"Tem animal\". No topo aparece quantos você já viu. As fotos continuam grandes, e só dá para descartar o que apareceu na tela: nenhuma tecla confirma o descarte sozinha.",
-  "en": "Checking the videos discarded by the AI now works from the keyboard: Space or ↓ goes to the next video, with its 6 photos in view, ↑ goes back and T marks that there is an animal. The top shows how many you have seen. The photos stay large, and you can only discard what was shown on screen: no key confirms the discard by itself.",
-  "de": "Das Prüfen der von der KI verworfenen Videos geht jetzt mit der Tastatur: Leertaste oder ↓ springt zum nächsten Video, gleich mit allen 6 Fotos, ↑ geht zurück und T markiert, dass ein Tier da ist. Oben steht, wie viele du schon gesehen hast. Die Fotos bleiben groß, und verwerfen lässt sich nur, was auf dem Bildschirm zu sehen war: Keine Taste bestätigt das Verwerfen von allein.",
-  "es": "La revisión de los descartados por la IA ahora funciona con el teclado: Espacio o ↓ pasa al siguiente video, con sus 6 fotos a la vista, ↑ vuelve y T marca que hay un animal. Arriba se ve cuántos ya viste. Las fotos siguen grandes, y solo se puede descartar lo que apareció en la pantalla: ninguna tecla confirma el descarte por sí sola.",
-  "fr": "La vérification des vidéos écartées par l'IA se fait maintenant au clavier : Espace ou ↓ passe à la vidéo suivante, avec ses 6 photos visibles, ↑ revient et T indique qu'il y a un animal. En haut s'affiche le nombre de vidéos déjà vues. Les photos restent grandes, et on ne peut écarter que ce qui est apparu à l'écran : aucune touche ne confirme à elle seule."
+  "pt": "O programa agora avisa quando há mais vídeos em subpastas da pasta aberta, dizendo quantos ficam de fora. Os nomes das pastas ficam fechados até você clicar. Depois de abrir uma delas, as outras continuam à mão, com as já exportadas marcadas: nenhuma pasta do cartão fica esquecida.",
+  "en": "The program now tells you when there are more videos in subfolders of the open folder, and how many are left out. The folder names stay closed until you click. After you open one of them, the others stay at hand, with the already exported ones marked: no folder on the card gets forgotten.",
+  "de": "Das Programm meldet jetzt, wenn in Unterordnern des geöffneten Ordners weitere Videos liegen, und wie viele fehlen. Die Ordnernamen bleiben zugeklappt, bis du klickst. Hast du einen davon geöffnet, bleiben die anderen griffbereit, die schon exportierten sind markiert: Kein Ordner der Karte wird vergessen.",
+  "es": "El programa ahora avisa cuando hay más videos en subcarpetas de la carpeta abierta y dice cuántos quedan fuera. Los nombres de las carpetas quedan cerrados hasta que hagas clic. Después de abrir una, las otras siguen a mano, con las ya exportadas marcadas: ninguna carpeta de la tarjeta queda olvidada.",
+  "fr": "Le programme signale maintenant quand d'autres vidéos se trouvent dans des sous-dossiers du dossier ouvert, et combien restent de côté. Les noms des dossiers restent repliés jusqu'à ce que vous cliquiez. Après en avoir ouvert un, les autres restent à portée de main, ceux déjà exportés étant marqués : aucun dossier de la carte n'est oublié."
  },
  "ia": {
   "versao": "1",
@@ -14,6 +14,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "f93cb0e56639a6e45a8cca27ef5eab3049e6b2638f59485f61cdc64426f81063",
- "zip_sha256": "27026b33937ffacd0b513c9569092cbca88a75d67cf58ddc209b6610d2c36913"
+ "instalador_sha256": "904705cc19a081afd17a2e512a6c6b1a1232eb7d6c9b54eb56491af333b2e812",
+ "zip_sha256": "30ec8ca3d1449e59b4680d155972717f844f9b237c9a676cbfbb5a939db7ca42"
 }
