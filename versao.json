@@ -1,12 +1,12 @@
 {
- "versao": "0.2.37",
+ "versao": "0.2.38",
  "data": "2026-12-29",
  "novidades": {
-  "pt": "A detecção automática ficou mais rápida em computadores com placa de vídeo: cerca de 40% menos tempo no nosso teste, com exatamente as mesmas sugestões. Pastas que você já analisou continuam valendo, e não é preciso baixar a detecção de novo.",
-  "en": "Automatic detection is faster on computers with a graphics card: about 40% less time in our test, with exactly the same suggestions. Folders you have already analyzed remain valid, and there is no need to download the detection again.",
-  "de": "Die automatische Erkennung ist auf Computern mit Grafikkarte schneller: etwa 40 % weniger Zeit in unserem Test, mit genau denselben Vorschlägen. Bereits analysierte Ordner bleiben gültig, und du musst die Erkennung nicht erneut herunterladen.",
-  "es": "La detección automática es más rápida en equipos con tarjeta gráfica: cerca de un 40 % menos de tiempo en nuestra prueba, con exactamente las mismas sugerencias. Las carpetas que ya analizaste siguen siendo válidas y no hace falta descargar la detección de nuevo.",
-  "fr": "La détection automatique est plus rapide sur les ordinateurs avec carte graphique : environ 40 % de temps en moins dans notre test, avec exactement les mêmes suggestions. Les dossiers déjà analysés restent valables, et il n'est pas nécessaire de télécharger la détection à nouveau."
+  "pt": "Dois ou mais trechos do mesmo vídeo, de novo à mão: o botão \"+ Trecho\" (tecla M) guarda o trecho marcado, inclusive o sugerido pela IA, e espera você marcar o outro. Na lista, \"+ outro trecho deste vídeo\" voltou a aparecer também nos vídeos com sugestão da IA.",
+  "en": "Two or more segments from the same video, within reach again: the \"+ Segment\" button (M key) keeps the marked segment, including the one suggested by the AI, and waits for you to mark the other one. In the list, \"+ another segment of this video\" now also appears on videos with an AI suggestion.",
+  "de": "Zwei oder mehr Abschnitte aus demselben Video, wieder direkt erreichbar: Der Knopf \"+ Abschnitt\" (Taste M) behält den markierten Abschnitt, auch den von der KI vorgeschlagenen, und wartet, bis du den nächsten markierst. In der Liste erscheint \"+ weiterer Abschnitt dieses Videos\" jetzt auch bei Videos mit KI-Vorschlag.",
+  "es": "Dos o más tramos del mismo video, de nuevo a mano: el botón \"+ Tramo\" (tecla M) guarda el tramo marcado, incluso el sugerido por la IA, y espera a que marques el otro. En la lista, \"+ otro tramo de este video\" ahora aparece también en los videos con sugerencia de la IA.",
+  "fr": "Deux passages ou plus dans la même vidéo, de nouveau à portée de main : le bouton \"+ Passage\" (touche M) garde le passage marqué, même celui suggéré par l'IA, et attend que vous marquiez l'autre. Dans la liste, \"+ un autre passage de cette vidéo\" apparaît maintenant aussi sur les vidéos avec une suggestion de l'IA."
  },
  "ia": {
   "versao": "1",
@@ -14,6 +14,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "89bec8eb14b71ad6e73b0ecdab0ebe5c00913cecd7488a7118a158384c52043a",
- "zip_sha256": "49701bde22c3f93689bd9ec266b09d9809ac0009b90a854d2d73de4780bd2781"
+ "instalador_sha256": "941fe7020c1972679ad1af8ba0214354e5ad9e53601cdb35eedecd9f5f578c85",
+ "zip_sha256": "893c080f231816bb84bc0a9727b3be508ecffd9f41e02d437192bceeac3f3edb"
 }
