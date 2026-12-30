@@ -1,12 +1,12 @@
 {
- "versao": "0.2.48",
+ "versao": "0.2.49",
  "data": "2026-12-30",
  "novidades": {
-  "pt": "A primeira tela ficou mais simples. Enquanto a IA procura, só aparece o botão \"Pausar\". Quando ela termina, um botão só, \"Ver o que a IA achou\", com os números de cada grupo. Os botões de conferir continuam em Registros, e Exportar ainda avisa se faltar conferir algum vídeo.",
-  "en": "The first screen is simpler. While the AI is searching, only the \"Pause\" button shows. When it finishes, there is a single button, \"See what the AI found\", with the numbers of each group. The checking buttons stay in Records, and Export still tells you if any video is left to check.",
-  "de": "Der erste Bildschirm ist einfacher. Während die KI sucht, erscheint nur die Schaltfläche „Pausieren“. Ist sie fertig, gibt es eine einzige Schaltfläche, „Ergebnisse der KI ansehen“, mit den Zahlen jeder Gruppe. Die Schaltflächen zum Prüfen bleiben unter „Aufnahmen“, und „Exportieren“ meldet weiterhin, wenn noch Videos zu prüfen sind.",
-  "es": "La primera pantalla es más simple. Mientras la IA busca, solo aparece el botón \"Pausar\". Cuando termina, hay un solo botón, \"Ver lo que encontró la IA\", con los números de cada grupo. Los botones de revisar siguen en Registros, y Exportar todavía avisa si falta revisar algún video.",
-  "fr": "Le premier écran est plus simple. Pendant la recherche de l'IA, seul le bouton « Mettre en pause » apparaît. À la fin, un seul bouton, « Voir ce que l'IA a trouvé », avec le nombre de chaque groupe. Les boutons de vérification restent dans Enregistrements, et Exporter signale toujours s'il reste des vidéos à vérifier."
+  "pt": "A tela Registros ficou mais calma. Enquanto a IA procura, a lista não anda mais sozinha: o vídeo fica no lugar até você clicar num filtro. \"Ver o que a IA achou\" mostra as sugestões e, em seguida, as dúvidas. O aviso dos vídeos descartados pela IA fica na tela, com o botão \"Conferir agora\". \"Ativar sempre que eu abrir uma pasta\" agora está em \"Ajustes da detecção\".",
+  "en": "The Records screen is calmer. While the AI is searching, the list no longer moves by itself: each video stays in place until you click a filter. \"See what the AI found\" shows the suggestions and then the ones the AI is unsure about. The notice about videos discarded by the AI stays on screen, with a \"Check now\" button. \"Turn on every time I open a folder\" is now in \"Detection settings\".",
+  "de": "Der Bildschirm „Aufnahmen“ ist ruhiger. Während die KI sucht, bewegt sich die Liste nicht mehr von selbst: Jedes Video bleibt an seinem Platz, bis du auf einen Filter klickst. „Ergebnisse der KI ansehen“ zeigt zuerst die Vorschläge und danach die unsicheren Fälle. Der Hinweis auf die von der KI verworfenen Videos bleibt stehen, mit der Schaltfläche „Jetzt prüfen“. „Bei jedem Öffnen eines Ordners einschalten“ steht jetzt unter „Einstellungen der Erkennung“.",
+  "es": "La pantalla Registros es más tranquila. Mientras la IA busca, la lista ya no se mueve sola: cada video se queda en su lugar hasta que hagas clic en un filtro. \"Ver lo que encontró la IA\" muestra las sugerencias y después las dudas. El aviso de los videos descartados por la IA se queda en la pantalla, con el botón \"Revisar ahora\". \"Activar siempre que abra una carpeta\" ahora está en \"Ajustes de la detección\".",
+  "fr": "L'écran Enregistrements est plus calme. Pendant la recherche de l'IA, la liste ne bouge plus toute seule : chaque vidéo reste à sa place jusqu'à ce que vous cliquiez sur un filtre. « Voir ce que l'IA a trouvé » montre les suggestions, puis les doutes. L'avis sur les vidéos écartées par l'IA reste à l'écran, avec le bouton « Vérifier maintenant ». « Activer chaque fois que j'ouvre un dossier » se trouve maintenant dans « Réglages de la détection »."
  },
  "ia": {
   "versao": "1",
@@ -14,6 +14,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "60fc9dc16975a1f278375dfa5ece316e078ca5a5e2c91a18c1704da43f2277f9",
- "zip_sha256": "65dfe604e5b80af0e1952c200149b65df9d99088934a3ffc1cf24512d183ddff"
+ "instalador_sha256": "67e68b96bdfbe8d58af1962bbd0029b0a9dc53d94e4f2b6455f72c0bf32a6d9d",
+ "zip_sha256": "a1793a7b158d2c8557a01f7f795db6f11e3c3fca2c704c6085b58b74f7b9ac41"
 }

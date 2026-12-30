@@ -44,8 +44,8 @@ Uma inteligência artificial olha os vídeos e **sugere o trecho** em que aparec
 - **Ela erra.** Pode perder um animal (pequeno, longe, camuflado ou à noite), confundir um galho com um bicho ou trocar os nomes (dizer animal onde há uma pessoa). Por isso, confira os vídeos em que ela não achou nada.
 - **Não diz a espécie** e não reconhece quem é a pessoa.
 - **Privacidade:** roda no seu computador, dentro do navegador, e funciona sem internet. Nenhum vídeo ou imagem é enviado.
-- **Folhas e galhos que enganam sempre no mesmo lugar** da imagem, em muitos vídeos, deixam de virar sugestão. Esses vídeos vão para os descartados pela IA, e você confere. Em ceva ou ponto de água, onde os bichos param sempre no mesmo ponto, clique em **Desligar lugar repetido**: vale só para aquela pasta.
-- **Vem desligada.** Ela só começa quando você clica em **Ativar a IA**. Para ligar sozinha em toda pasta, marque **Ativar sempre que eu abrir uma pasta**.
+- **Folhas e galhos que enganam sempre no mesmo lugar** da imagem, em muitos vídeos, deixam de virar sugestão. Esses vídeos vão para os descartados pela IA, e você confere. Em ceva ou ponto de água, onde os bichos param sempre no mesmo ponto, clique em **Não ignorar o que se repete**: vale só para aquela pasta.
+- **Vem desligada.** Ela só começa quando você clica em **Ativar a IA**. Para ligar sozinha em toda pasta, marque **Ativar sempre que eu abrir uma pasta**, em **Ajustes da detecção**.
 - **Placa de vídeo recomendada.** Com ela, cerca de 2 segundos por vídeo de 20 segundos. Sem ela, de 15 segundos a 1 minuto, conforme o processador. Durante a busca, o programa mostra quanto falta.
 - **Precisa de** Chrome ou Edge atualizado. Quem disser não na instalação usa o programa normalmente e pode instalar depois, pelo próprio programa.
 - **Licenças:** [MegaDetector v6](https://github.com/microsoft/MegaDetector) (modelo MDV6-apa-rtdetr-c, Microsoft AI for Good Lab, Apache-2.0) e [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) (Microsoft, MIT). Os textos completos vêm com o programa. O TrailCam Cut não tem ligação com a Microsoft.
@@ -58,7 +58,7 @@ Só o que faltar, tudo das páginas oficiais e sem precisar de administrador:
 |---|---|---|
 | **Python 3.13** | a linguagem em que o programa é escrito | 29,9 MB (instalador do Python 3.13.17) |
 | **ffmpeg** (com ffprobe) | corta, junta e mede o áudio dos vídeos | 264,3 MB (ffmpeg 9.1, versão completa) |
-| **TrailCam Cut** | o programa, em `C:\TrailCam Cut` | 312,4 KB (319.944 bytes) |
+| **TrailCam Cut** | o programa, em `C:\TrailCam Cut` | 314,4 KB (321.943 bytes) |
 | **Detecção de animais** (opcional) | sugere o trecho com animal, pessoa ou veículo | 77,2 MB (81.001.329 bytes) |
 
 Também são criados atalhos (**TrailCam Cut** na área de trabalho e no menu Iniciar, **Atualizar TrailCam Cut** no menu Iniciar) e uma anotação no registro do Windows com a pasta instalada. Espaço livre recomendado em disco: 1 GB. Tamanhos conferidos em 21/12/2026; o Python e o ffmpeg mudam quando saem versões novas.
@@ -136,7 +136,7 @@ Only what is missing, all from the official sources and without administrator ri
 |---|---|---|
 | **Python 3.13** | the language the program is written in | 29.9 MB (Python 3.13.17 installer) |
 | **ffmpeg** (with ffprobe) | cuts, joins and measures the audio of the videos | 264.3 MB (ffmpeg 9.1, full build) |
-| **TrailCam Cut** | the program, in `C:\TrailCam Cut` | 312.4 KB (319,944 bytes) |
+| **TrailCam Cut** | the program, in `C:\TrailCam Cut` | 314.4 KB (321,943 bytes) |
 | **Animal detection** (optional) | suggests the part with an animal, person or vehicle | 77.2 MB (81,001,329 bytes) |
 
 It also creates shortcuts (**TrailCam Cut** on the desktop and in the Start menu, **Update TrailCam Cut** in the Start menu) and a Windows registry entry with the installed folder. Recommended free disk space: 1 GB. Sizes checked on 2026-12-21; Python and ffmpeg change when new versions come out.
@@ -214,7 +214,7 @@ Nur, was fehlt, alles von den offiziellen Seiten und ohne Administratorrechte:
 |---|---|---|
 | **Python 3.13** | die Sprache, in der das Programm geschrieben ist | 29,9 MB (Installer von Python 3.13.17) |
 | **ffmpeg** (mit ffprobe) | schneidet, verbindet und misst den Ton der Videos | 264,3 MB (ffmpeg 9.1, Vollversion) |
-| **TrailCam Cut** | das Programm, in `C:\TrailCam Cut` | 312,4 KB (319.944 Bytes) |
+| **TrailCam Cut** | das Programm, in `C:\TrailCam Cut` | 314,4 KB (321.943 Bytes) |
 | **Tiererkennung** (optional) | schlägt den Abschnitt mit Tier, Person oder Fahrzeug vor | 77,2 MB (81.001.329 Bytes) |
 
 Außerdem werden Verknüpfungen (**TrailCam Cut** auf dem Desktop und im Startmenü, **TrailCam Cut aktualisieren** im Startmenü) und ein Registry-Eintrag mit dem Installationsordner angelegt. Empfohlener freier Speicherplatz: 1 GB. Größen geprüft am 21.12.2026; Python und ffmpeg ändern sich, wenn neue Versionen erscheinen.
@@ -292,7 +292,7 @@ Solo lo que falte, todo de las páginas oficiales y sin permisos de administrado
 |---|---|---|
 | **Python 3.13** | el lenguaje en que está escrito el programa | 29,9 MB (instalador de Python 3.13.17) |
 | **ffmpeg** (con ffprobe) | corta, une y mide el audio de los videos | 264,3 MB (ffmpeg 9.1, versión completa) |
-| **TrailCam Cut** | el programa, en `C:\TrailCam Cut` | 312,4 KB (319.944 bytes) |
+| **TrailCam Cut** | el programa, en `C:\TrailCam Cut` | 314,4 KB (321.943 bytes) |
 | **Detección de animales** (opcional) | sugiere el tramo con un animal, una persona o un vehículo | 77,2 MB (81.001.329 bytes) |
 
 También se crean accesos directos (**TrailCam Cut** en el escritorio y en el menú Inicio, **Actualizar TrailCam Cut** en el menú Inicio) y una anotación en el registro de Windows con la carpeta instalada. Espacio libre recomendado en el disco: 1 GB. Tamaños comprobados el 21/12/2026; Python y ffmpeg cambian cuando salen versiones nuevas.
@@ -370,7 +370,7 @@ Seulement ce qui manque, tout depuis les sites officiels et sans droits d'admini
 |---|---|---|
 | **Python 3.13** | le langage dans lequel le programme est écrit | 29,9 Mo (installateur de Python 3.13.17) |
 | **ffmpeg** (avec ffprobe) | coupe, réunit et mesure le son des vidéos | 264,3 Mo (ffmpeg 9.1, version complète) |
-| **TrailCam Cut** | le programme, dans `C:\TrailCam Cut` | 312,4 Ko (319 944 octets) |
+| **TrailCam Cut** | le programme, dans `C:\TrailCam Cut` | 314,4 Ko (321 943 octets) |
 | **Détection des animaux** (facultatif) | suggère le passage avec un animal, une personne ou un véhicule | 77,2 Mo (81 001 329 octets) |
 
 Des raccourcis sont aussi créés (**TrailCam Cut** sur le bureau et dans le menu Démarrer, **Mettre à jour TrailCam Cut** dans le menu Démarrer), ainsi qu'une entrée dans le registre de Windows avec le dossier installé. Espace libre conseillé sur le disque : 1 Go. Tailles vérifiées le 21/12/2026 ; Python et ffmpeg changent quand de nouvelles versions sortent.
