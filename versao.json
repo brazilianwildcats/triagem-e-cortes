@@ -1,12 +1,12 @@
 {
- "versao": "0.2.42",
+ "versao": "0.2.43",
  "data": "2026-12-30",
  "novidades": {
-  "pt": "O resultado da exportação agora é só da pasta aberta: ao abrir outra, o \"Finalizado\" e os tamanhos da anterior somem da tela. Na janela do vídeo, Anterior e Próximo passam só pelos vídeos do filtro ligado; quando ele acaba, o programa avisa e segue para os outros, com as dúvidas da IA por último. No vídeo descartado pela IA há um botão novo, \"Ficar com o vídeo\" (tecla A), para quem viu um bicho que ela perdeu.",
-  "en": "The export result now belongs only to the open folder: when you open another one, the \"Finished\" note and the sizes of the previous one leave the screen. In the video window, Previous and Next only go through the videos of the active filter; when it is done, the program tells you and moves on to the others, with the ones the AI was unsure about last. A video discarded by the AI has a new button, \"Keep the video\" (key A), for when you spot an animal it missed.",
-  "de": "Das Ergebnis des Exports gehört jetzt nur zum geöffneten Ordner: Beim Öffnen eines anderen verschwinden der Hinweis \"fertig\" und die Größen des vorherigen. Im Videofenster gehen Zurück und Weiter nur durch die Videos des aktiven Filters; ist er fertig, sagt das Programm Bescheid und macht mit den anderen weiter, die unsicheren der KI zuletzt. Ein von der KI verworfenes Video hat einen neuen Knopf, \"Video behalten\" (Taste A), falls du ein übersehenes Tier entdeckst.",
-  "es": "El resultado de la exportación ahora es solo de la carpeta abierta: al abrir otra, el aviso de finalizado y los tamaños de la anterior desaparecen de la pantalla. En la ventana del video, Anterior y Siguiente pasan solo por los videos del filtro activo; cuando se acaba, el programa avisa y sigue con los otros, con las dudas de la IA al final. En el video descartado por la IA hay un botón nuevo, \"Conservar el video\" (tecla A), por si ves un animal que ella no vio.",
-  "fr": "Le résultat de l'export n'appartient plus qu'au dossier ouvert : en ouvrir un autre efface de l'écran l'avis de fin et les tailles du précédent. Dans la fenêtre de la vidéo, Précédent et Suivant ne passent que par les vidéos du filtre actif ; quand il est terminé, le programme prévient et continue avec les autres, les doutes de l'IA en dernier. Une vidéo écartée par l'IA a un nouveau bouton, \"Garder la vidéo\" (touche A), si vous voyez un animal qu'elle a manqué."
+  "pt": "A conferência dos descartados pela IA agora anda pelo teclado: Espaço ou ↓ vai ao próximo vídeo, já com as 6 fotos à vista, ↑ volta e T marca \"Tem animal\". No topo aparece quantos você já viu. As fotos continuam grandes, e só dá para descartar o que apareceu na tela: nenhuma tecla confirma o descarte sozinha.",
+  "en": "Checking the videos discarded by the AI now works from the keyboard: Space or ↓ goes to the next video, with its 6 photos in view, ↑ goes back and T marks that there is an animal. The top shows how many you have seen. The photos stay large, and you can only discard what was shown on screen: no key confirms the discard by itself.",
+  "de": "Das Prüfen der von der KI verworfenen Videos geht jetzt mit der Tastatur: Leertaste oder ↓ springt zum nächsten Video, gleich mit allen 6 Fotos, ↑ geht zurück und T markiert, dass ein Tier da ist. Oben steht, wie viele du schon gesehen hast. Die Fotos bleiben groß, und verwerfen lässt sich nur, was auf dem Bildschirm zu sehen war: Keine Taste bestätigt das Verwerfen von allein.",
+  "es": "La revisión de los descartados por la IA ahora funciona con el teclado: Espacio o ↓ pasa al siguiente video, con sus 6 fotos a la vista, ↑ vuelve y T marca que hay un animal. Arriba se ve cuántos ya viste. Las fotos siguen grandes, y solo se puede descartar lo que apareció en la pantalla: ninguna tecla confirma el descarte por sí sola.",
+  "fr": "La vérification des vidéos écartées par l'IA se fait maintenant au clavier : Espace ou ↓ passe à la vidéo suivante, avec ses 6 photos visibles, ↑ revient et T indique qu'il y a un animal. En haut s'affiche le nombre de vidéos déjà vues. Les photos restent grandes, et on ne peut écarter que ce qui est apparu à l'écran : aucune touche ne confirme à elle seule."
  },
  "ia": {
   "versao": "1",
@@ -14,6 +14,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "71975adfd1acc1851f9ecd3ca83c6097584364a40efc36d9b0bbf652487d8381",
- "zip_sha256": "54bd34485180436b9b6111e998eee9ca4a30e45c244379ae5163b937603eb264"
+ "instalador_sha256": "f93cb0e56639a6e45a8cca27ef5eab3049e6b2638f59485f61cdc64426f81063",
+ "zip_sha256": "27026b33937ffacd0b513c9569092cbca88a75d67cf58ddc209b6610d2c36913"
 }
