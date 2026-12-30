@@ -1,12 +1,12 @@
 {
- "versao": "0.2.44",
+ "versao": "0.2.45",
  "data": "2026-12-30",
  "novidades": {
-  "pt": "O programa agora avisa quando há mais vídeos em subpastas da pasta aberta, dizendo quantos ficam de fora. Os nomes das pastas ficam fechados até você clicar. Depois de abrir uma delas, as outras continuam à mão, com as já exportadas marcadas: nenhuma pasta do cartão fica esquecida.",
-  "en": "The program now tells you when there are more videos in subfolders of the open folder, and how many are left out. The folder names stay closed until you click. After you open one of them, the others stay at hand, with the already exported ones marked: no folder on the card gets forgotten.",
-  "de": "Das Programm meldet jetzt, wenn in Unterordnern des geöffneten Ordners weitere Videos liegen, und wie viele fehlen. Die Ordnernamen bleiben zugeklappt, bis du klickst. Hast du einen davon geöffnet, bleiben die anderen griffbereit, die schon exportierten sind markiert: Kein Ordner der Karte wird vergessen.",
-  "es": "El programa ahora avisa cuando hay más videos en subcarpetas de la carpeta abierta y dice cuántos quedan fuera. Los nombres de las carpetas quedan cerrados hasta que hagas clic. Después de abrir una, las otras siguen a mano, con las ya exportadas marcadas: ninguna carpeta de la tarjeta queda olvidada.",
-  "fr": "Le programme signale maintenant quand d'autres vidéos se trouvent dans des sous-dossiers du dossier ouvert, et combien restent de côté. Les noms des dossiers restent repliés jusqu'à ce que vous cliquiez. Après en avoir ouvert un, les autres restent à portée de main, ceux déjà exportés étant marqués : aucun dossier de la carte n'est oublié."
+  "pt": "Passar de uma pasta para a outra ficou mais direto: o fim da exportação tem o botão \"Abrir outra pasta\", e as pastas recentes continuam à mão, com os nomes fechados. A primeira tela mostra uma linha de 6 fotos, e clicar numa leva ao vídeo. O programa também avisa quando há cópias iguais na pasta, para você não conferir o mesmo vídeo duas vezes. Nada é descartado sozinho.",
+  "en": "Moving from one folder to the next is more direct: the end of the export has an \"Open another folder\" button, and the recent folders stay at hand, with their names closed. The first screen shows one row of 6 photos, and clicking one takes you to the video. The program also tells you when the folder has exact copies, so you do not check the same video twice. Nothing is discarded by itself.",
+  "de": "Der Wechsel von einem Ordner zum nächsten geht direkter: Am Ende des Exports gibt es die Schaltfläche „Anderen Ordner öffnen“, und die zuletzt geöffneten Ordner bleiben griffbereit, mit zugeklappten Namen. Der erste Bildschirm zeigt eine Reihe mit 6 Fotos, ein Klick führt zum Video. Das Programm meldet außerdem genaue Kopien im Ordner, damit du dasselbe Video nicht zweimal prüfst. Nichts wird von allein verworfen.",
+  "es": "Pasar de una carpeta a otra es más directo: al final de la exportación hay un botón \"Abrir otra carpeta\", y las carpetas recientes siguen a mano, con los nombres cerrados. La primera pantalla muestra una fila de 6 fotos, y al hacer clic en una vas al video. El programa también avisa cuando hay copias exactas en la carpeta, para que no revises el mismo video dos veces. Nada se descarta solo.",
+  "fr": "Passer d'un dossier à l'autre est plus direct : la fin de l'export propose le bouton « Ouvrir un autre dossier », et les dossiers récents restent à portée de main, noms repliés. Le premier écran montre une ligne de 6 photos, et un clic mène à la vidéo. Le programme signale aussi les copies exactes dans le dossier, pour ne pas vérifier deux fois la même vidéo. Rien n'est écarté tout seul."
  },
  "ia": {
   "versao": "1",
@@ -14,6 +14,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "904705cc19a081afd17a2e512a6c6b1a1232eb7d6c9b54eb56491af333b2e812",
- "zip_sha256": "30ec8ca3d1449e59b4680d155972717f844f9b237c9a676cbfbb5a939db7ca42"
+ "instalador_sha256": "98dff3a0132ac7c0dfaaca74c782372ea47c9949a8078bfa4f50b377b847ed61",
+ "zip_sha256": "f5a9110ed43387f2a91c937cff93665b33fd3d5f7f443ce7dbef6beba5063464"
 }
