@@ -1,12 +1,12 @@
 {
- "versao": "0.2.45",
+ "versao": "0.2.46",
  "data": "2026-12-30",
  "novidades": {
-  "pt": "Passar de uma pasta para a outra ficou mais direto: o fim da exportação tem o botão \"Abrir outra pasta\", e as pastas recentes continuam à mão, com os nomes fechados. A primeira tela mostra uma linha de 6 fotos, e clicar numa leva ao vídeo. O programa também avisa quando há cópias iguais na pasta, para você não conferir o mesmo vídeo duas vezes. Nada é descartado sozinho.",
-  "en": "Moving from one folder to the next is more direct: the end of the export has an \"Open another folder\" button, and the recent folders stay at hand, with their names closed. The first screen shows one row of 6 photos, and clicking one takes you to the video. The program also tells you when the folder has exact copies, so you do not check the same video twice. Nothing is discarded by itself.",
-  "de": "Der Wechsel von einem Ordner zum nächsten geht direkter: Am Ende des Exports gibt es die Schaltfläche „Anderen Ordner öffnen“, und die zuletzt geöffneten Ordner bleiben griffbereit, mit zugeklappten Namen. Der erste Bildschirm zeigt eine Reihe mit 6 Fotos, ein Klick führt zum Video. Das Programm meldet außerdem genaue Kopien im Ordner, damit du dasselbe Video nicht zweimal prüfst. Nichts wird von allein verworfen.",
-  "es": "Pasar de una carpeta a otra es más directo: al final de la exportación hay un botón \"Abrir otra carpeta\", y las carpetas recientes siguen a mano, con los nombres cerrados. La primera pantalla muestra una fila de 6 fotos, y al hacer clic en una vas al video. El programa también avisa cuando hay copias exactas en la carpeta, para que no revises el mismo video dos veces. Nada se descarta solo.",
-  "fr": "Passer d'un dossier à l'autre est plus direct : la fin de l'export propose le bouton « Ouvrir un autre dossier », et les dossiers récents restent à portée de main, noms repliés. Le premier écran montre une ligne de 6 photos, et un clic mène à la vidéo. Le programme signale aussi les copies exactes dans le dossier, pour ne pas vérifier deux fois la même vidéo. Rien n'est écarté tout seul."
+  "pt": "Menos cliques na lista e na exportação. Cada vídeo tem um botão por ação: Aproveitar já usa o trecho sugerido pela IA, e Descartar confirma o que ela descartou. \"Conferir as sugestões\" abre direto o vídeo. A velocidade e o \"Só o trecho\" ficam lembrados. Se uma exportação parar no meio, o botão \"Continuar de onde parou\" termina o trabalho com as mesmas opções.",
+  "en": "Fewer clicks in the list and in the export. Each video has one button per action: Keep already uses the segment suggested by the AI, and Discard confirms what it discarded. \"Check the suggestions\" opens the video right away. The playback speed and the segment-only playback are remembered. If an export stops halfway, the \"Continue where it stopped\" button finishes the job with the same options.",
+  "de": "Weniger Klicks in der Liste und beim Export. Jedes Video hat eine Schaltfläche pro Aktion: „Behalten“ nutzt gleich den von der KI vorgeschlagenen Abschnitt, und „Verwerfen“ bestätigt, was sie verworfen hat. „Vorschläge prüfen“ öffnet direkt das Video. Die Geschwindigkeit und die Wiedergabe nur des Abschnitts bleiben gespeichert. Bricht ein Export ab, beendet „Dort weitermachen“ die Arbeit mit denselben Optionen.",
+  "es": "Menos clics en la lista y en la exportación. Cada video tiene un botón por acción: Conservar ya usa el tramo sugerido por la IA, y Descartar confirma lo que ella descartó. \"Revisar las sugerencias\" abre directamente el video. La velocidad y la reproducción de solo el tramo quedan guardadas. Si una exportación se detiene a la mitad, el botón \"Continuar donde se detuvo\" termina el trabajo con las mismas opciones.",
+  "fr": "Moins de clics dans la liste et à l'export. Chaque vidéo a un bouton par action : Garder utilise déjà le passage proposé par l'IA, et Écarter confirme ce qu'elle a écarté. « Vérifier les suggestions » ouvre directement la vidéo. La vitesse et la lecture du seul passage sont mémorisées. Si un export s'arrête en route, le bouton « Reprendre où il s'est arrêté » termine le travail avec les mêmes options."
  },
  "ia": {
   "versao": "1",
@@ -14,6 +14,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "98dff3a0132ac7c0dfaaca74c782372ea47c9949a8078bfa4f50b377b847ed61",
- "zip_sha256": "f5a9110ed43387f2a91c937cff93665b33fd3d5f7f443ce7dbef6beba5063464"
+ "instalador_sha256": "936e9f11a654d79f96fa2629b05ffe72c44e0fc2d64be64a57248b9ee6d0f73d",
+ "zip_sha256": "094a4f4d6d190b01e8cfaa98fd5f9140d5866ac47cee1e7302afdbda1fe24376"
 }
