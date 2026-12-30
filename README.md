@@ -44,7 +44,7 @@ Uma inteligência artificial olha os vídeos e **sugere o trecho** em que aparec
 - **Ela erra.** Pode perder um animal (pequeno, longe, camuflado ou à noite), confundir um galho com um bicho ou trocar os nomes (dizer animal onde há uma pessoa). Por isso, confira os vídeos em que ela não achou nada.
 - **Não diz a espécie** e não reconhece quem é a pessoa.
 - **Privacidade:** roda no seu computador, dentro do navegador, e funciona sem internet. Nenhum vídeo ou imagem é enviado.
-- **Folhas e galhos que enganam sempre no mesmo lugar** da imagem, em muitos vídeos, deixam de virar sugestão. Esses vídeos vão para os descartados pela IA, e você confere.
+- **Folhas e galhos que enganam sempre no mesmo lugar** da imagem, em muitos vídeos, deixam de virar sugestão. Esses vídeos vão para os descartados pela IA, e você confere. Em ceva ou ponto de água, onde os bichos param sempre no mesmo ponto, clique em **Desligar lugar repetido**: vale só para aquela pasta.
 - **Vem desligada.** Ela só começa quando você clica em **Ativar a IA**. Para ligar sozinha em toda pasta, marque **Ativar sempre que eu abrir uma pasta**.
 - **Placa de vídeo recomendada.** Com ela, cerca de 2 segundos por vídeo de 20 segundos. Sem ela, de 15 segundos a 1 minuto, conforme o processador. Durante a busca, o programa mostra quanto falta.
 - **Precisa de** Chrome ou Edge atualizado. Quem disser não na instalação usa o programa normalmente e pode instalar depois, pelo próprio programa.
@@ -58,7 +58,7 @@ Só o que faltar, tudo das páginas oficiais e sem precisar de administrador:
 |---|---|---|
 | **Python 3.13** | a linguagem em que o programa é escrito | 29,9 MB (instalador do Python 3.13.17) |
 | **ffmpeg** (com ffprobe) | corta, junta e mede o áudio dos vídeos | 264,3 MB (ffmpeg 9.1, versão completa) |
-| **TrailCam Cut** | o programa, em `C:\TrailCam Cut` | 296,6 KB (303.764 bytes) |
+| **TrailCam Cut** | o programa, em `C:\TrailCam Cut` | 298,4 KB (305.587 bytes) |
 | **Detecção de animais** (opcional) | sugere o trecho com animal, pessoa ou veículo | 77,2 MB (81.001.329 bytes) |
 
 Também são criados atalhos (**TrailCam Cut** na área de trabalho e no menu Iniciar, **Atualizar TrailCam Cut** no menu Iniciar) e uma anotação no registro do Windows com a pasta instalada. Espaço livre recomendado em disco: 1 GB. Tamanhos conferidos em 21/12/2026; o Python e o ffmpeg mudam quando saem versões novas.
@@ -122,7 +122,7 @@ An artificial intelligence looks at the videos and **suggests the part** where a
 - **It makes mistakes.** It can miss an animal (small, far away, camouflaged or at night), mistake a branch for one or mix up the names (say animal where there is a person). So do check the videos where it found nothing.
 - **It does not name the species** and does not recognize who the person is.
 - **Privacy:** it runs on your computer, inside the browser, and works without internet. No video or image is sent anywhere.
-- **Leaves and branches that fool it in the same spot** of the picture, in many videos, no longer become suggestions. Those videos go to the ones discarded by the AI, for you to check.
+- **Leaves and branches that fool it in the same spot** of the picture, in many videos, no longer become suggestions. Those videos go to the ones discarded by the AI, for you to check. At bait or water sites, where animals always stop at the same point, click **Turn off repeated spot**: it applies only to that folder.
 - **It comes switched off.** It only starts when you click **Turn on the AI**. To have it start by itself in every folder, tick **Turn on every time I open a folder**.
 - **Graphics card recommended.** With one, about 2 seconds per 20-second video. Without one, from 15 seconds to 1 minute, depending on the processor. During the search, the program shows how much time is left.
 - **It needs** an up-to-date Chrome or Edge. If you say no during installation, the program works as usual and you can install it later, from the program itself.
@@ -136,7 +136,7 @@ Only what is missing, all from the official sources and without administrator ri
 |---|---|---|
 | **Python 3.13** | the language the program is written in | 29.9 MB (Python 3.13.17 installer) |
 | **ffmpeg** (with ffprobe) | cuts, joins and measures the audio of the videos | 264.3 MB (ffmpeg 9.1, full build) |
-| **TrailCam Cut** | the program, in `C:\TrailCam Cut` | 296.6 KB (303,764 bytes) |
+| **TrailCam Cut** | the program, in `C:\TrailCam Cut` | 298.4 KB (305,587 bytes) |
 | **Animal detection** (optional) | suggests the part with an animal, person or vehicle | 77.2 MB (81,001,329 bytes) |
 
 It also creates shortcuts (**TrailCam Cut** on the desktop and in the Start menu, **Update TrailCam Cut** in the Start menu) and a Windows registry entry with the installed folder. Recommended free disk space: 1 GB. Sizes checked on 2026-12-21; Python and ffmpeg change when new versions come out.
@@ -200,7 +200,7 @@ Eine künstliche Intelligenz sieht sich die Videos an und **schlägt den Abschni
 - **Sie macht Fehler.** Sie kann ein Tier übersehen (klein, weit weg, getarnt oder nachts), einen Ast für ein Tier halten oder die Namen verwechseln (Tier statt Person). Prüfen Sie deshalb die Videos, in denen sie nichts gefunden hat.
 - **Sie nennt nicht die Tierart** und erkennt nicht, wer die Person ist.
 - **Datenschutz:** Sie läuft auf Ihrem Computer, im Browser, und funktioniert ohne Internet. Kein Video oder Bild wird gesendet.
-- **Blätter und Äste, die immer an derselben Stelle** des Bildes in vielen Videos täuschen, werden nicht mehr vorgeschlagen. Diese Videos gelten als von der KI verworfen, und Sie prüfen sie.
+- **Blätter und Äste, die immer an derselben Stelle** des Bildes in vielen Videos täuschen, werden nicht mehr vorgeschlagen. Diese Videos gelten als von der KI verworfen, und Sie prüfen sie. An Futter- oder Wasserstellen, wo die Tiere immer am selben Punkt stehen bleiben, klicken Sie auf **Wiederholte Stelle ausschalten**: Das gilt nur für diesen Ordner.
 - **Sie ist zunächst ausgeschaltet.** Sie startet erst, wenn Sie auf **KI einschalten** klicken. Soll sie in jedem Ordner von selbst starten, kreuzen Sie **Bei jedem Öffnen eines Ordners einschalten** an.
 - **Grafikkarte empfohlen.** Mit ihr etwa 2 Sekunden pro 20-Sekunden-Video. Ohne sie 15 Sekunden bis 1 Minute, je nach Prozessor. Während der Suche zeigt das Programm, wie lange es noch dauert.
 - **Voraussetzung:** ein aktueller Chrome oder Edge. Wenn Sie bei der Installation ablehnen, funktioniert das Programm wie gewohnt, und Sie können die Erkennung später im Programm installieren.
@@ -214,7 +214,7 @@ Nur, was fehlt, alles von den offiziellen Seiten und ohne Administratorrechte:
 |---|---|---|
 | **Python 3.13** | die Sprache, in der das Programm geschrieben ist | 29,9 MB (Installer von Python 3.13.17) |
 | **ffmpeg** (mit ffprobe) | schneidet, verbindet und misst den Ton der Videos | 264,3 MB (ffmpeg 9.1, Vollversion) |
-| **TrailCam Cut** | das Programm, in `C:\TrailCam Cut` | 296,6 KB (303.764 Bytes) |
+| **TrailCam Cut** | das Programm, in `C:\TrailCam Cut` | 298,4 KB (305.587 Bytes) |
 | **Tiererkennung** (optional) | schlägt den Abschnitt mit Tier, Person oder Fahrzeug vor | 77,2 MB (81.001.329 Bytes) |
 
 Außerdem werden Verknüpfungen (**TrailCam Cut** auf dem Desktop und im Startmenü, **TrailCam Cut aktualisieren** im Startmenü) und ein Registry-Eintrag mit dem Installationsordner angelegt. Empfohlener freier Speicherplatz: 1 GB. Größen geprüft am 21.12.2026; Python und ffmpeg ändern sich, wenn neue Versionen erscheinen.
@@ -278,7 +278,7 @@ Una inteligencia artificial mira los videos y **sugiere el tramo** en que aparec
 - **Se equivoca.** Puede no ver un animal (pequeño, lejano, camuflado o de noche), confundir una rama con uno o cambiar los nombres (decir animal donde hay una persona). Por eso, revisa los videos en los que no encontró nada.
 - **No dice la especie** ni reconoce quién es la persona.
 - **Privacidad:** funciona en tu equipo, dentro del navegador, y sin internet. No se envía ningún video ni imagen.
-- **Las hojas y ramas que engañan siempre en el mismo lugar** de la imagen, en muchos videos, ya no se convierten en sugerencia. Esos videos van a los descartados por la IA, y tú los revisas.
+- **Las hojas y ramas que engañan siempre en el mismo lugar** de la imagen, en muchos videos, ya no se convierten en sugerencia. Esos videos van a los descartados por la IA, y tú los revisas. En cebaderos o puntos de agua, donde los animales paran siempre en el mismo punto, haz clic en **Desactivar lugar repetido**: vale solo para esa carpeta.
 - **Viene desactivada.** Solo empieza cuando haces clic en **Activar la IA**. Para que empiece sola en cada carpeta, marca **Activar siempre que abra una carpeta**.
 - **Tarjeta gráfica recomendada.** Con ella, unos 2 segundos por cada video de 20 segundos. Sin ella, de 15 segundos a 1 minuto, según el procesador. Durante la búsqueda, el programa muestra cuánto falta.
 - **Necesita** Chrome o Edge actualizado. Si dices que no en la instalación, el programa funciona con normalidad y puedes instalarla después, desde el propio programa.
@@ -292,7 +292,7 @@ Solo lo que falte, todo de las páginas oficiales y sin permisos de administrado
 |---|---|---|
 | **Python 3.13** | el lenguaje en que está escrito el programa | 29,9 MB (instalador de Python 3.13.17) |
 | **ffmpeg** (con ffprobe) | corta, une y mide el audio de los videos | 264,3 MB (ffmpeg 9.1, versión completa) |
-| **TrailCam Cut** | el programa, en `C:\TrailCam Cut` | 296,6 KB (303.764 bytes) |
+| **TrailCam Cut** | el programa, en `C:\TrailCam Cut` | 298,4 KB (305.587 bytes) |
 | **Detección de animales** (opcional) | sugiere el tramo con un animal, una persona o un vehículo | 77,2 MB (81.001.329 bytes) |
 
 También se crean accesos directos (**TrailCam Cut** en el escritorio y en el menú Inicio, **Actualizar TrailCam Cut** en el menú Inicio) y una anotación en el registro de Windows con la carpeta instalada. Espacio libre recomendado en el disco: 1 GB. Tamaños comprobados el 21/12/2026; Python y ffmpeg cambian cuando salen versiones nuevas.
@@ -356,7 +356,7 @@ Une intelligence artificielle regarde les vidéos et **suggère le passage** où
 - **Elle se trompe.** Elle peut manquer un animal (petit, loin, camouflé ou de nuit), prendre une branche pour une bête ou confondre les noms (dire animal là où il y a une personne). Vérifiez donc les vidéos où elle n'a rien trouvé.
 - **Elle ne donne pas l'espèce** et ne reconnaît pas qui est la personne.
 - **Confidentialité :** elle fonctionne sur votre ordinateur, dans le navigateur, et sans internet. Aucune vidéo ni image n'est envoyée.
-- **Les feuilles et branches qui trompent toujours au même endroit** de l'image, dans beaucoup de vidéos, ne deviennent plus des suggestions. Ces vidéos vont dans celles écartées par l'IA, et vous les vérifiez.
+- **Les feuilles et branches qui trompent toujours au même endroit** de l'image, dans beaucoup de vidéos, ne deviennent plus des suggestions. Ces vidéos vont dans celles écartées par l'IA, et vous les vérifiez. Aux points d'appât ou d'eau, où les animaux s'arrêtent toujours au même endroit, cliquez sur **Désactiver endroit répété** : cela ne vaut que pour ce dossier.
 - **Elle est désactivée au départ.** Elle ne commence que lorsque vous cliquez sur **Activer l'IA**. Pour qu'elle démarre seule dans chaque dossier, cochez **Activer chaque fois que j'ouvre un dossier**.
 - **Carte graphique recommandée.** Avec elle, environ 2 secondes par vidéo de 20 secondes. Sans elle, de 15 secondes à 1 minute, selon le processeur. Pendant la recherche, le programme affiche le temps restant.
 - **Il faut** Chrome ou Edge à jour. Si vous répondez non pendant l'installation, le programme marche normalement et vous pouvez l'installer plus tard, depuis le programme lui-même.
@@ -370,7 +370,7 @@ Seulement ce qui manque, tout depuis les sites officiels et sans droits d'admini
 |---|---|---|
 | **Python 3.13** | le langage dans lequel le programme est écrit | 29,9 Mo (installateur de Python 3.13.17) |
 | **ffmpeg** (avec ffprobe) | coupe, réunit et mesure le son des vidéos | 264,3 Mo (ffmpeg 9.1, version complète) |
-| **TrailCam Cut** | le programme, dans `C:\TrailCam Cut` | 296,6 Ko (303 764 octets) |
+| **TrailCam Cut** | le programme, dans `C:\TrailCam Cut` | 298,4 Ko (305 587 octets) |
 | **Détection des animaux** (facultatif) | suggère le passage avec un animal, une personne ou un véhicule | 77,2 Mo (81 001 329 octets) |
 
 Des raccourcis sont aussi créés (**TrailCam Cut** sur le bureau et dans le menu Démarrer, **Mettre à jour TrailCam Cut** dans le menu Démarrer), ainsi qu'une entrée dans le registre de Windows avec le dossier installé. Espace libre conseillé sur le disque : 1 Go. Tailles vérifiées le 21/12/2026 ; Python et ffmpeg changent quand de nouvelles versions sortent.
