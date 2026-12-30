@@ -1,12 +1,12 @@
 {
- "versao": "0.2.47",
+ "versao": "0.2.48",
  "data": "2026-12-30",
  "novidades": {
-  "pt": "Ao abrir o programa, se a última pasta já está no campo, o botão em destaque é \"Abrir\": um clique e você volta ao trabalho. Sem pasta no campo, o destaque continua em \"Procurar\".",
-  "en": "When you start the program and the last folder is already in the field, the highlighted button is \"Open\": one click and you are back to work. With no folder in the field, \"Browse\" stays highlighted.",
-  "de": "Steht beim Start des Programms der letzte Ordner schon im Feld, ist „Öffnen“ hervorgehoben: ein Klick, und es geht weiter. Ohne Ordner im Feld bleibt „Durchsuchen“ hervorgehoben.",
-  "es": "Al abrir el programa, si la última carpeta ya está en el campo, el botón destacado es \"Abrir\": un clic y vuelves al trabajo. Sin carpeta en el campo, el destaque sigue en \"Examinar\".",
-  "fr": "Au démarrage, si le dernier dossier est déjà dans le champ, le bouton mis en avant est « Ouvrir » : un clic et vous reprenez le travail. Sans dossier dans le champ, « Parcourir » reste mis en avant."
+  "pt": "A primeira tela ficou mais simples. Enquanto a IA procura, só aparece o botão \"Pausar\". Quando ela termina, um botão só, \"Ver o que a IA achou\", com os números de cada grupo. Os botões de conferir continuam em Registros, e Exportar ainda avisa se faltar conferir algum vídeo.",
+  "en": "The first screen is simpler. While the AI is searching, only the \"Pause\" button shows. When it finishes, there is a single button, \"See what the AI found\", with the numbers of each group. The checking buttons stay in Records, and Export still tells you if any video is left to check.",
+  "de": "Der erste Bildschirm ist einfacher. Während die KI sucht, erscheint nur die Schaltfläche „Pausieren“. Ist sie fertig, gibt es eine einzige Schaltfläche, „Ergebnisse der KI ansehen“, mit den Zahlen jeder Gruppe. Die Schaltflächen zum Prüfen bleiben unter „Aufnahmen“, und „Exportieren“ meldet weiterhin, wenn noch Videos zu prüfen sind.",
+  "es": "La primera pantalla es más simple. Mientras la IA busca, solo aparece el botón \"Pausar\". Cuando termina, hay un solo botón, \"Ver lo que encontró la IA\", con los números de cada grupo. Los botones de revisar siguen en Registros, y Exportar todavía avisa si falta revisar algún video.",
+  "fr": "Le premier écran est plus simple. Pendant la recherche de l'IA, seul le bouton « Mettre en pause » apparaît. À la fin, un seul bouton, « Voir ce que l'IA a trouvé », avec le nombre de chaque groupe. Les boutons de vérification restent dans Enregistrements, et Exporter signale toujours s'il reste des vidéos à vérifier."
  },
  "ia": {
   "versao": "1",
@@ -14,6 +14,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "a3487023689f4f1128f3c793bdae3a781490091b4467b0121a25dd16b6100914",
- "zip_sha256": "6e184a1b00daad73030cd12cb4e9c652de27447187b734ee289bdccb50dd78c3"
+ "instalador_sha256": "60fc9dc16975a1f278375dfa5ece316e078ca5a5e2c91a18c1704da43f2277f9",
+ "zip_sha256": "65dfe604e5b80af0e1952c200149b65df9d99088934a3ffc1cf24512d183ddff"
 }
