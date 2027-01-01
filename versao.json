@@ -1,12 +1,12 @@
 {
- "versao": "0.2.52",
+ "versao": "0.2.53",
  "data": "2027-01-01",
  "novidades": {
-  "pt": "A tela cheia de fotos pequenas para conferir o que a IA descartou saiu. Agora cada vídeo passa na janela, sozinho, inteiro e em 4x, e mais devagar onde a IA ficou em dúvida. São só dois botões: Descartar (tecla D), que vale depois que o vídeo passa inteiro, e Tem animal (tecla C). A tecla C agora sempre guarda o vídeo, nunca descarta.",
-  "en": "The full screen of small photos for checking what the AI discarded is gone. Now each video plays in the window by itself, from start to end at 4x, and slower where the AI was in doubt. There are only two buttons: Discard (D key), which counts once the whole video has played, and There is an animal (C key). The C key now always keeps the video and never discards it.",
-  "de": "Die bildschirmfüllende Ansicht mit vielen kleinen Fotos zum Prüfen der von der KI verworfenen Videos gibt es nicht mehr. Jetzt läuft jedes Video von selbst im Fenster, ganz und in 4x, und langsamer dort, wo die KI unsicher war. Es gibt nur zwei Schaltflächen: Verwerfen (Taste D), das erst gilt, wenn das ganze Video gelaufen ist, und Da ist ein Tier (Taste C). Die Taste C behält das Video jetzt immer und verwirft es nie.",
-  "es": "Ya no existe la pantalla llena de fotos pequeñas para revisar lo que descartó la IA. Ahora cada video pasa solo en la ventana, entero y en 4x, y más despacio donde la IA tuvo dudas. Solo hay dos botones: Descartar (tecla D), que vale cuando el video ha pasado entero, y Hay un animal (tecla C). La tecla C ahora siempre guarda el video y nunca lo descarta.",
-  "fr": "L'écran rempli de petites photos pour vérifier ce que l'IA a écarté a disparu. Chaque vidéo défile maintenant toute seule dans la fenêtre, en entier et en 4x, et plus lentement là où l'IA a eu un doute. Il n'y a que deux boutons : Écarter (touche D), valable une fois la vidéo passée en entier, et Il y a un animal (touche C). La touche C garde désormais toujours la vidéo et ne l'écarte jamais."
+  "pt": "Conferir os vídeos que a IA descartou ficou igual à seleção normal: a mesma janela, os mesmos botões e a velocidade que você usa. Descartar (tecla D) vale na hora e já abre o próximo; a tecla C guarda o vídeo. A conta dos já conferidos continua de onde você parou, e as fotos embaixo do vídeo mostram também o momento em que a IA mais desconfiou. Corrigido: um D a mais, no fim da conferência, podia descartar um vídeo da lista.",
+  "en": "Checking the videos the AI discarded now works just like the normal selection: the same window, the same buttons and the speed you use. Discard (D key) counts right away and opens the next one; the C key keeps the video. The count of videos already checked carries on from where you stopped, and the photos below the video also show the moment when the AI was most suspicious. Fixed: one D too many at the end of the check could discard a video from the list.",
+  "de": "Die von der KI verworfenen Videos prüfen Sie jetzt genau wie bei der normalen Auswahl: dasselbe Fenster, dieselben Schaltflächen und Ihre gewohnte Geschwindigkeit. Verwerfen (Taste D) gilt sofort und öffnet das nächste Video; die Taste C behält es. Die Zahl der schon geprüften Videos läuft dort weiter, wo Sie aufgehört haben, und die Fotos unter dem Video zeigen auch den Moment, in dem die KI am ehesten etwas vermutet hat. Behoben: Ein D zu viel am Ende der Prüfung konnte ein Video aus der Liste verwerfen.",
+  "es": "Revisar los videos que descartó la IA ahora es igual que la selección normal: la misma ventana, los mismos botones y la velocidad que usas. Descartar (tecla D) vale al instante y ya abre el siguiente; la tecla C guarda el video. La cuenta de los ya revisados sigue donde la dejaste, y las fotos debajo del video muestran también el momento en que la IA más sospechó de algo. Corregido: una D de más, al final de la revisión, podía descartar un video de la lista.",
+  "fr": "Vérifier les vidéos écartées par l'IA fonctionne maintenant comme la sélection normale : la même fenêtre, les mêmes boutons et la vitesse que vous utilisez. Écarter (touche D) est pris en compte aussitôt et ouvre la suivante ; la touche C garde la vidéo. Le nombre de vidéos déjà vérifiées reprend là où vous vous étiez arrêté, et les photos sous la vidéo montrent aussi le moment où l'IA a eu le plus de soupçons. Corrigé : un D de trop, à la fin de la vérification, pouvait écarter une vidéo de la liste."
  },
  "ia": {
   "versao": "1",
@@ -14,6 +14,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "64c29d2245f965c514537e16683728f391c6c55e2b5c524da039a17cae3466fc",
- "zip_sha256": "1eb33b2a42fcaaf33389d4051ce51715b39754784a3b06434aa459f26f4a55ed"
+ "instalador_sha256": "ae6223dc60ffaaf2741f95beac73b0a5a636bd8b9265df8ebdf72a05b927612d",
+ "zip_sha256": "5130c15e5e61f89da6576c38abaf222e0d5dec9dd4050f3af366b900018fd115"
 }
