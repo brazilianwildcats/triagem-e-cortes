@@ -37,7 +37,7 @@
 
 Uma inteligência artificial olha os vídeos e **sugere o trecho** em que aparece um **animal, uma pessoa ou um veículo**, dizendo qual dos três. Você confirma com a tecla **C** ou ajusta as pontas.
 
-- **Vídeos vazios já vêm separados.** Quando ela não acha nada, o vídeo aparece como **descartado pela IA**. Você confere 6 fotos de cada um, os duvidosos primeiro, e confirma vários de uma vez. Viu um bicho? Clique em **Tem animal**.
+- **Vídeos vazios já vêm separados.** Quando ela não acha nada, o vídeo aparece como **descartado pela IA**. Você confere um de cada vez: ele passa sozinho, inteiro e acelerado, e mais devagar onde a IA ficou em dúvida. Não tem nada? **Descartar** (tecla **D**). Viu um bicho? **Tem animal** (tecla **C**).
 - **Quem decide é você.** Ela não corta, não apaga e não muda o que você já marcou. Vídeo vazio que você não conferiu fica fora dos cortes e é copiado para uma pasta separada, nunca para a dos que podem ser excluídos.
 - **Pessoas e veículos à parte, se você quiser.** Com a caixa **Pessoas e veículos separados** marcada na tela Exportar, os vídeos com pessoa ou veículo, e sem animal, vão para as pastas *7 Pessoas* e *8 Veículos*, fora dos cortes. Sem marcar a caixa, nada muda.
 - **No fim, você vê o quanto ela acertou.** O resumo mostra os acertos com animal, com pessoa, com veículo e nos vídeos vazios, quantos cortes usaram o trecho da IA sem mexer e quanto espaço você economizou. As mesmas contas vêm no começo do *relatorio.txt*. Ela errou? Na janela do vídeo, clique no que ela viu (**IA: animal**) e diga o que aparece.
@@ -58,7 +58,7 @@ Só o que faltar, tudo das páginas oficiais e sem precisar de administrador:
 |---|---|---|
 | **Python 3.13** | a linguagem em que o programa é escrito | 29,9 MB (instalador do Python 3.13.17) |
 | **ffmpeg** (com ffprobe) | corta, junta e mede o áudio dos vídeos | 264,3 MB (ffmpeg 9.1, versão completa) |
-| **TrailCam Cut** | o programa, em `C:\TrailCam Cut` | 314,6 KB (322.172 bytes) |
+| **TrailCam Cut** | o programa, em `C:\TrailCam Cut` | 311,7 KB (319.136 bytes) |
 | **Detecção de animais** (opcional) | sugere o trecho com animal, pessoa ou veículo | 77,2 MB (81.001.329 bytes) |
 
 Também são criados atalhos (**TrailCam Cut** na área de trabalho e no menu Iniciar, **Atualizar TrailCam Cut** no menu Iniciar) e uma anotação no registro do Windows com a pasta instalada. Espaço livre recomendado em disco: 1 GB. Tamanhos conferidos em 21/12/2026; o Python e o ffmpeg mudam quando saem versões novas.
@@ -115,7 +115,7 @@ Seus vídeos ficam no seu computador. O programa não os envia para lugar nenhum
 
 An artificial intelligence looks at the videos and **suggests the part** where an **animal, a person or a vehicle** appears, and says which. You confirm with the **C** key or adjust the ends.
 
-- **Empty videos come already set aside.** When it finds nothing, the video appears as **discarded by the AI**. You check 6 photos of each one, the doubtful ones first, and confirm many at once. Saw an animal? Click **There is an animal**.
+- **Empty videos come already set aside.** When it finds nothing, the video appears as **discarded by the AI**. You check them one at a time: each one plays by itself, from start to end and sped up, and slower where the AI was in doubt. Nothing there? **Discard** (**D** key). Saw an animal? **There is an animal** (**C** key).
 - **You decide.** It does not cut, does not delete and does not change what you have already marked. An empty video you have not checked stays out of the cuts and is copied to a separate folder, never to the one with the videos to delete.
 - **People and vehicles set apart, if you want.** With the box **People and vehicles set apart** ticked on the Export screen, videos with a person or a vehicle, and no animal, go to the folders *7 People* and *8 Vehicles*, outside the cuts. If you do not tick it, nothing changes.
 - **At the end, you see how often it was right.** The summary shows the results for animals, people, vehicles and empty videos, how many cuts used the AI segment unchanged and how much space you saved. The same numbers come first in *report.txt*. Was it wrong? In the video window, click what it saw (**AI: animal**) and say what is there.
@@ -136,7 +136,7 @@ Only what is missing, all from the official sources and without administrator ri
 |---|---|---|
 | **Python 3.13** | the language the program is written in | 29.9 MB (Python 3.13.17 installer) |
 | **ffmpeg** (with ffprobe) | cuts, joins and measures the audio of the videos | 264.3 MB (ffmpeg 9.1, full build) |
-| **TrailCam Cut** | the program, in `C:\TrailCam Cut` | 314.6 KB (322,172 bytes) |
+| **TrailCam Cut** | the program, in `C:\TrailCam Cut` | 311.7 KB (319,136 bytes) |
 | **Animal detection** (optional) | suggests the part with an animal, person or vehicle | 77.2 MB (81,001,329 bytes) |
 
 It also creates shortcuts (**TrailCam Cut** on the desktop and in the Start menu, **Update TrailCam Cut** in the Start menu) and a Windows registry entry with the installed folder. Recommended free disk space: 1 GB. Sizes checked on 2026-12-21; Python and ffmpeg change when new versions come out.
@@ -193,7 +193,7 @@ Your videos stay on your computer. The program does not send them anywhere, not 
 
 Eine künstliche Intelligenz sieht sich die Videos an und **schlägt den Abschnitt** vor, in dem ein **Tier, eine Person oder ein Fahrzeug** zu sehen ist, und sagt, was es ist. Sie bestätigen mit der Taste **C** oder passen die Enden an.
 
-- **Leere Videos sind schon aussortiert.** Findet sie nichts, gilt das Video als **von der KI verworfen**. Sie prüfen 6 Fotos pro Video, die unsicheren zuerst, und bestätigen viele auf einmal. Ein Tier gesehen? Klicken Sie auf **Da ist ein Tier**.
+- **Leere Videos sind schon aussortiert.** Findet sie nichts, gilt das Video als **von der KI verworfen**. Sie prüfen eines nach dem anderen: Jedes läuft von selbst, ganz und beschleunigt, und langsamer dort, wo die KI unsicher war. Nichts zu sehen? **Verwerfen** (Taste **D**). Ein Tier gesehen? **Da ist ein Tier** (Taste **C**).
 - **Sie entscheiden.** Die KI schneidet nicht, löscht nichts und ändert nichts, was Sie schon markiert haben. Ein leeres Video, das Sie nicht geprüft haben, bleibt aus den Schnitten heraus und wird in einen eigenen Ordner kopiert, nie in den Ordner mit den Videos zum Löschen.
 - **Personen und Fahrzeuge getrennt, wenn Sie möchten.** Ist auf der Seite Exportieren das Kästchen **Personen und Fahrzeuge getrennt** angekreuzt, kommen Videos mit Person oder Fahrzeug, aber ohne Tier, in die Ordner *7 Personen* und *8 Fahrzeuge*, außerhalb der Schnitte. Ohne das Kästchen ändert sich nichts.
 - **Am Ende siehst du, wie oft sie richtig lag.** Die Übersicht zeigt die Treffer bei Tieren, Personen, Fahrzeugen und leeren Videos, wie viele Schnitte den KI-Abschnitt unverändert nutzen und wie viel Speicherplatz du sparst. Dieselben Zahlen stehen am Anfang von *Bericht.txt*. Lag sie falsch? Klicke im Videofenster auf das, was sie gesehen hat (**KI: Tier**), und sag, was zu sehen ist.
@@ -214,7 +214,7 @@ Nur, was fehlt, alles von den offiziellen Seiten und ohne Administratorrechte:
 |---|---|---|
 | **Python 3.13** | die Sprache, in der das Programm geschrieben ist | 29,9 MB (Installer von Python 3.13.17) |
 | **ffmpeg** (mit ffprobe) | schneidet, verbindet und misst den Ton der Videos | 264,3 MB (ffmpeg 9.1, Vollversion) |
-| **TrailCam Cut** | das Programm, in `C:\TrailCam Cut` | 314,6 KB (322.172 Bytes) |
+| **TrailCam Cut** | das Programm, in `C:\TrailCam Cut` | 311,7 KB (319.136 Bytes) |
 | **Tiererkennung** (optional) | schlägt den Abschnitt mit Tier, Person oder Fahrzeug vor | 77,2 MB (81.001.329 Bytes) |
 
 Außerdem werden Verknüpfungen (**TrailCam Cut** auf dem Desktop und im Startmenü, **TrailCam Cut aktualisieren** im Startmenü) und ein Registry-Eintrag mit dem Installationsordner angelegt. Empfohlener freier Speicherplatz: 1 GB. Größen geprüft am 21.12.2026; Python und ffmpeg ändern sich, wenn neue Versionen erscheinen.
@@ -271,7 +271,7 @@ Ihre Videos bleiben auf Ihrem Computer. Das Programm sendet sie nirgendwohin, au
 
 Una inteligencia artificial mira los videos y **sugiere el tramo** en que aparece un **animal, una persona o un vehículo**, y dice cuál de los tres es. Tú confirmas con la tecla **C** o ajustas los extremos.
 
-- **Los videos vacíos ya vienen separados.** Cuando no encuentra nada, el video aparece como **descartado por la IA**. Revisas 6 fotos de cada uno, primero los dudosos, y confirmas varios a la vez. ¿Viste un animal? Haz clic en **Hay un animal**.
+- **Los videos vacíos ya vienen separados.** Cuando no encuentra nada, el video aparece como **descartado por la IA**. Los revisas de uno en uno: cada uno pasa solo, entero y acelerado, y más despacio donde la IA tuvo dudas. ¿No hay nada? **Descartar** (tecla **D**). ¿Viste un animal? **Hay un animal** (tecla **C**).
 - **Quien decide eres tú.** No corta, no borra y no cambia lo que ya marcaste. Un video vacío que no revisaste queda fuera de los cortes y se copia a una carpeta aparte, nunca a la de los que se pueden borrar.
 - **Personas y vehículos aparte, si quieres.** Con la casilla **Personas y vehículos aparte** marcada en la pantalla Exportar, los videos con persona o vehículo, y sin animal, van a las carpetas *7 Personas* y *8 Vehículos*, fuera de los cortes. Si no la marcas, nada cambia.
 - **Al final, ves cuánto acertó.** El resumen muestra los aciertos con animales, personas, vehículos y videos vacíos, cuántos cortes usaron el tramo de la IA sin cambios y cuánto espacio ahorraste. Las mismas cuentas aparecen al comienzo de *informe.txt*. ¿Se equivocó? En la ventana del video, haz clic en lo que vio (**IA: animal**) y di qué aparece.
@@ -292,7 +292,7 @@ Solo lo que falte, todo de las páginas oficiales y sin permisos de administrado
 |---|---|---|
 | **Python 3.13** | el lenguaje en que está escrito el programa | 29,9 MB (instalador de Python 3.13.17) |
 | **ffmpeg** (con ffprobe) | corta, une y mide el audio de los videos | 264,3 MB (ffmpeg 9.1, versión completa) |
-| **TrailCam Cut** | el programa, en `C:\TrailCam Cut` | 314,6 KB (322.172 bytes) |
+| **TrailCam Cut** | el programa, en `C:\TrailCam Cut` | 311,7 KB (319.136 bytes) |
 | **Detección de animales** (opcional) | sugiere el tramo con un animal, una persona o un vehículo | 77,2 MB (81.001.329 bytes) |
 
 También se crean accesos directos (**TrailCam Cut** en el escritorio y en el menú Inicio, **Actualizar TrailCam Cut** en el menú Inicio) y una anotación en el registro de Windows con la carpeta instalada. Espacio libre recomendado en el disco: 1 GB. Tamaños comprobados el 21/12/2026; Python y ffmpeg cambian cuando salen versiones nuevas.
@@ -349,7 +349,7 @@ Tus videos se quedan en tu equipo. El programa no los envía a ningún lugar, ta
 
 Une intelligence artificielle regarde les vidéos et **suggère le passage** où apparaît un **animal, une personne ou un véhicule**, en précisant lequel des trois. Vous confirmez avec la touche **C** ou vous ajustez les bords.
 
-- **Les vidéos vides sont déjà mises de côté.** Quand elle ne trouve rien, la vidéo apparaît comme **écartée par l'IA**. Vous vérifiez 6 photos de chacune, les cas douteux d'abord, et vous en confirmez plusieurs à la fois. Vous avez vu une bête ? Cliquez sur **Il y a un animal**.
+- **Les vidéos vides sont déjà mises de côté.** Quand elle ne trouve rien, la vidéo apparaît comme **écartée par l'IA**. Vous les vérifiez une par une : chacune défile toute seule, en entier et en accéléré, et plus lentement là où l'IA a eu un doute. Rien à voir ? **Écarter** (touche **D**). Vous avez vu une bête ? **Il y a un animal** (touche **C**).
 - **C'est vous qui décidez.** Elle ne coupe pas, ne supprime pas et ne change pas ce que vous avez déjà marqué. Une vidéo vide que vous n'avez pas vérifiée reste hors des coupes et est copiée dans un dossier à part, jamais dans celui des vidéos à supprimer.
 - **Personnes et véhicules à part, si vous le souhaitez.** Avec la case **Personnes et véhicules à part** cochée sur l'écran Exporter, les vidéos avec une personne ou un véhicule, et sans animal, vont dans les dossiers *7 Personnes* et *8 Véhicules*, hors des coupes. Sans cocher la case, rien ne change.
 - **À la fin, vous voyez si elle a eu raison.** Le résumé montre les réussites pour les animaux, les personnes, les véhicules et les vidéos vides, combien de coupes gardent le passage de l'IA tel quel et l'espace gagné. Les mêmes chiffres ouvrent *rapport.txt*. Elle s'est trompée ? Dans la fenêtre de la vidéo, cliquez sur ce qu'elle a vu (**IA : animal**) et dites ce qui apparaît.
@@ -370,7 +370,7 @@ Seulement ce qui manque, tout depuis les sites officiels et sans droits d'admini
 |---|---|---|
 | **Python 3.13** | le langage dans lequel le programme est écrit | 29,9 Mo (installateur de Python 3.13.17) |
 | **ffmpeg** (avec ffprobe) | coupe, réunit et mesure le son des vidéos | 264,3 Mo (ffmpeg 9.1, version complète) |
-| **TrailCam Cut** | le programme, dans `C:\TrailCam Cut` | 314,6 Ko (322 172 octets) |
+| **TrailCam Cut** | le programme, dans `C:\TrailCam Cut` | 311,7 Ko (319 136 octets) |
 | **Détection des animaux** (facultatif) | suggère le passage avec un animal, une personne ou un véhicule | 77,2 Mo (81 001 329 octets) |
 
 Des raccourcis sont aussi créés (**TrailCam Cut** sur le bureau et dans le menu Démarrer, **Mettre à jour TrailCam Cut** dans le menu Démarrer), ainsi qu'une entrée dans le registre de Windows avec le dossier installé. Espace libre conseillé sur le disque : 1 Go. Tailles vérifiées le 21/12/2026 ; Python et ffmpeg changent quand de nouvelles versions sortent.

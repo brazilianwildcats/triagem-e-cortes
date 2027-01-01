@@ -1,12 +1,12 @@
 {
- "versao": "0.2.51",
+ "versao": "0.2.52",
  "data": "2027-01-01",
  "novidades": {
-  "pt": "Conferindo um a um, os vídeos agora seguem sempre a ordem da gravação, do primeiro ao último: animal, pessoa, veículo e dúvida, cada um no seu lugar. Antes, o programa juntava por tipo e podia pular do primeiro vídeo direto para o último. \"Ver o que a IA achou\" mostra tudo isso numa lista só, e a dúvida aparece em dourado também na janela do vídeo.",
-  "en": "When you check videos one by one, they now always follow the recording order, from first to last: animal, person, vehicle and unsure, each in its own place. Before, the program grouped them by type and could jump from the first video straight to the last one. \"See what the AI found\" shows all of this in a single list, and unsure videos are also marked in gold in the video window.",
-  "de": "Beim Prüfen der Videos nacheinander gilt jetzt immer die Reihenfolge der Aufnahme, vom ersten bis zum letzten: Tier, Person, Fahrzeug und unsichere Fälle, jedes an seinem Platz. Vorher hat das Programm nach Art gruppiert und konnte vom ersten Video direkt zum letzten springen. „Ergebnisse der KI ansehen“ zeigt alles in einer einzigen Liste, und unsichere Fälle sind auch im Videofenster golden markiert.",
-  "es": "Al revisar uno por uno, los videos siguen siempre el orden de la grabación, del primero al último: animal, persona, vehículo y duda, cada uno en su lugar. Antes, el programa los agrupaba por tipo y podía saltar del primer video directamente al último. \"Ver lo que encontró la IA\" muestra todo en una sola lista, y la duda aparece en dorado también en la ventana del video.",
-  "fr": "En vérifiant les vidéos une par une, l'ordre est désormais toujours celui de l'enregistrement, de la première à la dernière : animal, personne, véhicule et doute, chacun à sa place. Avant, le programme les regroupait par type et pouvait passer de la première vidéo directement à la dernière. « Voir ce que l'IA a trouvé » montre tout dans une seule liste, et le doute apparaît aussi en doré dans la fenêtre de la vidéo."
+  "pt": "A tela cheia de fotos pequenas para conferir o que a IA descartou saiu. Agora cada vídeo passa na janela, sozinho, inteiro e em 4x, e mais devagar onde a IA ficou em dúvida. São só dois botões: Descartar (tecla D), que vale depois que o vídeo passa inteiro, e Tem animal (tecla C). A tecla C agora sempre guarda o vídeo, nunca descarta.",
+  "en": "The full screen of small photos for checking what the AI discarded is gone. Now each video plays in the window by itself, from start to end at 4x, and slower where the AI was in doubt. There are only two buttons: Discard (D key), which counts once the whole video has played, and There is an animal (C key). The C key now always keeps the video and never discards it.",
+  "de": "Die bildschirmfüllende Ansicht mit vielen kleinen Fotos zum Prüfen der von der KI verworfenen Videos gibt es nicht mehr. Jetzt läuft jedes Video von selbst im Fenster, ganz und in 4x, und langsamer dort, wo die KI unsicher war. Es gibt nur zwei Schaltflächen: Verwerfen (Taste D), das erst gilt, wenn das ganze Video gelaufen ist, und Da ist ein Tier (Taste C). Die Taste C behält das Video jetzt immer und verwirft es nie.",
+  "es": "Ya no existe la pantalla llena de fotos pequeñas para revisar lo que descartó la IA. Ahora cada video pasa solo en la ventana, entero y en 4x, y más despacio donde la IA tuvo dudas. Solo hay dos botones: Descartar (tecla D), que vale cuando el video ha pasado entero, y Hay un animal (tecla C). La tecla C ahora siempre guarda el video y nunca lo descarta.",
+  "fr": "L'écran rempli de petites photos pour vérifier ce que l'IA a écarté a disparu. Chaque vidéo défile maintenant toute seule dans la fenêtre, en entier et en 4x, et plus lentement là où l'IA a eu un doute. Il n'y a que deux boutons : Écarter (touche D), valable une fois la vidéo passée en entier, et Il y a un animal (touche C). La touche C garde désormais toujours la vidéo et ne l'écarte jamais."
  },
  "ia": {
   "versao": "1",
@@ -14,6 +14,6 @@
   "bytes": 81001329,
   "sha256": "4439ddbc52b843353b413cb004b369d42b498a164eabd0c0392c60f6869e1ecc"
  },
- "instalador_sha256": "7936c032d288e91eab6bf228db4582617d6cec93c1878bf7ec17fda330f2f3e7",
- "zip_sha256": "eb51e8f53a0335ff51e7e41581c54ab6928fb8d004f8670ce6920056d02bdb64"
+ "instalador_sha256": "64c29d2245f965c514537e16683728f391c6c55e2b5c524da039a17cae3466fc",
+ "zip_sha256": "1eb33b2a42fcaaf33389d4051ce51715b39754784a3b06434aa459f26f4a55ed"
 }
